@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tubeworks - Hive Mods Wiki</title><meta name="description" content="Item and fluid pipes, filters, an Auto Crafter and a Request Terminal that crafts on demand.">
+<link rel="icon" href="../../img/favicon.png"><link rel="stylesheet" href="../../css/style.css"><script src="../../js/app.js"></script><script src="../../search-index.js" defer></script></head>
+<body data-root="../../"><header class="top"><button id="menu-btn" aria-label="Menu">&#9776;</button>
+<a class="logo" href="../../index.html"><img class="pix" src="../../img/favicon.png" alt=""><span>Hive Mods Wiki</span></a>
+<div class="search"><input id="q" type="search" placeholder="Search items, machines, recipes, guides...  ( / )" autocomplete="off"><div id="results"></div></div>
+<button id="theme-btn">Dark</button></header>
+<div class="layout"><nav class="side"><a href="../../index.html" class="">Home</a>
+<details><summary><i style="background:#6fae5a"></i>Villageworks</summary>
+<a href="../../mods/villageworks/index.html" class="">Overview</a>
+<a href="../../mods/villageworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/villageworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/villageworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/villageworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/villageworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/villageworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/villageworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/villageworks/config.html" class="">Config reference</a>
+<a href="../../mods/villageworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/villageworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/villageworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/villageworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#d98c3a"></i>Ore Crusher</summary>
+<a href="../../mods/orecrusher/index.html" class="">Overview</a>
+<a href="../../mods/orecrusher/getting-started.html" class="">Getting started</a>
+<a href="../../mods/orecrusher/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/orecrusher/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/orecrusher/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/orecrusher/recipes.html" class="">All recipes</a>
+<a href="../../mods/orecrusher/setups.html" class="">Recommended setups</a>
+<a href="../../mods/orecrusher/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/orecrusher/config.html" class="">Config reference</a>
+<a href="../../mods/orecrusher/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/orecrusher/tips.html" class="">Pro tips</a>
+<a href="../../mods/orecrusher/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/orecrusher/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#46a3e6"></i>Voltworks</summary>
+<a href="../../mods/voltworks/index.html" class="">Overview</a>
+<a href="../../mods/voltworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/voltworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/voltworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/voltworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/voltworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/voltworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/voltworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/voltworks/config.html" class="">Config reference</a>
+<a href="../../mods/voltworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/voltworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/voltworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/voltworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8fb339"></i>Rubber Trees</summary>
+<a href="../../mods/rubbertrees/index.html" class="">Overview</a>
+<a href="../../mods/rubbertrees/getting-started.html" class="">Getting started</a>
+<a href="../../mods/rubbertrees/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/rubbertrees/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/rubbertrees/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/rubbertrees/recipes.html" class="">All recipes</a>
+<a href="../../mods/rubbertrees/setups.html" class="">Recommended setups</a>
+<a href="../../mods/rubbertrees/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/rubbertrees/config.html" class="">Config reference</a>
+<a href="../../mods/rubbertrees/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/rubbertrees/tips.html" class="">Pro tips</a>
+<a href="../../mods/rubbertrees/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/rubbertrees/changelog.html" class="">Changelog</a>
+</details>
+<details open><summary><i style="background:#b86adf"></i>Tubeworks</summary>
+<a href="../../mods/tubeworks/index.html" class="cur">Overview</a>
+<a href="../../mods/tubeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tubeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tubeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tubeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tubeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tubeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tubeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tubeworks/config.html" class="">Config reference</a>
+<a href="../../mods/tubeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tubeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tubeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tubeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#35b8c8"></i>Hullworks</summary>
+<a href="../../mods/hullworks/index.html" class="">Overview</a>
+<a href="../../mods/hullworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/hullworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/hullworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/hullworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/hullworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/hullworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/hullworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/hullworks/config.html" class="">Config reference</a>
+<a href="../../mods/hullworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/hullworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/hullworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/hullworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#e8c020"></i>Autoworks</summary>
+<a href="../../mods/autoworks/index.html" class="">Overview</a>
+<a href="../../mods/autoworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/autoworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/autoworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/autoworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/autoworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/autoworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/autoworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/autoworks/config.html" class="">Config reference</a>
+<a href="../../mods/autoworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/autoworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/autoworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/autoworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7fc8e8"></i>Buildworks</summary>
+<a href="../../mods/buildworks/index.html" class="">Overview</a>
+<a href="../../mods/buildworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/buildworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/buildworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/buildworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/buildworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/buildworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/buildworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/buildworks/config.html" class="">Config reference</a>
+<a href="../../mods/buildworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/buildworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/buildworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/buildworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c9a05a"></i>Stowage</summary>
+<a href="../../mods/stowage/index.html" class="">Overview</a>
+<a href="../../mods/stowage/getting-started.html" class="">Getting started</a>
+<a href="../../mods/stowage/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/stowage/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/stowage/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/stowage/recipes.html" class="">All recipes</a>
+<a href="../../mods/stowage/setups.html" class="">Recommended setups</a>
+<a href="../../mods/stowage/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/stowage/config.html" class="">Config reference</a>
+<a href="../../mods/stowage/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/stowage/tips.html" class="">Pro tips</a>
+<a href="../../mods/stowage/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/stowage/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#2fd6c4"></i>Gateworks</summary>
+<a href="../../mods/gateworks/index.html" class="">Overview</a>
+<a href="../../mods/gateworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/gateworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/gateworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/gateworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/gateworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/gateworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/gateworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/gateworks/config.html" class="">Config reference</a>
+<a href="../../mods/gateworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/gateworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/gateworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/gateworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b07a3c"></i>Engineworks</summary>
+<a href="../../mods/engineworks/index.html" class="">Overview</a>
+<a href="../../mods/engineworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/engineworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/engineworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/engineworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/engineworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/engineworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/engineworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/engineworks/config.html" class="">Config reference</a>
+<a href="../../mods/engineworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/engineworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/engineworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/engineworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3a"></i>Petroworks</summary>
+<a href="../../mods/petroworks/index.html" class="">Overview</a>
+<a href="../../mods/petroworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/petroworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/petroworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/petroworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/petroworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/petroworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/petroworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/petroworks/config.html" class="">Config reference</a>
+<a href="../../mods/petroworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/petroworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/petroworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/petroworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#ffd966"></i>Lightworks</summary>
+<a href="../../mods/lightworks/index.html" class="">Overview</a>
+<a href="../../mods/lightworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/lightworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/lightworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/lightworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/lightworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/lightworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/lightworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/lightworks/config.html" class="">Config reference</a>
+<a href="../../mods/lightworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/lightworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/lightworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/lightworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c0503a"></i>Railworks</summary>
+<a href="../../mods/railworks/index.html" class="">Overview</a>
+<a href="../../mods/railworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/railworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/railworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/railworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/railworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/railworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/railworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/railworks/config.html" class="">Config reference</a>
+<a href="../../mods/railworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/railworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/railworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/railworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f7a3a"></i>Timberworks</summary>
+<a href="../../mods/timberworks/index.html" class="">Overview</a>
+<a href="../../mods/timberworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/timberworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/timberworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/timberworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/timberworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/timberworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/timberworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/timberworks/config.html" class="">Config reference</a>
+<a href="../../mods/timberworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/timberworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/timberworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/timberworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6b3b"></i>Mapworks</summary>
+<a href="../../mods/mapworks/index.html" class="">Overview</a>
+<a href="../../mods/mapworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/mapworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/mapworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/mapworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/mapworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/mapworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/mapworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/mapworks/config.html" class="">Config reference</a>
+<a href="../../mods/mapworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/mapworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/mapworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/mapworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8713d"></i>Furnishworks</summary>
+<a href="../../mods/furnishworks/index.html" class="">Overview</a>
+<a href="../../mods/furnishworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/furnishworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/furnishworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/furnishworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/furnishworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/furnishworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/furnishworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/furnishworks/config.html" class="">Config reference</a>
+<a href="../../mods/furnishworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/furnishworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/furnishworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/furnishworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c8553d"></i>Birdsong</summary>
+<a href="../../mods/birdsong/index.html" class="">Overview</a>
+<a href="../../mods/birdsong/getting-started.html" class="">Getting started</a>
+<a href="../../mods/birdsong/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/birdsong/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/birdsong/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/birdsong/recipes.html" class="">All recipes</a>
+<a href="../../mods/birdsong/setups.html" class="">Recommended setups</a>
+<a href="../../mods/birdsong/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/birdsong/config.html" class="">Config reference</a>
+<a href="../../mods/birdsong/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/birdsong/tips.html" class="">Pro tips</a>
+<a href="../../mods/birdsong/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/birdsong/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b0741f"></i>Cellarworks</summary>
+<a href="../../mods/cellarworks/index.html" class="">Overview</a>
+<a href="../../mods/cellarworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/cellarworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/cellarworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/cellarworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/cellarworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/cellarworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/cellarworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/cellarworks/config.html" class="">Config reference</a>
+<a href="../../mods/cellarworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/cellarworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/cellarworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/cellarworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c0632b"></i>Harvestworks</summary>
+<a href="../../mods/harvestworks/index.html" class="">Overview</a>
+<a href="../../mods/harvestworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/harvestworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/harvestworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/harvestworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/harvestworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/harvestworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/harvestworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/harvestworks/config.html" class="">Config reference</a>
+<a href="../../mods/harvestworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/harvestworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/harvestworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/harvestworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8742f"></i>Bakeworks</summary>
+<a href="../../mods/bakeworks/index.html" class="">Overview</a>
+<a href="../../mods/bakeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/bakeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/bakeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/bakeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/bakeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/bakeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/bakeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/bakeworks/config.html" class="">Config reference</a>
+<a href="../../mods/bakeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/bakeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/bakeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/bakeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7a5c8e"></i>Dungeonworks</summary>
+<a href="../../mods/dungeonworks/index.html" class="">Overview</a>
+<a href="../../mods/dungeonworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/dungeonworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/dungeonworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/dungeonworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/dungeonworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/dungeonworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/dungeonworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/dungeonworks/config.html" class="">Config reference</a>
+<a href="../../mods/dungeonworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/dungeonworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/dungeonworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/dungeonworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a8f96"></i>Fenceworks</summary>
+<a href="../../mods/fenceworks/index.html" class="">Overview</a>
+<a href="../../mods/fenceworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/fenceworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/fenceworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/fenceworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/fenceworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/fenceworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/fenceworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/fenceworks/config.html" class="">Config reference</a>
+<a href="../../mods/fenceworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/fenceworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/fenceworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/fenceworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3b"></i>Ranchworks</summary>
+<a href="../../mods/ranchworks/index.html" class="">Overview</a>
+<a href="../../mods/ranchworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/ranchworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/ranchworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/ranchworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/ranchworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/ranchworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/ranchworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/ranchworks/config.html" class="">Config reference</a>
+<a href="../../mods/ranchworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/ranchworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/ranchworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/ranchworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#5aa9d6"></i>Skyworks</summary>
+<a href="../../mods/skyworks/index.html" class="">Overview</a>
+<a href="../../mods/skyworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/skyworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/skyworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/skyworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/skyworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/skyworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/skyworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/skyworks/config.html" class="">Config reference</a>
+<a href="../../mods/skyworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/skyworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/skyworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/skyworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#1f7a8c"></i>Tideworks</summary>
+<a href="../../mods/tideworks/index.html" class="">Overview</a>
+<a href="../../mods/tideworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tideworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tideworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tideworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tideworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tideworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tideworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tideworks/config.html" class="">Config reference</a>
+<a href="../../mods/tideworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tideworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tideworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tideworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f8a3c"></i>Groveworks</summary>
+<a href="../../mods/groveworks/index.html" class="">Overview</a>
+<a href="../../mods/groveworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/groveworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/groveworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/groveworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/groveworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/groveworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/groveworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/groveworks/config.html" class="">Config reference</a>
+<a href="../../mods/groveworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/groveworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/groveworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/groveworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4a76b8"></i>Weatherworks</summary>
+<a href="../../mods/weatherworks/index.html" class="">Overview</a>
+<a href="../../mods/weatherworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/weatherworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/weatherworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/weatherworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/weatherworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/weatherworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/weatherworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/weatherworks/config.html" class="">Config reference</a>
+<a href="../../mods/weatherworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/weatherworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/weatherworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/weatherworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#2f6f5e"></i>Nightchorus</summary>
+<a href="../../mods/nightchorus/index.html" class="">Overview</a>
+<a href="../../mods/nightchorus/getting-started.html" class="">Getting started</a>
+<a href="../../mods/nightchorus/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/nightchorus/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/nightchorus/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/nightchorus/recipes.html" class="">All recipes</a>
+<a href="../../mods/nightchorus/setups.html" class="">Recommended setups</a>
+<a href="../../mods/nightchorus/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/nightchorus/config.html" class="">Config reference</a>
+<a href="../../mods/nightchorus/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/nightchorus/tips.html" class="">Pro tips</a>
+<a href="../../mods/nightchorus/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/nightchorus/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b86b3a"></i>Chemworks</summary>
+<a href="../../mods/chemworks/index.html" class="">Overview</a>
+<a href="../../mods/chemworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/chemworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/chemworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/chemworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/chemworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/chemworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/chemworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/chemworks/config.html" class="">Config reference</a>
+<a href="../../mods/chemworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/chemworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/chemworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/chemworks/changelog.html" class="">Changelog</a>
+</details>
+<h4>Cross-mod guides</h4>
+<a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
+<a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
+<a href="../../guides/power-planning.html" class="" style="padding-left:12px">Power planning cheat sheet</a>
+<a href="../../guides/the-pack.html" class="" style="padding-left:12px">The Pack</a>
+<a href="../../guides/hive-guide.html" class="" style="padding-left:12px">The Hive Guide</a>
+<h4>Bannerlord</h4>
+<a href="../../bannerlord/index.html" class="" style="padding-left:12px">Bannerlord overview</a>
+<a href="../../bannerlord/soma-overview.html" class="" style="padding-left:12px">Soma overview</a>
+<a href="../../bannerlord/soma-races.html" class="" style="padding-left:12px">Soma: Races</a>
+<a href="../../bannerlord/soma-giants.html" class="" style="padding-left:12px">Soma: Giants</a>
+<a href="../../bannerlord/soma-physics.html" class="" style="padding-left:12px">Soma: Physics</a>
+<a href="../../bannerlord/giant-weapons.html" class="" style="padding-left:12px">Giant Weapons</a>
+<a href="../../bannerlord/bannerlord-install.html" class="" style="padding-left:12px">Install, FAQ &amp; builds</a>
+<a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
+<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#who-tubeworks-is-for">Who Tubeworks Is For</a><a class="l2" href="#feature-summary">Feature Summary</a><a class="l3" href="#item-logistics">Item Logistics</a><a class="l3" href="#fluid-logistics">Fluid Logistics</a><a class="l3" href="#planned-features-not-yet-implemented-in-0-1-0">Planned Features (Not Yet Implemented in 0.1.0)</a><a class="l2" href="#how-tubeworks-fits-with-the-other-hive-mods">How Tubeworks Fits With the Other Hive Mods</a><a class="l2" href="#version-and-requirements">Version and Requirements</a></div><div class="crumbs"><a href="../../index.html">Home</a> / Tubeworks</div>
+<div class="hero"><img class="bg pix" src="../../img/hero/tubeworks.png" alt=""><div class="txt"><h1>Tubeworks</h1><p>Item and fluid pipes, filters, an Auto Crafter and a Request Terminal that crafts on demand.</p></div></div>
+<div class="kv"><div>Version documented</div><div>v0.7.2 (in development)</div><div>Minecraft / loader</div><div>Minecraft 26.1.2, NeoForge 26.1.2.130</div><div>Side</div><div>client + server (install on both)</div><div>Items &amp; blocks</div><div>42</div><div>Recipes</div><div>60</div><div>Config file</div><div>config/tubeworks-common.toml</div></div>
+<div class="chips"><a href="getting-started.html">Getting started</a><a href="progression.html">Progression walkthrough</a><a href="machines.html">Machines &amp; blocks explained</a><a href="items.html">All items &amp; blocks</a><a href="recipes.html">All recipes</a><a href="setups.html">Recommended setups</a><a href="calculators.html">Numbers &amp; calculators</a><a href="config.html">Config reference</a><a href="faq.html">Troubleshooting / FAQ</a><a href="tips.html">Pro tips</a><a href="roadmap.html">Roadmap</a><a href="changelog.html">Changelog</a></div>
+<p>Tubeworks (<code>tubeworks</code>) is a standalone item- and fluid-logistics mod built for the Hive modpack on Minecraft 26.1.2 (NeoForge). It connects chests, furnaces, hoppers, tanks, and modded machines with tiered glass-cased pipes, configurable extractors, inline filters, a six-way sorting block, world fluid pumps, and stackable vertical tanks.</p>
+<p>The mod is currently at version <code>0.6.0</code> and is still actively developed. Item and fluid logistics are playable; a world fluid drain/spigot is still <strong>planned</strong>.</p>
+<h2 id="who-tubeworks-is-for">Who Tubeworks Is For<a class="anchor" href="#who-tubeworks-is-for" aria-label="link">#</a></h2>
+<p>Tubeworks is aimed at survival players who want clean, predictable factory routing without heavy lag or opaque magic blocks:</p>
+<ul><li><strong>Builders who dislike hidden suction:</strong> pipes never pull items or fluids out of chests or machines on their own. Anything entering a pipe comes from an <strong>Item Extractor</strong> (<code>tubeworks:item_extractor</code>), a <strong>Fluid Extractor</strong> (<code>tubeworks:fluid_extractor</code>), a <strong>Pump</strong> (<code>tubeworks:pump</code>), a vanilla hopper, or a machine's own output push.</li><li><strong>Factory planners who want lossless transport:</strong> if every destination is full or blocked, items wait inside their pipe (up to 4 stacks per pipe segment) and fluids stay in the pipe network instead of popping onto the ground or being voided.</li><li><strong>Players who run standalone or full-pack worlds:</strong> every higher-tier recipe that calls for Bronze, Steel, or Titanium ingots automatically falls back to vanilla Iron or Gold recipes if Ore Crusher Industries is not installed.</li></ul>
+<h2 id="feature-summary">Feature Summary<a class="anchor" href="#feature-summary" aria-label="link">#</a></h2>
+<h3 id="item-logistics">Item Logistics<a class="anchor" href="#item-logistics" aria-label="link">#</a></h3>
+<ul><li><strong>Item pipes (8 speed tiers + ender + filter, since 0.7.2):</strong> all connect to one another. Each segment takes only so many items per second; the slowest pipe limits a line. An <strong>Ender Item Pipe</strong> needs 2 FE per item to teleport; without power its items travel at copper speed.</li></ul>
+<div class="tablewrap"><table><thead><tr><th>Item pipe</th><th>Blocks/s</th><th>Items/s</th><th>Main material</th></tr></thead><tbody><tr><td>Wooden</td><td>2</td><td>4</td><td>planks + glass</td></tr><tr><td>Tin</td><td>3</td><td>8</td><td>tin</td></tr><tr><td>Copper</td><td>4</td><td>16</td><td>copper</td></tr><tr><td>Bronze</td><td>8</td><td>32</td><td>bronze</td></tr><tr><td>Steel</td><td>16</td><td>64</td><td>steel</td></tr><tr><td>Stainless</td><td>24</td><td>128</td><td>stainless steel</td></tr><tr><td>Titanium</td><td>32</td><td>256</td><td>titanium</td></tr><tr><td>Express</td><td>48</td><td>512</td><td>high-speed steel + plexiglass</td></tr><tr><td>Ender</td><td>instant (64 blocks), 2 FE per item</td><td>128</td><td></td></tr><tr><td>Filter</td><td>4</td><td>16</td><td></td></tr></tbody></table></div>
+<ul><li><strong>Smart shortest-path routing:</strong> items travel to the nearest accepting inventory and alternate round-robin across equally distant destinations, never looping back into the inventory they came from.</li><li><strong>Item Extractor (<code>tubeworks:item_extractor</code>):</strong> pulls from the block behind it and pushes into the pipe or inventory in front. Supports pull sizes of 1 item, 16 items, 1 stack, or 4 stacks; a 9-slot ghost filter with whitelist/blacklist, exact component (NBT) matching, and tag matching; three redstone modes; and up to two <strong>Speed Cards</strong> (<code>tubeworks:speed_card</code>) to speed pulls from 20 ticks down to 10 or 5 ticks.</li><li><strong>Filters (0.3.0):</strong> match by item, tag or mod, NBT-aware, a 9-slot Filter Pipe and the portable <strong>Filter Card</strong>.</li><li><strong>Sorting Hub (<code>tubeworks:sorting_hub</code>):</strong> a zero-storage six-way router with 6 ghost filter slots for each face (Down, Up, North, South, West, East) plus a configurable default side for unmatched items.</li><li><strong>Auto Crafter (<code>tubeworks:auto_crafter</code>, 0.4.0):</strong> crafts a set recipe on a redstone pulse, while powered or always, from its own buffer.</li><li><strong>Request Terminal (<code>tubeworks:request_terminal</code>, 0.4.0):</strong> ask for any stored item and it travels to you; what is missing is crafted on demand by connected Auto Crafters.</li><li><strong>Wrench (<code>tubeworks:wrench</code>):</strong> right-click any pipe face to disconnect or reconnect that arm, sneak-right-click a pipe face to mark it input-only, or right-click extractors to rotate their output side.</li></ul>
+<ul><li><strong>Pipe dressing (0.6.0):</strong> dye pipes into separate networks, add a <strong>Clear Pipe Casing</strong> to see items and fluid inside, or hide a pipe behind a <strong>Pipe Cover</strong> that looks like any full block.</li></ul>
+<h3 id="fluid-logistics">Fluid Logistics<a class="anchor" href="#fluid-logistics" aria-label="link">#</a></h3>
+<ul><li><strong>Fluid pipes (8 tiers since 0.7.2):</strong> all connect to one another (never to item pipes). Acids (such as Chemworks acids) need stainless or better.</li></ul>
+<div class="tablewrap"><table><thead><tr><th>Fluid pipe</th><th>mB/t</th><th>Hot fluids</th><th>Gases</th><th>Acids</th></tr></thead><tbody><tr><td>Terracotta</td><td>25</td><td>no</td><td>no</td><td>no</td></tr><tr><td>Lead</td><td>100</td><td>no</td><td>yes</td><td>no</td></tr><tr><td>Copper</td><td>250</td><td>no</td><td>yes</td><td>no</td></tr><tr><td>Bronze</td><td>500</td><td>yes</td><td>yes</td><td>no</td></tr><tr><td>Steel</td><td>1,000</td><td>yes</td><td>yes</td><td>no</td></tr><tr><td>Stainless</td><td>2,000</td><td>yes</td><td>yes</td><td>yes</td></tr><tr><td>Titanium</td><td>4,000</td><td>yes</td><td>yes</td><td>yes</td></tr><tr><td>Pressurised</td><td>16,000</td><td>yes</td><td>yes</td><td>yes</td></tr></tbody></table></div>
+<ul><li><strong>Fluid Extractor (<code>tubeworks:fluid_extractor</code>):</strong> pulls fluid from the tank or machine behind it into the pipe or container in front at up to 1,000 mB/t (capped by the pipe in front), with a 1-slot ghost fluid filter and three redstone modes.</li><li><strong>Pump (<code>tubeworks:pump</code>):</strong> drains world fluid source blocks and pushes them into any adjacent fluid pipe or tank. Since 0.7.1 it is slow and powered: 0.25 water sources/s, radius 8, 8 FE/t, 4,000 mB internal tank. Three higher tiers, the <strong>Steel</strong>, <strong>Stainless</strong> and <strong>Titanium Pump</strong> (0.5, 1 and 2 water sources/s; radius 16, 32 and 48), also come with an upgrade kit. Every pump has 4 card slots.</li><li><strong>Tank (<code>tubeworks:tank</code>):</strong> stores 16,000 mB (16 buckets) per block and merges vertically into a single tall tank column with shared capacity (fills from the bottom, drains from the top), with bucket right-click interaction and visible fluid fill levels.</li></ul>
+<ul><li><strong>Big fluids (0.5.0):</strong> the <strong>Large Tank</strong> multiblock (32,000 mB per inside block), <strong>Fluid Valve</strong>, <strong>Fluid Meter</strong> and gas support.</li></ul>
+<h3 id="planned-features-not-yet-implemented-in-0-1-0">Planned Features (Not Yet Implemented in 0.1.0)<a class="anchor" href="#planned-features-not-yet-implemented-in-0-1-0" aria-label="link">#</a></h3>
+<ul><li><strong>Drain / Spigot (planned):</strong> a block to place piped fluids back into the world or into cauldrons.</li><li><strong>Priority for fluids (not implemented):</strong> pipe priority, overflow and round-robin (since <code>0.5.5</code>) apply to item pipes only.</li><li><strong>Machine Auto-output toggles in companion Hive mods (planned):</strong> direct push-to-pipe toggles on Ore Crusher, Voltworks, and Rubber Trees machines are planned for their upcoming releases (starting with Ore Crusher 0.7).</li><li><strong>Client visual verification (in progress):</strong> in-transit item rendering inside pipes, tank fluid rendering, and code-drawn GUIs are implemented in <code>0.1.0</code> and await full in-client visual testing; fluid pipes do not yet render liquid inside the glass window on the client (Jade displays their contents).</li></ul>
+<h2 id="how-tubeworks-fits-with-the-other-hive-mods">How Tubeworks Fits With the Other Hive Mods<a class="anchor" href="#how-tubeworks-fits-with-the-other-hive-mods" aria-label="link">#</a></h2>
+<p>Tubeworks uses NeoForge's standard item, fluid, and energy capabilities (<code>Capabilities.Item.BLOCK</code>, <code>Capabilities.Fluid.BLOCK</code>, and <code>Capabilities.Energy.BLOCK</code>), so it plugs directly into every Hive mod as well as vanilla blocks:</p>
+<div class="tablewrap"><table><thead><tr><th>Mod</th><th>How Tubeworks Connects</th></tr></thead><tbody><tr><td><strong>Ore Crusher Industries</strong></td><td>Provides Bronze (<code>#c:ingots/bronze</code>), Steel (<code>#c:ingots/steel</code>), and Titanium (<code>#c:ingots/titanium</code>) ingots for mid- and late-tier pipes. Tubeworks item pipes and <strong>Item Extractors</strong> feed ores into the top of Ore Crushers and Alloy Smelters, fuel into the sides, and pull dust or ingots from the bottom. In Ore Crusher 0.7 (<strong>planned</strong>), machines gain an Auto-output toggle that pushes directly into Tubeworks pipes, and the Gas Furnace's 4,000 mB internal fuel tank accepts data-driven fluid fuels through Tubeworks fluid pipes.</td></tr><tr><td><strong>Voltworks</strong></td><td>By default the <strong>Item Extractor</strong> runs completely free (<code>0 FE</code>), while the <strong>Pump</strong> uses <code>pumpEnergy = 8</code> FE/t and needs power from any Voltworks generator, battery, or cable. Server owners can enable <code>extractorFePerOperation</code> in <code>config/tubeworks-common.toml</code> and set <code>pumpEnergy</code> in <code>config/tubeworks-fluid.toml</code>. In turn, Tubeworks <strong>Item Extractors</strong> can keep Voltworks Coal Generators and Biomass Generators topped up with fuel, and <strong>Pumps</strong> plus <strong>Tanks</strong> can stockpile water or lava for fluid-based setups.</td></tr><tr><td><strong>Rubber Trees</strong></td><td>Tubeworks item pipes can move harvested Rubber Logs into the <strong>Resin Extractor</strong> (part 2 of Rubber Trees) and route Sticky Resin to furnaces or blast furnaces to smelt into Rubber for Voltworks insulated cables.</td></tr><tr><td><strong>Vanilla &amp; Other Mods</strong></td><td>Works out of the box with vanilla chests, barrels, hoppers, furnaces, blast furnaces, smokers, and any third-party NeoForge mod exposing standard item, fluid, or FE capabilities.</td></tr></tbody></table></div>
+<h2 id="version-and-requirements">Version and Requirements<a class="anchor" href="#version-and-requirements" aria-label="link">#</a></h2>
+<div class="tablewrap"><table><thead><tr><th>Requirement</th><th>Value</th></tr></thead><tbody><tr><td><strong>Mod ID</strong></td><td><code>tubeworks</code></td></tr><tr><td><strong>Mod Version</strong></td><td><code>0.5.0</code></td></tr><tr><td><strong>Minecraft</strong></td><td><code>26.1.2</code> (<code>[26.1.2,26.2)</code>)</td></tr><tr><td><strong>Mod Loader</strong></td><td>NeoForge <code>26.1.2.130</code> or newer</td></tr><tr><td><strong>Required Dependencies</strong></td><td>Hive Core <code>0.3.1</code>+</td></tr><tr><td><strong>Optional Integrations</strong></td><td><strong>Jade</strong> (<code>26.1.12</code>) for live HUD info on pipes, extractors, hubs, pumps, and tanks; <strong>Ore Crusher Industries</strong> for alloy/titanium pipe recipes; <strong>Voltworks</strong> if optional FE costs are enabled</td></tr><tr><td><strong>Config Files</strong></td><td><code>config/tubeworks-common.toml</code> (item side) and <code>config/tubeworks-fluid.toml</code> (fluid side)</td></tr></tbody></table></div>
+<h2 id="gallery">Gallery</h2><figure class="shot ph"><div class="ph-box"><b>Screenshot pending</b><span>Pipe tiers</span><small>scene id: pipes</small></div></figure>
+<h2 id="contents">What is in the mod</h2>
+<h3 id="other">Other <span class="legend">(42)</span></h3><div class="grid"><a class="tile" href="../../mods/tubeworks/items/auto_crafter.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/auto_crafter.png" alt="">Auto Crafter</a><a class="tile" href="../../mods/tubeworks/items/bronze_fluid_pipe.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/bronze_fluid_pipe.png" alt="">Bronze Fluid Pipe</a><a class="tile" href="../../mods/tubeworks/items/bronze_item_pipe.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/bronze_item_pipe.png" alt="">Bronze Item Pipe</a><a class="tile" href="../../mods/tubeworks/items/pipe_glass.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/pipe_glass.png" alt="">Clear Pipe Casing</a><a class="tile" href="../../mods/tubeworks/items/copper_fluid_pipe.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/copper_fluid_pipe.png" alt="">Copper Fluid Pipe</a><a class="tile" href="../../mods/tubeworks/items/copper_item_pipe.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/copper_item_pipe.png" alt="">Copper Item Pipe</a><a class="tile" href="../../mods/tubeworks/items/ender_item_pipe.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/ender_item_pipe.png" alt="">Ender Item Pipe</a><a class="tile" href="../../mods/tubeworks/items/express_item_pipe.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/express_item_pipe.png" alt="">Express Item Pipe</a><a class="tile" href="../../mods/tubeworks/items/filter_card.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/filter_card.png" alt="">Filter Card</a><a class="tile" href="../../mods/tubeworks/items/filter_pipe.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/filter_pipe.png" alt="">Filter Pipe</a><a class="tile" href="../../mods/tubeworks/items/fluid_extractor.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/fluid_extractor.png" alt="">Fluid Extractor</a><a class="tile" href="../../mods/tubeworks/items/fluid_meter.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/fluid_meter.png" alt="">Fluid Meter</a><a class="tile" href="../../mods/tubeworks/items/fluid_valve.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/fluid_valve.png" alt="">Fluid Valve</a><a class="tile" href="../../mods/tubeworks/items/item_extractor.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/item_extractor.png" alt="">Item Extractor</a><a class="tile" href="../../mods/tubeworks/items/tank_controller.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/tank_controller.png" alt="">Large Tank Controller</a><a class="tile" href="../../mods/tubeworks/items/lead_fluid_pipe.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/lead_fluid_pipe.png" alt="">Lead Fluid Pipe</a><a class="tile" href="../../mods/tubeworks/items/pipe_cover.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/pipe_cover.png" alt="">Pipe Cover</a><a class="tile" href="../../mods/tubeworks/items/pressurized_fluid_pipe.html"><img class="pix" loading="lazy" src="../../img/icons/tubeworks/pressurized_fluid_pipe.png" alt="">Pressurised Fluid Pipe</a></div>
+<p class="legend">+ 24 more in <a href="items.html#other">All items</a>.</p>
+<footer>Hive Mods Wiki &middot; generated from the mod sources (Minecraft 26.1.2, NeoForge 26.1.2.130) &middot; numbers come from the code and config defaults &middot; <a href="../../about.html">about</a></footer></main></div></body></html>

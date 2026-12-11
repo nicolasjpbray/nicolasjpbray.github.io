@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voltworks: machines - Hive Mods Wiki</title><meta name="description" content="Machines of Voltworks">
+<link rel="icon" href="../../img/favicon.png"><link rel="stylesheet" href="../../css/style.css"><script src="../../js/app.js"></script><script src="../../search-index.js" defer></script></head>
+<body data-root="../../"><header class="top"><button id="menu-btn" aria-label="Menu">&#9776;</button>
+<a class="logo" href="../../index.html"><img class="pix" src="../../img/favicon.png" alt=""><span>Hive Mods Wiki</span></a>
+<div class="search"><input id="q" type="search" placeholder="Search items, machines, recipes, guides...  ( / )" autocomplete="off"><div id="results"></div></div>
+<button id="theme-btn">Dark</button></header>
+<div class="layout"><nav class="side"><a href="../../index.html" class="">Home</a>
+<details><summary><i style="background:#6fae5a"></i>Villageworks</summary>
+<a href="../../mods/villageworks/index.html" class="">Overview</a>
+<a href="../../mods/villageworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/villageworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/villageworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/villageworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/villageworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/villageworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/villageworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/villageworks/config.html" class="">Config reference</a>
+<a href="../../mods/villageworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/villageworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/villageworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/villageworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#d98c3a"></i>Ore Crusher</summary>
+<a href="../../mods/orecrusher/index.html" class="">Overview</a>
+<a href="../../mods/orecrusher/getting-started.html" class="">Getting started</a>
+<a href="../../mods/orecrusher/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/orecrusher/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/orecrusher/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/orecrusher/recipes.html" class="">All recipes</a>
+<a href="../../mods/orecrusher/setups.html" class="">Recommended setups</a>
+<a href="../../mods/orecrusher/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/orecrusher/config.html" class="">Config reference</a>
+<a href="../../mods/orecrusher/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/orecrusher/tips.html" class="">Pro tips</a>
+<a href="../../mods/orecrusher/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/orecrusher/changelog.html" class="">Changelog</a>
+</details>
+<details open><summary><i style="background:#46a3e6"></i>Voltworks</summary>
+<a href="../../mods/voltworks/index.html" class="">Overview</a>
+<a href="../../mods/voltworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/voltworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/voltworks/machines.html" class="cur">Machines &amp; blocks explained</a>
+<a href="../../mods/voltworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/voltworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/voltworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/voltworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/voltworks/config.html" class="">Config reference</a>
+<a href="../../mods/voltworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/voltworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/voltworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/voltworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8fb339"></i>Rubber Trees</summary>
+<a href="../../mods/rubbertrees/index.html" class="">Overview</a>
+<a href="../../mods/rubbertrees/getting-started.html" class="">Getting started</a>
+<a href="../../mods/rubbertrees/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/rubbertrees/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/rubbertrees/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/rubbertrees/recipes.html" class="">All recipes</a>
+<a href="../../mods/rubbertrees/setups.html" class="">Recommended setups</a>
+<a href="../../mods/rubbertrees/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/rubbertrees/config.html" class="">Config reference</a>
+<a href="../../mods/rubbertrees/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/rubbertrees/tips.html" class="">Pro tips</a>
+<a href="../../mods/rubbertrees/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/rubbertrees/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b86adf"></i>Tubeworks</summary>
+<a href="../../mods/tubeworks/index.html" class="">Overview</a>
+<a href="../../mods/tubeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tubeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tubeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tubeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tubeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tubeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tubeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tubeworks/config.html" class="">Config reference</a>
+<a href="../../mods/tubeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tubeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tubeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tubeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#35b8c8"></i>Hullworks</summary>
+<a href="../../mods/hullworks/index.html" class="">Overview</a>
+<a href="../../mods/hullworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/hullworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/hullworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/hullworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/hullworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/hullworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/hullworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/hullworks/config.html" class="">Config reference</a>
+<a href="../../mods/hullworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/hullworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/hullworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/hullworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#e8c020"></i>Autoworks</summary>
+<a href="../../mods/autoworks/index.html" class="">Overview</a>
+<a href="../../mods/autoworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/autoworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/autoworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/autoworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/autoworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/autoworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/autoworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/autoworks/config.html" class="">Config reference</a>
+<a href="../../mods/autoworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/autoworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/autoworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/autoworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7fc8e8"></i>Buildworks</summary>
+<a href="../../mods/buildworks/index.html" class="">Overview</a>
+<a href="../../mods/buildworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/buildworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/buildworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/buildworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/buildworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/buildworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/buildworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/buildworks/config.html" class="">Config reference</a>
+<a href="../../mods/buildworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/buildworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/buildworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/buildworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c9a05a"></i>Stowage</summary>
+<a href="../../mods/stowage/index.html" class="">Overview</a>
+<a href="../../mods/stowage/getting-started.html" class="">Getting started</a>
+<a href="../../mods/stowage/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/stowage/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/stowage/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/stowage/recipes.html" class="">All recipes</a>
+<a href="../../mods/stowage/setups.html" class="">Recommended setups</a>
+<a href="../../mods/stowage/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/stowage/config.html" class="">Config reference</a>
+<a href="../../mods/stowage/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/stowage/tips.html" class="">Pro tips</a>
+<a href="../../mods/stowage/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/stowage/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#2fd6c4"></i>Gateworks</summary>
+<a href="../../mods/gateworks/index.html" class="">Overview</a>
+<a href="../../mods/gateworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/gateworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/gateworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/gateworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/gateworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/gateworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/gateworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/gateworks/config.html" class="">Config reference</a>
+<a href="../../mods/gateworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/gateworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/gateworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/gateworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b07a3c"></i>Engineworks</summary>
+<a href="../../mods/engineworks/index.html" class="">Overview</a>
+<a href="../../mods/engineworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/engineworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/engineworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/engineworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/engineworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/engineworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/engineworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/engineworks/config.html" class="">Config reference</a>
+<a href="../../mods/engineworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/engineworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/engineworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/engineworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3a"></i>Petroworks</summary>
+<a href="../../mods/petroworks/index.html" class="">Overview</a>
+<a href="../../mods/petroworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/petroworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/petroworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/petroworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/petroworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/petroworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/petroworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/petroworks/config.html" class="">Config reference</a>
+<a href="../../mods/petroworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/petroworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/petroworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/petroworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#ffd966"></i>Lightworks</summary>
+<a href="../../mods/lightworks/index.html" class="">Overview</a>
+<a href="../../mods/lightworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/lightworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/lightworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/lightworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/lightworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/lightworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/lightworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/lightworks/config.html" class="">Config reference</a>
+<a href="../../mods/lightworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/lightworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/lightworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/lightworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c0503a"></i>Railworks</summary>
+<a href="../../mods/railworks/index.html" class="">Overview</a>
+<a href="../../mods/railworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/railworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/railworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/railworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/railworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/railworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/railworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/railworks/config.html" class="">Config reference</a>
+<a href="../../mods/railworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/railworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/railworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/railworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f7a3a"></i>Timberworks</summary>
+<a href="../../mods/timberworks/index.html" class="">Overview</a>
+<a href="../../mods/timberworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/timberworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/timberworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/timberworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/timberworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/timberworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/timberworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/timberworks/config.html" class="">Config reference</a>
+<a href="../../mods/timberworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/timberworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/timberworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/timberworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6b3b"></i>Mapworks</summary>
+<a href="../../mods/mapworks/index.html" class="">Overview</a>
+<a href="../../mods/mapworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/mapworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/mapworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/mapworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/mapworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/mapworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/mapworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/mapworks/config.html" class="">Config reference</a>
+<a href="../../mods/mapworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/mapworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/mapworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/mapworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8713d"></i>Furnishworks</summary>
+<a href="../../mods/furnishworks/index.html" class="">Overview</a>
+<a href="../../mods/furnishworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/furnishworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/furnishworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/furnishworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/furnishworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/furnishworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/furnishworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/furnishworks/config.html" class="">Config reference</a>
+<a href="../../mods/furnishworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/furnishworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/furnishworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/furnishworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c8553d"></i>Birdsong</summary>
+<a href="../../mods/birdsong/index.html" class="">Overview</a>
+<a href="../../mods/birdsong/getting-started.html" class="">Getting started</a>
+<a href="../../mods/birdsong/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/birdsong/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/birdsong/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/birdsong/recipes.html" class="">All recipes</a>
+<a href="../../mods/birdsong/setups.html" class="">Recommended setups</a>
+<a href="../../mods/birdsong/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/birdsong/config.html" class="">Config reference</a>
+<a href="../../mods/birdsong/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/birdsong/tips.html" class="">Pro tips</a>
+<a href="../../mods/birdsong/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/birdsong/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b0741f"></i>Cellarworks</summary>
+<a href="../../mods/cellarworks/index.html" class="">Overview</a>
+<a href="../../mods/cellarworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/cellarworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/cellarworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/cellarworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/cellarworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/cellarworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/cellarworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/cellarworks/config.html" class="">Config reference</a>
+<a href="../../mods/cellarworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/cellarworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/cellarworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/cellarworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c0632b"></i>Harvestworks</summary>
+<a href="../../mods/harvestworks/index.html" class="">Overview</a>
+<a href="../../mods/harvestworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/harvestworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/harvestworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/harvestworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/harvestworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/harvestworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/harvestworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/harvestworks/config.html" class="">Config reference</a>
+<a href="../../mods/harvestworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/harvestworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/harvestworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/harvestworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8742f"></i>Bakeworks</summary>
+<a href="../../mods/bakeworks/index.html" class="">Overview</a>
+<a href="../../mods/bakeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/bakeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/bakeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/bakeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/bakeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/bakeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/bakeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/bakeworks/config.html" class="">Config reference</a>
+<a href="../../mods/bakeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/bakeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/bakeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/bakeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7a5c8e"></i>Dungeonworks</summary>
+<a href="../../mods/dungeonworks/index.html" class="">Overview</a>
+<a href="../../mods/dungeonworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/dungeonworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/dungeonworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/dungeonworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/dungeonworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/dungeonworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/dungeonworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/dungeonworks/config.html" class="">Config reference</a>
+<a href="../../mods/dungeonworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/dungeonworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/dungeonworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/dungeonworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a8f96"></i>Fenceworks</summary>
+<a href="../../mods/fenceworks/index.html" class="">Overview</a>
+<a href="../../mods/fenceworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/fenceworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/fenceworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/fenceworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/fenceworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/fenceworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/fenceworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/fenceworks/config.html" class="">Config reference</a>
+<a href="../../mods/fenceworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/fenceworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/fenceworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/fenceworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3b"></i>Ranchworks</summary>
+<a href="../../mods/ranchworks/index.html" class="">Overview</a>
+<a href="../../mods/ranchworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/ranchworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/ranchworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/ranchworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/ranchworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/ranchworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/ranchworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/ranchworks/config.html" class="">Config reference</a>
+<a href="../../mods/ranchworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/ranchworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/ranchworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/ranchworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#5aa9d6"></i>Skyworks</summary>
+<a href="../../mods/skyworks/index.html" class="">Overview</a>
+<a href="../../mods/skyworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/skyworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/skyworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/skyworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/skyworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/skyworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/skyworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/skyworks/config.html" class="">Config reference</a>
+<a href="../../mods/skyworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/skyworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/skyworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/skyworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#1f7a8c"></i>Tideworks</summary>
+<a href="../../mods/tideworks/index.html" class="">Overview</a>
+<a href="../../mods/tideworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tideworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tideworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tideworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tideworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tideworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tideworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tideworks/config.html" class="">Config reference</a>
+<a href="../../mods/tideworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tideworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tideworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tideworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f8a3c"></i>Groveworks</summary>
+<a href="../../mods/groveworks/index.html" class="">Overview</a>
+<a href="../../mods/groveworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/groveworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/groveworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/groveworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/groveworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/groveworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/groveworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/groveworks/config.html" class="">Config reference</a>
+<a href="../../mods/groveworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/groveworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/groveworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/groveworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4a76b8"></i>Weatherworks</summary>
+<a href="../../mods/weatherworks/index.html" class="">Overview</a>
+<a href="../../mods/weatherworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/weatherworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/weatherworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/weatherworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/weatherworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/weatherworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/weatherworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/weatherworks/config.html" class="">Config reference</a>
+<a href="../../mods/weatherworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/weatherworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/weatherworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/weatherworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#2f6f5e"></i>Nightchorus</summary>
+<a href="../../mods/nightchorus/index.html" class="">Overview</a>
+<a href="../../mods/nightchorus/getting-started.html" class="">Getting started</a>
+<a href="../../mods/nightchorus/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/nightchorus/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/nightchorus/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/nightchorus/recipes.html" class="">All recipes</a>
+<a href="../../mods/nightchorus/setups.html" class="">Recommended setups</a>
+<a href="../../mods/nightchorus/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/nightchorus/config.html" class="">Config reference</a>
+<a href="../../mods/nightchorus/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/nightchorus/tips.html" class="">Pro tips</a>
+<a href="../../mods/nightchorus/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/nightchorus/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b86b3a"></i>Chemworks</summary>
+<a href="../../mods/chemworks/index.html" class="">Overview</a>
+<a href="../../mods/chemworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/chemworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/chemworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/chemworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/chemworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/chemworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/chemworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/chemworks/config.html" class="">Config reference</a>
+<a href="../../mods/chemworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/chemworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/chemworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/chemworks/changelog.html" class="">Changelog</a>
+</details>
+<h4>Cross-mod guides</h4>
+<a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
+<a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
+<a href="../../guides/power-planning.html" class="" style="padding-left:12px">Power planning cheat sheet</a>
+<a href="../../guides/the-pack.html" class="" style="padding-left:12px">The Pack</a>
+<a href="../../guides/hive-guide.html" class="" style="padding-left:12px">The Hive Guide</a>
+<h4>Bannerlord</h4>
+<a href="../../bannerlord/index.html" class="" style="padding-left:12px">Bannerlord overview</a>
+<a href="../../bannerlord/soma-overview.html" class="" style="padding-left:12px">Soma overview</a>
+<a href="../../bannerlord/soma-races.html" class="" style="padding-left:12px">Soma: Races</a>
+<a href="../../bannerlord/soma-giants.html" class="" style="padding-left:12px">Soma: Giants</a>
+<a href="../../bannerlord/soma-physics.html" class="" style="padding-left:12px">Soma: Physics</a>
+<a href="../../bannerlord/giant-weapons.html" class="" style="padding-left:12px">Giant Weapons</a>
+<a href="../../bannerlord/bannerlord-install.html" class="" style="padding-left:12px">Install, FAQ &amp; builds</a>
+<a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
+<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#cables-and-the-power-network">Cables and the Power Network</a><a class="l3" href="#network-routing-and-overcurrent-rules">Network Routing and Overcurrent Rules</a><a class="l3" href="#burnt-cables-and-cable-scrap">Burnt Cables and Cable Scrap</a><a class="l2" href="#transformers-and-voltage-tiers-0-4-0">Transformers and Voltage Tiers (0.4.0)</a><a class="l2" href="#generators">Generators</a><a class="l3" href="#coal-generator-voltworks-coal-generator">Coal Generator (voltworks:coalgenerator)</a><a class="l3" href="#biomass-generator-voltworks-biomass-generator">Biomass Generator (voltworks:biomassgenerator)</a><a class="l3" href="#geothermal-generator-voltworks-geothermal-generator">Geothermal Generator (voltworks:geothermalgenerator)</a><a class="l3" href="#solar-panels-voltworks-solar-panel-basic-solar-panel-medium-solar-panel-advanced">Solar Panels (voltworks:solarpanelbasic, solarpanelmedium, solarpaneladvanced)</a><a class="l3" href="#wind-turbine-voltworks-wind-turbine">Wind Turbine (voltworks:windturbine)</a><a class="l3" href="#water-turbine-voltworks-water-turbine">Water Turbine (voltworks:waterturbine)</a><a class="l3" href="#thermoelectric-generator-voltworks-thermoelectric-generator">Thermoelectric Generator (voltworks:thermoelectricgenerator)</a><a class="l3" href="#creative-generator-voltworks-creative-generator">Creative Generator (voltworks:creativegenerator)</a><a class="l2" href="#fluid-generators-0-4-2">Fluid Generators (0.4.2)</a><a class="l3" href="#liquid-fuel-generator-voltworks-liquid-fuel-generator">Liquid-Fuel Generator (voltworks:liquidfuelgenerator)</a><a class="l3" href="#boiler-voltworks-boiler-and-steam-turbine-voltworks-steam-turbine">Boiler (voltworks:boiler) and Steam Turbine (voltworks:steamturbine)</a><a class="l2" href="#generators-ii-0-5-3">Generators II (0.5.3)</a><a class="l2" href="#red-alloy-wiring-0-4-5">Red Alloy Wiring (0.4.5)</a><a class="l2" href="#meters-and-wireless-0-5-0">Meters and Wireless (0.5.0)</a><a class="l3" href="#energy-meter-voltworks-energy-meter">Energy Meter (voltworks:energymeter)</a><a class="l3" href="#wireless-charger-voltworks-wireless-charger">Wireless Charger (voltworks:wirelesscharger)</a><a class="l3" href="#energy-comparator-voltworks-energy-comparator">Energy Comparator (voltworks:energycomparator)</a><a class="l3" href="#power-cell-voltworks-power-cell">Power Cell (voltworks:powercell)</a><a class="l2" href="#portable-power-cells-0-5-2">Portable Power Cells (0.5.2)</a><a class="l2" href="#batteries-and-storage">Batteries and Storage</a><a class="l2" href="#lithium-battery-rate-upgrades-and-the-battery-bank-0-6-0">Lithium Battery, Rate Upgrades and the Battery Bank (0.6.0)</a><a class="l2" href="#protection-devices-and-tools">Protection Devices and Tools</a><a class="l3" href="#circuit-breaker-voltworks-circuit-breaker">Circuit Breaker (voltworks:circuitbreaker)</a><a class="l3" href="#fuse-holder-voltworks-fuse-holder-and-fuses">Fuse Holder (voltworks:fuseholder) and Fuses</a><a class="l3" href="#multimeter-voltworks-multimeter-and-voltworks-probe">Multimeter (voltworks:multimeter) and /voltworks probe</a><a class="l2" href="#insulated-wire-voltworks-insulated-wire-16-colours">Insulated wire (voltworks:&lt;colour&gt;insulatedwire, 16 colours)</a><a class="l2" href="#bundled-cable-voltworks-bundled-cable">Bundled Cable (voltworks:bundledcable)</a><a class="l2" href="#logic-gates-0-5-5">Logic gates (0.5.5)</a><a class="l2" href="#reference">Reference cards</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/voltworks/index.html">Voltworks</a> / Machines &amp; blocks explained</div>
+<h1>Voltworks - machines &amp; blocks explained</h1>
+<p>This reference documents every block and item in Voltworks with its default stats, GUI slots, side I/O, redstone behaviour, and config keys. All numbers reflect the default values in <code>config/voltworks-common.toml</code>.</p>
+<h2 id="cables-and-the-power-network">Cables and the Power Network<a class="anchor" href="#cables-and-the-power-network" aria-label="link">#</a></h2>
+<p>Voltworks includes 8 cable blocks that freely connect to one another and to any adjacent block exposing NeoForge's <code>Capabilities.Energy.BLOCK</code> capability on the facing side. Cables have no GUI, require no specific tool tier to break (hardness 1.0, pickaxe-mineable), and drop themselves.</p>
+<div class="tablewrap"><table><thead><tr><th>Display Name</th><th>Registry ID</th><th>Capacity (FE/t)</th><th>Loss / Block</th><th>Delivered (16 / 64 blk)</th><th>Bare / Fire Risk</th><th>Special Rule</th></tr></thead><tbody><tr><td>Tin Cable</td><td><code>voltworks:tin_cable</code></td><td>64</td><td>1.70%</td><td>76.01% / 33.38%</td><td>Bare (ignites when hot)</td><td>Burns into <code>burnt_tin_cable</code></td></tr><tr><td>Copper Cable</td><td><code>voltworks:copper_cable</code></td><td>256</td><td>0.25%</td><td>96.07% / 85.20%</td><td>Bare (ignites when hot)</td><td>Burns into <code>burnt_copper_cable</code></td></tr><tr><td>Insulated Copper Cable</td><td><code>voltworks:insulated_copper_cable</code></td><td>256</td><td>0.10%</td><td>98.41% / 93.80%</td><td>Insulated (no fire)</td><td>Burns into <code>burnt_copper_cable</code></td></tr><tr><td>Aluminum Cable</td><td><code>voltworks:aluminum_cable</code></td><td>1,024</td><td>0.40%</td><td>93.79% / 77.37%</td><td>Bare (ignites when hot)</td><td>Burns into <code>burnt_aluminum_cable</code></td></tr><tr><td>Silver Cable</td><td><code>voltworks:silver_cable</code></td><td>1,024</td><td>0.15%</td><td>97.63% / 90.84%</td><td>Bare (ignites when hot)</td><td>Burns into <code>burnt_silver_cable</code>; requires <code>#c:ingots/silver</code></td></tr><tr><td>Gold Cable</td><td><code>voltworks:gold_cable</code></td><td>4,096</td><td>0.36%</td><td>94.39% / 79.39%</td><td>Bare (ignites when hot)</td><td>Burns into <code>burnt_gold_cable</code></td></tr><tr><td>Titanium HV Cable</td><td><code>voltworks:titanium_cable</code></td><td>16,384</td><td>0.05%</td><td>99.20% / 96.85%</td><td>Insulated (no fire)</td><td>Heats only above <strong>200% load</strong> (32,768 FE/t); burns into <code>burnt_titanium_cable</code></td></tr><tr><td>Superconductor Cable</td><td><code>voltworks:superconductor_cable</code></td><td>65,536</td><td>0.00%</td><td>100.00% / 100.00%</td><td>Insulated (no fire)</td><td>Never heats or burns; <strong>quenches</strong> for 200 ticks (10 s) above capacity</td></tr></tbody></table></div>
+<h3 id="network-routing-and-overcurrent-rules">Network Routing and Overcurrent Rules<a class="anchor" href="#network-routing-and-overcurrent-rules" aria-label="link">#</a></h3>
+<ul><li><strong>Routing:</strong> Runs at the end of every server tick over loaded chunks only (maximum path length <code>maxPathLength</code> = <strong>512</strong> blocks). Endpoints are classified as Producer, Consumer, or Storage. Distribution runs in three phases: (1) Producers -&gt; Consumers, (2) surplus Producers -&gt; Storages, (3) Storages -&gt; Consumers still short. Storage never transfers directly to another Storage. Paths pick the fewest hops first, breaking ties by lower loss; sinks are served nearest-first.</li><li><strong>Distance Loss:</strong> Path efficiency equals the product of <code>(1 - loss)</code> across every cable block on the route (including both end cables). Lost energy is extracted from the source and discarded. A per-route fractional carry keeps long-term delivery exact.</li><li><strong>Load &amp; Heat (<code>overload_mode = burn</code> default):</strong> The network may push up to <code>max_overload_factor</code> (<strong>4x</strong>) a cable's capacity. Segment <strong>load</strong> is measured on <strong>delivered</strong> FE (after loss), so a sink drawing exactly 100% of a cable's rating never overheats the line. Above 100% (or 200% for Titanium HV):</li><ul><li><code>&lt;= 100%</code> (<code>normal</code>): cools back to 0% heat in <strong>30 s</strong> (<code>cool_seconds</code>).</li><li><code>101%-150%</code> (<code>warm</code>): faint glow particles; burns out in <strong>30 s</strong> (<code>warm_burn_seconds</code>).</li><li><code>151%-300%</code> (<code>hot</code>): smoke + sizzle sound; burn time scales linearly from <strong>30 s down to 5 s</strong> (<code>hot_min_burn_seconds</code>); bare cables have a 1/20 chance per tick to ignite adjacent flammable blocks.</li><li><code>&gt; 300%</code> (<code>CRITICAL</code>): electric sparks; burns out in <strong>1.0 s</strong> (<code>critical_burn_seconds</code>).</li></ul><li><strong>Overload Modes &amp; Electrocution:</strong> <code>overload_mode = cap</code> hard-caps flow at 100% capacity with no heating or quenching; <code>explode</code> triggers a small block-breaking explosion (strength 1.0) on burnout. <code>electrocution</code> defaults to <code>false</code>; when enabled, bare cables carrying more than <code>electrocution_threshold</code> (<strong>1,000 FE/t</strong>) deal 2.0 lightning damage to touching living entities.</li></ul>
+<h3 id="burnt-cables-and-cable-scrap">Burnt Cables and Cable Scrap<a class="anchor" href="#burnt-cables-and-cable-scrap" aria-label="link">#</a></h3>
+<p>When a cable reaches 100% heat it transforms into a non-conducting charred stub (<code>voltworks:burnt_tin_cable</code>, <code>burnt_copper_cable</code>, <code>burnt_aluminum_cable</code>, <code>burnt_gold_cable</code>, <code>burnt_titanium_cable</code>, <code>burnt_silver_cable</code>; no block item). Breaking a burnt cable drops <strong>1-2</strong> matching Cable Scrap (<code>voltworks:tin_cable_scrap</code>, <code>copper_cable_scrap</code>, <code>aluminum_cable_scrap</code>, <code>gold_cable_scrap</code>, <code>titanium_cable_scrap</code>, <code>silver_cable_scrap</code>), which smelt in a furnace (100 ticks, 0.1 XP) into 1 metal nugget each (vanilla nuggets for copper/gold; Ore Crusher nuggets for tin/aluminum/titanium/silver when <code>orecrusher</code> is loaded).</p>
+<p>(source: <code>src/main/java/com/hive/voltworks/VoltConfig.java</code>, <code>src/main/java/com/hive/voltworks/ModContent.java</code>, <code>src/main/java/com/hive/voltworks/network/CableNetworks.java</code>, <code>src/main/java/com/hive/voltworks/data/ModBlockLoot.java</code>, <code>src/main/java/com/hive/voltworks/data/ModRecipes.java</code>)</p>
+<h2 id="transformers-and-voltage-tiers-0-4-0">Transformers and Voltage Tiers (0.4.0)<a class="anchor" href="#transformers-and-voltage-tiers-0-4-0" aria-label="link">#</a></h2>
+<div class="tablewrap"><table><thead><tr><th>Block</th><th>Registry ID</th><th>Low side</th><th>High side</th><th>Converts up to</th><th>Loss</th><th>Recipe</th></tr></thead><tbody><tr><td>MV Transformer</td><td><code>voltworks:mv_transformer</code></td><td>LV</td><td>MV</td><td>4,096 FE/t</td><td>1%</td><td>iron ingot, redstone, copper cable, iron block (<code>IRI / CBC / IRI</code>)</td></tr><tr><td>HV Transformer</td><td><code>voltworks:hv_transformer</code></td><td>LV</td><td>HV</td><td>65,536 FE/t</td><td>1%</td><td>titanium ingot, gold cable, MV transformer (<code>TAT / AMA / TAT</code>)</td></tr></tbody></table></div>
+<p>The <strong>front</strong> is the high-voltage terminal, the <strong>back</strong> is the LV terminal, the other four sides do nothing. When you place one, the front points away from you. Right-click with an empty hand to switch <strong>step up</strong> / <strong>step down</strong>.</p>
+<div class="tablewrap"><table><thead><tr><th>Line voltage</th><th>Cables rated for it</th><th>Capacity</th><th>Loss per block</th></tr></thead><tbody><tr><td>LV</td><td>every cable</td><td>x1</td><td>x1</td></tr><tr><td>MV</td><td>aluminum, silver, gold, titanium, superconductor</td><td>x4</td><td>x1/4</td></tr><tr><td>HV</td><td>titanium, superconductor</td><td>x16</td><td>x1/16</td></tr></tbody></table></div>
+<ul><li>A line fed by a transformer's front is an MV or HV line. A weaker cable on it burns as soon as current flows (<code>overload_mode = cap</code>: it stays dead).</li><li>Generators, machines and batteries work on LV lines only. Put a step-down transformer at the far end.</li><li>A terminal on a line of the wrong voltage does nothing (Jade and the multimeter say "mismatch").</li><li>Config: <code>transformers.mv_rate</code>, <code>hv_rate</code>, <code>efficiency</code>, <code>mv_capacity_factor</code>, <code>hv_capacity_factor</code>, <code>mv_loss_factor</code>, <code>hv_loss_factor</code>.</li></ul>
+<h2 id="generators">Generators<a class="anchor" href="#generators" aria-label="link">#</a></h2>
+<p>All generators expose an output-only energy handler on all 6 faces, hold an internal FE buffer, push up to their rated output directly into adjacent non-cable FE blocks, and are mined with a stone pickaxe or better (hardness 3.0; Creative Generator is unbreakable in survival). Generators without a GUI display their live output and buffer on the action bar when right-clicked.</p>
+<h3 id="coal-generator-voltworks-coal-generator">Coal Generator (<code>voltworks:coal_generator</code>)<a class="anchor" href="#coal-generator-voltworks-coal-generator" aria-label="link">#</a></h3>
+<ul><li><strong>Output &amp; Buffer:</strong> <strong>40 FE/t</strong> while burning; internal buffer <strong>800 FE</strong> (<code>40 * 20</code>), max direct push 40 FE/t.</li><li><strong>Fuel &amp; Processing:</strong> Burns any vanilla or modded furnace fuel (<code>FuelValues</code>). 1 Coal or Charcoal burns for <strong>1,600 ticks = 64,000 FE</strong>. Pauses burning (without wasting fuel) whenever its internal buffer has less than 40 FE of free space; emits light level 13 while actively generating (<code>lit = true</code>).</li><li><strong>GUI &amp; Side I/O:</strong> 1 fuel slot, flame progress indicator, and energy bar. Hoppers/pipes can insert valid fuel from any side and extract empty buckets (<code>minecraft:bucket</code>, e.g., left behind by Lava Buckets) from the <strong>bottom</strong> face (<code>DOWN</code>). No redstone control.</li></ul>
+<p>(source: <code>src/main/java/com/hive/voltworks/be/CoalGeneratorBE.java</code>, <code>src/main/java/com/hive/voltworks/be/FuelGeneratorBE.java</code>, <code>src/main/java/com/hive/voltworks/VoltConfig.java</code>)</p>
+<h3 id="biomass-generator-voltworks-biomass-generator">Biomass Generator (<code>voltworks:biomass_generator</code>)<a class="anchor" href="#biomass-generator-voltworks-biomass-generator" aria-label="link">#</a></h3>
+<ul><li><strong>Output &amp; Buffer:</strong> <strong>20 FE/t</strong> while burning; internal buffer <strong>400 FE</strong> (<code>20 * 20</code>), max direct push 20 FE/t.</li><li><strong>Fuel &amp; Processing:</strong> Burns any item in <code>#voltworks:biomass_fuel</code> (wheat, wheat/beetroot/melon/pumpkin/torchflower seeds, pitcher pod, <code>#minecraft:saplings</code>, kelp, dried kelp, sweet/glow berries, carrot, potato, beetroot, nether wart, sugar cane, cactus, bamboo, <code>#minecraft:flowers</code>). Every item burns for <strong>200 ticks = 4,000 FE</strong>; items of <code>#voltworks:dense_biomass_fuel</code> (Timberworks wood pellets) burn 4x as long (16,000 FE). Pauses when buffer is full; light level 13 while lit.</li><li><strong>GUI &amp; Side I/O:</strong> 1 fuel slot, flame indicator, energy bar. Hoppers/pipes insert valid biomass from any side.</li></ul>
+<p>(source: <code>src/main/java/com/hive/voltworks/be/BiomassGeneratorBE.java</code>, <code>src/main/resources/data/voltworks/tags/item/biomass_fuel.json</code>, <code>src/main/java/com/hive/voltworks/VoltConfig.java</code>)</p>
+<h3 id="geothermal-generator-voltworks-geothermal-generator">Geothermal Generator (<code>voltworks:geothermal_generator</code>)<a class="anchor" href="#geothermal-generator-voltworks-geothermal-generator" aria-label="link">#</a></h3>
+<ul><li><strong>Output &amp; Buffer:</strong> Internal buffer <strong>4,000 FE</strong>, max direct push <strong>200 FE/t</strong>. Combines two additive sources:</li><ol><li><strong>Adjacent Lava Sources:</strong> <strong>12 FE/t</strong> per touching <strong>lava source block</strong> on its 5 faces other than the top (<code>NORTH</code>, <code>SOUTH</code>, <code>EAST</code>, <code>WEST</code>, <code>DOWN</code>; max 5 = <strong>60 FE/t</strong>). Lava blocks are never consumed.</li><li><strong>Lava Bucket Slot:</strong> Burning a Lava Bucket adds <strong>+100 FE/t</strong> for <strong>5,000 ticks (500,000 FE)</strong> and leaves the empty bucket in the slot. Bucket burn time pauses if the buffer cannot accept the full tick's output.</li></ol><li><strong>Dimension Bonus:</strong> Total combined output is multiplied by <strong>1.25x</strong> in the Nether (up to <strong>75 FE/t</strong> passive from 5 lava sources, or <strong>200 FE/t</strong> with 5 lava sources + a burning bucket). Light level 13 while output &gt; 0.</li><li><strong>GUI &amp; Side I/O:</strong> 1 Lava Bucket slot, flame indicator, energy bar. Hoppers/pipes insert Lava Buckets from any side and extract empty buckets from the <strong>bottom</strong> face (<code>DOWN</code>).</li></ul>
+<p>(source: <code>src/main/java/com/hive/voltworks/be/GeothermalGeneratorBE.java</code>, <code>src/main/java/com/hive/voltworks/be/FuelGeneratorBE.java</code>, <code>src/main/java/com/hive/voltworks/VoltConfig.java</code>)</p>
+<h3 id="solar-panels-voltworks-solar-panel-basic-solar-panel-medium-solar-panel-advanced">Solar Panels (<code>voltworks:solar_panel_basic</code>, <code>solar_panel_medium</code>, <code>solar_panel_advanced</code>)<a class="anchor" href="#solar-panels-voltworks-solar-panel-basic-solar-panel-medium-solar-panel-advanced" aria-label="link">#</a></h3>
+<div class="tablewrap"><table><thead><tr><th>Display Name</th><th>Registry ID</th><th>Peak Noon Output</th><th>Buffer FE</th><th>Rain / Thunder</th><th>Night Output</th><th>Full-Day Avg (Clear)</th></tr></thead><tbody><tr><td>Basic Solar Panel</td><td><code>voltworks:solar_panel_basic</code></td><td>8 FE/t</td><td>160</td><td>x0.5 / x0.25</td><td>0 FE/t</td><td>~2.55 FE/t</td></tr><tr><td>Medium Solar Panel</td><td><code>voltworks:solar_panel_medium</code></td><td>32 FE/t</td><td>640</td><td>x0.5 / x0.25</td><td>0 FE/t</td><td>~10.19 FE/t</td></tr><tr><td>Advanced Solar Panel</td><td><code>voltworks:solar_panel_advanced</code></td><td>128 FE/t</td><td>2,560</td><td>x0.5 / x0.25</td><td><strong>12 FE/t</strong> (10% floor)</td><td>~46.74 FE/t</td></tr></tbody></table></div>
+<ul><li><strong>Conditions:</strong> Requires a dimension with skylight and no ceiling, plus open sky directly above the block (<code>canSeeSky(pos.above())</code>). Daytime output follows <code>floor(peak * max(0, cos(sunAngle)) * weatherFactor)</code>. No GUI; right-click displays live status.</li></ul>
+<p>(source: <code>src/main/java/com/hive/voltworks/be/SolarPanelBE.java</code>, <code>src/main/java/com/hive/voltworks/be/Env.java</code>, <code>src/main/java/com/hive/voltworks/VoltConfig.java</code>)</p>
+<h3 id="wind-turbine-voltworks-wind-turbine">Wind Turbine (<code>voltworks:wind_turbine</code>)<a class="anchor" href="#wind-turbine-voltworks-wind-turbine" aria-label="link">#</a></h3>
+<ul><li><strong>Output &amp; Buffer:</strong> <strong>0 FE/t</strong> at Y&lt;=64, scaling linearly up to <strong>48 FE/t</strong> at Y&gt;=192: <code>48 * clamp((Y - 64) / 128, 0, 1)</code>. Internal buffer <strong>2,000 FE</strong>, max direct push <strong>100 FE/t</strong>. Recomputed every <strong>20 ticks</strong>.</li><li><strong>Rotor Clearance &amp; Placement:</strong> Faces all 6 directions. The <strong>5x5 plane of 25 blocks</strong> one block directly in front of the rotor face must be 100% air, or output drops to <strong>0 FE/t</strong>.</li><li><strong>Weather &amp; Crowding:</strong> Multiplied by <strong>1.5x</strong> during rain and <strong>2.0x</strong> during thunder (tested at the top of the column, so placing a cable or block on top of the turbine does <strong>not</strong> cancel its weather bonus). Every other Wind Turbine within an <strong>8-block</strong> Euclidean radius multiplies output by <strong>0.75x</strong> (<code>0.75^n</code>). No GUI; rotor animates while producing.</li></ul>
+<p>(source: <code>src/main/java/com/hive/voltworks/be/WindTurbineBE.java</code>, <code>src/main/java/com/hive/voltworks/be/Env.java</code>, <code>src/main/java/com/hive/voltworks/VoltConfig.java</code>)</p>
+<h3 id="water-turbine-voltworks-water-turbine">Water Turbine (<code>voltworks:water_turbine</code>)<a class="anchor" href="#water-turbine-voltworks-water-turbine" aria-label="link">#</a></h3>
+<ul><li><strong>Output &amp; Buffer:</strong> <strong>6 FE/t</strong> per touching <strong>flowing</strong> water block (non-source water, including falling water) on its 4 horizontal sides (max 4 = <strong>24 FE/t</strong>). Still water source blocks give <strong>0 FE/t</strong>. Multiplied by <strong>1.5x</strong> in <code>#minecraft:is_river</code> or <code>#minecraft:is_ocean</code> biomes (up to <strong>36 FE/t</strong>). Internal buffer <strong>720 FE</strong>, max direct push <strong>36 FE/t</strong>. Recomputed every <strong>20 ticks</strong>. No GUI; side paddles animate while producing.</li></ul>
+<p>(source: <code>src/main/java/com/hive/voltworks/be/WaterTurbineBE.java</code>, <code>src/main/java/com/hive/voltworks/VoltConfig.java</code>)</p>
+<h3 id="thermoelectric-generator-voltworks-thermoelectric-generator">Thermoelectric Generator (<code>voltworks:thermoelectric_generator</code>)<a class="anchor" href="#thermoelectric-generator-voltworks-thermoelectric-generator" aria-label="link">#</a></h3>
+<ul><li><strong>Output &amp; Buffer:</strong> Requires at least one hot fluid neighbour (<code>#voltworks:thermo_hot</code> = lava, source or flowing) and one cold neighbour on a <strong>different</strong> face (all 6 faces checked). Uses the best cold face: Water (<code>#voltworks:thermo_cold_1</code>) = <strong>30 FE/t</strong>, Ice or Packed Ice (<code>#voltworks:thermo_cold_2</code>) = <strong>60 FE/t</strong>, Blue Ice (<code>#voltworks:thermo_cold_3</code>) = <strong>90 FE/t</strong>. Internal buffer <strong>1,800 FE</strong>, max direct push <strong>90 FE/t</strong>. Fuel-free, no GUI.</li></ul>
+<p>(source: <code>src/main/java/com/hive/voltworks/be/ThermoelectricBE.java</code>, <code>src/main/resources/data/voltworks/tags/block/thermo_cold_2.json</code>, <code>src/main/resources/data/voltworks/tags/block/thermo_cold_3.json</code>, <code>src/main/java/com/hive/voltworks/VoltConfig.java</code>)</p>
+<h3 id="creative-generator-voltworks-creative-generator">Creative Generator (<code>voltworks:creative_generator</code>)<a class="anchor" href="#creative-generator-voltworks-creative-generator" aria-label="link">#</a></h3>
+<ul><li><strong>Output &amp; Buffer:</strong> Refills its internal buffer to <strong>1,000,000 FE</strong> every tick (<code>creative_max_output</code>) indefinitely. Unbreakable in survival (hardness -1, blast resistance 3,600,000), light level 7, no crafting recipe. Tracks <code>produced_total</code> for testing.</li></ul>
+<p>(source: <code>src/main/java/com/hive/voltworks/be/CreativeGeneratorBE.java</code>, <code>src/main/java/com/hive/voltworks/ModContent.java</code>, <code>src/main/java/com/hive/voltworks/VoltConfig.java</code>)</p>
+<h2 id="fluid-generators-0-4-2">Fluid Generators (0.4.2)<a class="anchor" href="#fluid-generators-0-4-2" aria-label="link">#</a></h2>
+<p>Right-click any of these with a bucket to fill or empty its tank; fluid pipes (Tubeworks) work too.</p>
+<h3 id="liquid-fuel-generator-voltworks-liquid-fuel-generator">Liquid-Fuel Generator (<code>voltworks:liquid_fuel_generator</code>)<a class="anchor" href="#liquid-fuel-generator-voltworks-liquid-fuel-generator" aria-label="link">#</a></h3>
+<ul><li><strong>Output &amp; Tank:</strong> <strong>80 FE/t</strong> from a <strong>4,000 mB</strong> fuel tank. Fill by pipe (any face), by a fuel bucket in the slot or by right-click.</li><li><strong>Fuel (FE per bucket):</strong> LPG 1,000,000; gasoline 850,000; diesel 800,000; kerosene 750,000; biodiesel 720,000; ethanol 450,000; heavy oil 400,000; vegetable oil 250,000 (half output); crude oil 150,000 (half output). Other <code>c:fuel</code> fluids 600,000, other <code>c:oil</code> fluids 150,000 at half output. Datapacks can change the data map <code>voltworks:liquid_fuel</code>.</li></ul>
+<h3 id="boiler-voltworks-boiler-and-steam-turbine-voltworks-steam-turbine">Boiler (<code>voltworks:boiler</code>) and Steam Turbine (<code>voltworks:steam_turbine</code>)<a class="anchor" href="#boiler-voltworks-boiler-and-steam-turbine-voltworks-steam-turbine" aria-label="link">#</a></h3>
+<ul><li><strong>Boiler:</strong> burns any furnace fuel and turns <strong>4 mB water into 40 mB steam</strong> per tick (8,000 mB tanks). It makes no FE and burns no fuel without water or when full.</li><li><strong>Water in:</strong> pipes on the sides or bottom, or a bucket. <strong>Steam out:</strong> the <strong>top</strong> face (pipes, tanks), or any face that touches a Steam Turbine. The boiler never pushes steam into the side pipes, so the water line stays clean.</li><li><strong>Steam Turbine:</strong> <strong>40 mB steam per tick = 60 FE/t</strong>; less steam gives proportionally less. 4,000 mB tank, fill by pipe or by standing it against a boiler.</li><li><strong>Steam</strong> is a gas for tanks and pipes only (no bucket, no block).</li><li><strong>Recipes</strong> are in JEI. Config: <code>liquid_fuel_fe_per_tick</code>, <code>boiler_water_per_tick</code>, <code>boiler_steam_per_tick</code>, <code>turbine_steam_per_tick</code>, <code>turbine_fe_per_tick</code>.</li></ul>
+<h2 id="generators-ii-0-5-3">Generators II (0.5.3)<a class="anchor" href="#generators-ii-0-5-3" aria-label="link">#</a></h2>
+<p>Bigger generators for the machines that eat more power. Each is built on the tier below with <strong>steel</strong> (Elite Solar: <strong>stainless steel</strong>), both from Ore Crusher.</p>
+<div class="tablewrap"><table><thead><tr><th>Block</th><th>Output</th><th>Fuel</th><th>Notes</th></tr></thead><tbody><tr><td>Reinforced Combustion Generator (<code>voltworks:reinforced_generator</code>)</td><td>150 FE/t</td><td>any furnace fuel</td><td>1.25x the FE per item: 1 coal = 80,000 FE</td></tr><tr><td>Diesel Generator (<code>voltworks:diesel_generator</code>)</td><td>240 FE/t</td><td>diesel, biodiesel, kerosene (Petroworks)</td><td>1.25x the FE per mB: 1 bucket of diesel = 1,000,000 FE; 4,000 mB tank</td></tr><tr><td>High-Pressure Boiler (<code>voltworks:hp_boiler</code>)</td><td>160 mB HP steam/t</td><td>coal blocks, coke, or heavy fuel oil</td><td>uses 16 mB water/t; burns solid fuel 6x as fast as a furnace; makes no FE itself</td></tr><tr><td>Steam Turbine Mk2 (<code>voltworks:steam_turbine_mk2</code>)</td><td>450 FE/t</td><td>160 mB high-pressure steam/t</td><td>only high-pressure steam drives it</td></tr><tr><td>Elite Solar Panel (<code>voltworks:solar_panel_elite</code>)</td><td>512 FE/t peak</td><td>sunlight</td><td>10 % of the peak at night; buffer 10,240 FE</td></tr></tbody></table></div>
+<p><strong>HP steam setup:</strong> put the Mk2 turbine against the boiler (or pipe the steam out of the boiler's top), feed water into the sides or bottom, and either put coal blocks in the slot or pipe heavy fuel oil in. One boiler drives exactly one Mk2 turbine. A cable that carries 450 FE/t or more is needed behind it (aluminum, gold or titanium).</p>
+<p>(source: <code>src/main/java/com/hive/voltworks/be/HpBoilerBE.java</code>, <code>SteamTurbine2BE.java</code>, <code>DieselGeneratorBE.java</code>, <code>ReinforcedGeneratorBE.java</code>, <code>VoltConfig.java</code>)</p>
+<h2 id="red-alloy-wiring-0-4-5">Red Alloy Wiring (0.4.5)<a class="anchor" href="#red-alloy-wiring-0-4-5" aria-label="link">#</a></h2>
+<p>Redstone wire for floors, walls and ceilings. It never carries FE.</p>
+<ul><li><strong>Placing:</strong> one wire per face of a block space. It connects by itself: flat, in inner corners and around outer edges (a solid block in the corner cell cuts the corner).</li><li><strong>Signal:</strong> 0-15 with no loss for <strong>1,200 segments</strong> counted from the input (<code>[redstone] maxReach</code> in <code>voltworks-common.toml</code>), in the same game tick. A network holds up to 16,384 segments (<code>maxNetworkSize</code>).</li><li><strong>Unloaded chunks:</strong> the signal passes through them; the wire does not load chunks.</li><li><strong>In and out:</strong> powers the block it sits on and redstone parts beside it; reads levers, repeaters, comparators, powered blocks and vanilla dust (one weaker).</li><li><strong>Support:</strong> it pops off without its support block. Water does not wash it away.</li><li><strong>Info:</strong> the Multimeter and Jade show signal, distance and network size.</li></ul>
+<div class="tablewrap"><table><thead><tr><th>Item</th><th>Recipe</th></tr></thead><tbody><tr><td>Red Alloy Ingot</td><td>Ore Crusher Alloy Smelter: 1 copper ingot + 2 redstone</td></tr><tr><td>Red Alloy Blend (no Ore Crusher needed)</td><td>1 copper ingot + 4 redstone, any shape; smelt or blast into an ingot</td></tr><tr><td>Red Alloy Wire x12</td><td>3 Red Alloy Ingots in a vertical column</td></tr></tbody></table></div>
+<h2 id="meters-and-wireless-0-5-0">Meters and Wireless (0.5.0)<a class="anchor" href="#meters-and-wireless-0-5-0" aria-label="link">#</a></h2>
+<h3 id="energy-meter-voltworks-energy-meter">Energy Meter (<code>voltworks:energy_meter</code>)<a class="anchor" href="#energy-meter-voltworks-energy-meter" aria-label="link">#</a></h3>
+<p>An inline device: put it in a cable line. No loss, no capacity limit. Right-click opens a graph of the last 60 seconds or 60 minutes, with current, average, peak and total FE. The <code>max / 4</code> and <code>max x 4</code> buttons set the full-scale value; the comparator gives 0-15 of that value. <code>Clear</code> empties the log. The log is only filled while the chunk is loaded. Recipe: glass pane over <code>copper cable, comparator, copper cable</code> over 3 iron ingots.</p>
+<h3 id="wireless-charger-voltworks-wireless-charger">Wireless Charger (<code>voltworks:wireless_charger</code>)<a class="anchor" href="#wireless-charger-voltworks-wireless-charger" aria-label="link">#</a></h3>
+<p>Takes up to 1,024 FE/t from the cable (buffer 100,000 FE) and puts up to 512 FE/t into the FE items carried by players within 4 blocks. 80 % of the energy arrives. A redstone signal stops it; the comparator reads its buffer. Recipe: <code>gold, ender pearl, gold</code> / <code>iron, redstone block, iron</code> / 3 iron. Config: <code>[wireless_charger]</code> capacity, max_input, rate, range, efficiency.</p>
+<h3 id="energy-comparator-voltworks-energy-comparator">Energy Comparator (<code>voltworks:energy_comparator</code>)<a class="anchor" href="#energy-comparator-voltworks-energy-comparator" aria-label="link">#</a></h3>
+<p>Reads any block with FE storage behind it and outputs redstone out of the front (place it like a vanilla comparator).</p>
+<div class="tablewrap"><table><thead><tr><th>Mode (right-click)</th><th>Output</th></tr></thead><tbody><tr><td>Fill level</td><td>0-15 following the stored share</td></tr><tr><td>On at N % or more</td><td>15 or 0; stays on until the fill drops 5 % under N</td></tr><tr><td>On below N %</td><td>15 or 0; stays on until the fill reaches N + 5 %</td></tr></tbody></table></div>
+<p>Sneak + right-click raises N by 10 % (10-90 %). A "below" comparator on a battery is the easy way to start a generator. Recipe: <code>copper cable, comparator, copper cable</code> over 3 smooth stone. Config: <code>[energy_comparator]</code> interval_ticks, hysteresis_percent.</p>
+<h3 id="power-cell-voltworks-power-cell">Power Cell (<code>voltworks:power_cell</code>)<a class="anchor" href="#power-cell-voltworks-power-cell" aria-label="link">#</a></h3>
+<p>Portable 100,000 FE (512 FE/t). Charge it at a Wireless Charger. Right-click switches it on: it then recharges the other FE items you carry (including power cells that are off). Recipe: copper cable over <code>iron, redstone, iron</code> twice. Config: <code>[power_cell]</code> capacity, io.</p>
+<h2 id="portable-power-cells-0-5-2">Portable Power Cells (0.5.2)<a class="anchor" href="#portable-power-cells-0-5-2" aria-label="link">#</a></h2>
+<p>Needs Hive Core 0.2.1+. Cells stack to 1, show a charge bar, and <strong>right-click switches one on</strong> so it recharges your other FE tools.</p>
+<div class="tablewrap"><table><thead><tr><th>Cell</th><th>Registry ID</th><th>Stores (FE)</th><th>FE/t</th><th>Recipe</th></tr></thead><tbody><tr><td>Tin Cell</td><td><code>voltworks:tin_cell</code></td><td>40,000</td><td>200</td><td>copper cable, 4 tin ingots, 2 redstone</td></tr><tr><td>Power Cell</td><td><code>voltworks:power_cell</code></td><td>100,000</td><td>512</td><td>copper cable, iron and redstone</td></tr><tr><td>Aluminum Cell</td><td><code>voltworks:aluminum_cell</code></td><td>400,000</td><td>1,000</td><td>tin cell, 4 aluminum ingots, 2 redstone blocks, copper cable</td></tr><tr><td>Lithium Cell</td><td><code>voltworks:lithium_cell</code></td><td>4,000,000</td><td>5,000</td><td>aluminum cell, 4 lithium salt (Chemworks) or any lithium ingot / dust; gold ingots only in a pack without lithium, 4 plastic plates (or dried kelp), gold cable</td></tr><tr><td>Power Core</td><td><code>voltworks:power_core</code></td><td>20,000,000</td><td>20,000</td><td>4 lithium cells, 4 titanium ingots, superconductor cable</td></tr></tbody></table></div>
+<ul><li><strong>Cell Rack</strong> (<code>voltworks:cell_rack</code>): 9 cell slots acting as one battery on the cable network (capacity and FE/t are the sum of the cells). Hoppers and pipes can move cells; breaking it drops them; comparator output follows the charge. Recipe: 6 iron, 2 copper cable, 1 chest.</li><li><strong>Cell Harness</strong> (<code>voltworks:cell_harness</code>): holds 2 cells and keeps the FE items you carry charged (500 FE/t). Worn on the Curios belt, or just carried. Press <strong>Y</strong> (rebindable) or right-click it to switch it. Right-click it in the inventory with a cell to put the cell in, with an empty cursor to take one out. Recipe: leather, iron, copper cable.</li><li><strong>Battery slots:</strong> every battery screen has a Charge slot (fills an item) and a Use slot (empties it into the battery).</li><li><strong>Charger slot:</strong> right-click the Wireless Charger with a cell. Sneak + right-click with empty hands switches <em>charge</em> (fill the cell) and <em>supply</em> (the cell powers the charger). The charger also charges the cells of a worn harness.</li><li><strong>Hive machines:</strong> sneak + right-click any Hive machine with a cell and it runs from that cell; sneak + right-click with empty hands takes it back.</li></ul>
+<p>Config: <code>[cells]</code> (capacity and FE/t per tier, <code>harness_rate</code>).</p>
+<h2 id="batteries-and-storage">Batteries and Storage<a class="anchor" href="#batteries-and-storage" aria-label="link">#</a></h2>
+<div class="tablewrap"><table><thead><tr><th>Display Name</th><th>Registry ID</th><th>Capacity (FE)</th><th>Max In / Out (FE/t)</th><th>Hardness</th></tr></thead><tbody><tr><td>Tin Battery</td><td><code>voltworks:tin_battery</code></td><td>100,000</td><td>256 / 256</td><td>3.0</td></tr><tr><td>Lead-Acid Battery</td><td><code>voltworks:lead_acid_battery</code></td><td>250,000</td><td>256 / 256</td><td>3.0</td></tr><tr><td>Aluminum Battery</td><td><code>voltworks:aluminum_battery</code></td><td>1,000,000</td><td>1,024 / 1,024</td><td>3.0</td></tr><tr><td>Titanium Capacitor Bank</td><td><code>voltworks:titanium_capacitor_bank</code></td><td>10,000,000</td><td>16,384 / 16,384</td><td>4.0</td></tr><tr><td>Lithium Battery</td><td><code>voltworks:lithium_battery</code></td><td>40,000,000</td><td>4,096 / 4,096</td><td>4.0</td></tr></tbody></table></div>
+<ul><li><strong>GUI &amp; Per-Face I/O:</strong> No item slots. Displays a central energy bar and <strong>6 buttons for absolute world directions</strong> (<code>Bottom</code>, <code>Top</code>, <code>North</code>, <code>South</code>, <code>West</code>, <code>East</code> — not relative to the block's facing). Each face cycles through <code>Off</code> (network role: none), <code>Input only</code> (consumer), <code>Output only</code> (producer), and <code>Input and output</code> (storage, default). Max I/O per tick is the <strong>sum across all faces</strong> combined.</li><li><strong>Visual &amp; Redstone:</strong> Front face shows 5 charge levels (<code>charge</code> 0..4: 0 when empty, 1-4 in 25% buckets). Comparator output is <code>0</code> when empty and <code>ceil(15 * stored / capacity)</code> (1-15) otherwise. Breaking a battery currently drops it <strong>empty</strong> (charge retention as an item is not implemented).</li></ul>
+<p>(source: <code>src/main/java/com/hive/voltworks/be/BatteryBE.java</code>, <code>src/main/java/com/hive/voltworks/energy/BatteryFaceHandler.java</code>, <code>src/main/java/com/hive/voltworks/client/BatteryScreen.java</code>, <code>src/main/java/com/hive/voltworks/VoltConfig.java</code>, <code>PROGRESS.md</code>)</p>
+<h2 id="lithium-battery-rate-upgrades-and-the-battery-bank-0-6-0">Lithium Battery, Rate Upgrades and the Battery Bank (0.6.0)<a class="anchor" href="#lithium-battery-rate-upgrades-and-the-battery-bank-0-6-0" aria-label="link">#</a></h2>
+<p><strong>Lithium Battery:</strong> 40,000,000 FE at 4,096 FE/t. Four times the storage of the Titanium Capacitor Bank, a quarter of its speed. Recipe: Titanium Capacitor Bank, 6 lithium, 2 titanium ingots (<code>L T L / L B L / L T L</code>). Lithium is Chemworks lithium salt (evaporation pan) or any <code>c:ingots/lithium</code> / <code>c:dusts/lithium</code>; a pack with none uses gold ingots.</p>
+<p><strong>Rate upgrades:</strong> up to 4 Hive Core speed cards (<code>hivecore:speed_card</code>) in a battery: right-click it with a card, or use the card slot in its screen. FE/t x2, x4.3, x9.3, x20 with 1-4 cards. Capacity does not change. Cards drop when the battery is broken.</p>
+<p><strong>Battery Bank (multiblock):</strong></p>
+<ul><li>A closed box from 3x3x3 to 7x7x7. Edges and corners must be Battery Bank Casing. The faces take casing, Battery Bank Ports, glass and exactly one Battery Bank Controller.</li><li>Inside: any Voltworks batteries (mixed tiers are fine) and air. Capacity and FE/t are the sum of the batteries. The FE stays in the batteries, so opening the box loses nothing.</li><li>Cables connect to Ports. Right-click a port to switch it: both / in / out.</li><li>Right-click the controller for the size, charge and FE/t, or the reason it has not formed. Speed cards in the controller raise every battery inside (the better of the battery's own cards and the controller's counts, not both). Sneak + right-click with an empty hand takes them back. The controller's comparator output follows the bank's charge.</li><li>Recipes: 8 casing = 4 iron ingots, 4 tin ingots, 1 redstone (<code>I T I / T R T / I T I</code>). Controller = 6 casing, comparator, Aluminum Battery, redstone block. Port = 1 casing, 4 gold ingots.</li><li>Config: <code>batteries.lithium_capacity</code>, <code>batteries.lithium_io</code>.</li></ul>
+<h2 id="protection-devices-and-tools">Protection Devices and Tools<a class="anchor" href="#protection-devices-and-tools" aria-label="link">#</a></h2>
+<h3 id="circuit-breaker-voltworks-circuit-breaker">Circuit Breaker (<code>voltworks:circuit_breaker</code>)<a class="anchor" href="#circuit-breaker-voltworks-circuit-breaker" aria-label="link">#</a></h3>
+<ul><li><strong>Behaviour:</strong> Placed inline like a cable with <strong>0% loss</strong> and no overload heat. Opens (<code>open = true</code>) as soon as delivered flow through it exceeds its trip level (<code>1</code> to <code>1,000,000</code> FE/t). On first use, its default trip level automatically matches the weakest adjacent non-inline cable's capacity (or <code>256</code> FE/t if none).</li><li><strong>Controls &amp; Redstone:</strong> Right-click while closed (or Sneak + right-click while tripped) opens the GUI with buttons <code>-10k</code>, <code>-1000</code>, <code>-100</code>, <code>/ 4</code>, <code>+10k</code>, <code>+1000</code>, <code>+100</code>, <code>x 4</code>, <code>Reset</code>, and <code>Trip</code>. Right-click while tripped or send a redstone pulse to reset. Emits <strong>comparator signal 15</strong> while tripped (<code>0</code> while closed).</li></ul>
+<p>(source: <code>src/main/java/com/hive/voltworks/block/CircuitBreakerBlock.java</code>, <code>src/main/java/com/hive/voltworks/be/CircuitBreakerBE.java</code>, <code>src/main/java/com/hive/voltworks/menu/BreakerMenu.java</code>, <code>src/main/java/com/hive/voltworks/client/BreakerScreen.java</code>)</p>
+<h3 id="fuse-holder-voltworks-fuse-holder-and-fuses">Fuse Holder (<code>voltworks:fuse_holder</code>) and Fuses<a class="anchor" href="#fuse-holder-voltworks-fuse-holder-and-fuses" aria-label="link">#</a></h3>
+<ul><li><strong>Behaviour:</strong> Placed inline like a cable (<strong>0% loss</strong>, starts <code>open = true</code>). Right-click with any Fuse item to insert it and close the circuit; right-click with an empty hand to retrieve an unblown fuse. When delivered flow exceeds the fuse's rating, the fuse <strong>blows permanently</strong> (smoke + sound) and opens the circuit until replaced.</li><li><strong>Available Fuses (7 ratings):</strong> <strong>Fuse (64 FE/t)</strong> (<code>voltworks:fuse_64</code>), <strong>Fuse (256 FE/t)</strong> (<code>voltworks:fuse_256</code>), <strong>Fuse (1,024 FE/t)</strong> (<code>voltworks:fuse_1024</code>), <strong>Fuse (4,096 FE/t)</strong> (<code>voltworks:fuse_4096</code>), <strong>Fuse (16,384 FE/t)</strong> (<code>voltworks:fuse_16384</code>), <strong>Fuse (65,536 FE/t)</strong> (<code>voltworks:fuse_65536</code>), and <strong>Fuse (262,144 FE/t)</strong> (<code>voltworks:fuse_262144</code>).</li></ul>
+<p>(source: <code>src/main/java/com/hive/voltworks/block/FuseHolderBlock.java</code>, <code>src/main/java/com/hive/voltworks/be/FuseHolderBE.java</code>, <code>src/main/java/com/hive/voltworks/ModContent.java</code>)</p>
+<h3 id="multimeter-voltworks-multimeter-and-voltworks-probe">Multimeter (<code>voltworks:multimeter</code>) and <code>/voltworks probe</code><a class="anchor" href="#multimeter-voltworks-multimeter-and-voltworks-probe" aria-label="link">#</a></h3>
+<ul><li><strong>Multimeter:</strong> Unstackable, durability-free diagnostic tool (10-tick cooldown, no GUI). Right-click a cable for cable type, capacity, loss/block, 20-tick average FE/t flow, load %, heat stage/%, quench state, network ID, producer/consumer/storage counts, total stored FE, and path loss + hop count to the nearest consumer and nearest producer. Right-click a generator, battery, or external FE machine for stored/capacity FE, live output or 20-tick average in/out FE/t, plus the adjacent cable's network report.</li><li><strong>Command:</strong> <code>/voltworks probe &lt;x&gt; &lt;y&gt; &lt;z&gt;</code> (operator permission level 2) prints the full Multimeter report plus a compact summary line.</li></ul>
+<p>(source: <code>src/main/java/com/hive/voltworks/item/MultimeterItem.java</code>, <code>src/main/java/com/hive/voltworks/command/ProbeCommand.java</code>)</p>
+<h2 id="insulated-wire-voltworks-insulated-wire-16-colours">Insulated wire (<code>voltworks:&lt;colour&gt;_insulated_wire</code>, 16 colours)<a class="anchor" href="#insulated-wire-voltworks-insulated-wire-16-colours" aria-label="link">#</a></h2>
+<p>Red alloy wire in a coloured jacket. It joins its own colour, bare red alloy wire and the matching channel of a Bundled Cable; different colours never join. Same rules as bare wire (0-15, no decay for 1,200 segments).</p>
+<div class="tablewrap"><table><thead><tr><th>Result</th><th>Recipe</th></tr></thead><tbody><tr><td>8 insulated wire</td><td>8 Red Alloy Wire around 1 wool of the colour</td></tr><tr><td>4 insulated wire</td><td>4 Red Alloy Wire + 1 rubber + 1 dye (with Rubber Trees)</td></tr></tbody></table></div>
+<p>One block space holds one colour; all six faces of it can be wired.</p>
+<h2 id="bundled-cable-voltworks-bundled-cable">Bundled Cable (<code>voltworks:bundled_cable</code>)<a class="anchor" href="#bundled-cable-voltworks-bundled-cable" aria-label="link">#</a></h2>
+<p>16 redstone channels in one cable, one per colour. Feed or tap a channel with insulated wire of that colour. A bundle gives no plain redstone by itself.</p>
+<div class="tablewrap"><table><thead><tr><th>Result</th><th>Recipe</th></tr></thead><tbody><tr><td>2 Bundled Cable</td><td>String, insulated wire, string / insulated wire x3 / string, insulated wire, string</td></tr></tbody></table></div>
+<p>With <strong>CC: Tweaked</strong> a computer or redstone relay next to the cable uses <code>redstone.setBundledOutput(side, colors.white)</code> and <code>redstone.getBundledInput(side)</code>.</p>
+<p>(source: <code>src/main/java/com/hive/voltworks/network/SignalNetworks.java</code>, <code>compat/cc/CcCompat.java</code>, <code>data/ModRecipes.java</code>)</p>
+<h2 id="logic-gates-0-5-5">Logic gates (0.5.5)<a class="anchor" href="#logic-gates-0-5-5" aria-label="link">#</a></h2>
+<p>Gates are thin plates for floors, walls and ceilings. The arrow is the output (15 or 0, two ticks after the input). Turn one with a wrench or sneak + empty hand. AND, OR, NAND and NOR have three inputs: right-click an input side to switch it off or on. Timer and Counter open a small number screen on right-click. They take Red Alloy Wire, vanilla dust and any other redstone. 3 smooth stone in a row make 6 Gate Bases. They use no FE.</p>
+<div class="tablewrap"><table><thead><tr><th>Gate</th><th>What it does</th><th>Recipe (shapeless)</th></tr></thead><tbody><tr><td>NOT</td><td>on while the back input is off</td><td>Gate Base + redstone torch</td></tr><tr><td>Buffer</td><td>passes the back input on, one way</td><td>Gate Base + redstone + Red Alloy Wire</td></tr><tr><td>AND</td><td>on while all inputs are on</td><td>Gate Base + 3 wire + Red Alloy Ingot</td></tr><tr><td>OR</td><td>on while any input is on</td><td>Gate Base + 4 wire</td></tr><tr><td>NAND</td><td>off only while all inputs are on</td><td>AND Gate + redstone torch</td></tr><tr><td>NOR</td><td>on only while all inputs are off</td><td>OR Gate + redstone torch</td></tr><tr><td>XOR</td><td>on while exactly one side input is on</td><td>Gate Base + 2 torches + 3 wire</td></tr><tr><td>XNOR</td><td>on while both side inputs are equal</td><td>XOR Gate + redstone torch</td></tr><tr><td>RS Latch</td><td>left sets, right resets (reset wins)</td><td>Gate Base + 2 torches + 2 wire</td></tr><tr><td>Toggle Latch</td><td>each pulse on the back flips it</td><td>Gate Base + lever + 2 wire + 2 redstone</td></tr><tr><td>Pulse Gate</td><td>2-tick pulse when the back turns on</td><td>Gate Base + torch + 2 wire + stone</td></tr><tr><td>Delay Repeater</td><td>2, 4, 8, 16, 32, 64, 128 or 256 ticks (right-click)</td><td>Gate Base + repeater + 2 wire</td></tr><tr><td>Timer</td><td>2-tick pulse every 4 to 72,000 ticks (default 40); back input pauses</td><td>Gate Base + clock + 2 wire</td></tr><tr><td>Counter</td><td>back +step, left -step, 0..max (default 10); front = full, right = empty</td><td>Gate Base + comparator + 3 wire + gold ingot</td></tr></tbody></table></div>
+<h2 id="reference">Reference cards (generated from the code)</h2><p class="legend">Every number below is read from the source or config defaults when the site is built.</p>
+<div class="recipe" id="solar_panel_advanced"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/solar_panel_advanced.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/solar_panel_advanced.html">Advanced Solar Panel</a></h3><span class="badge">Generators</span></div></div><p>The best solar panel. Highest peak output and the only one that still gives a trickle (a fraction of its peak) at night.</p><div class="kv"><div>Peak output (noon, clear sky)</div><div>128 FE/t</div><div>Day average (about peak / pi)</div><div>40.7 FE/t</div><div>Rain / thunder</div><div>x0.5 / x0.25</div><div>Night output</div><div>10 % of peak = 12.8 FE/t</div></div></div>
+<div class="recipe" id="solar_panel_basic"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/solar_panel_basic.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/solar_panel_basic.html">Basic Solar Panel</a></h3><span class="badge">Generators</span></div></div><p>Makes power from sunlight. Output follows the sun (full at noon, zero at night), is halved in rain and quartered in thunder, and needs a clear view of the sky. Cheap and weak.</p><div class="kv"><div>Peak output (noon, clear sky)</div><div>8 FE/t</div><div>Day average (about peak / pi)</div><div>2.5 FE/t</div><div>Rain / thunder</div><div>x0.5 / x0.25</div></div></div>
+<div class="recipe" id="biomass_generator"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/biomass_generator.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/biomass_generator.html">Biomass Generator</a></h3><span class="badge">Generators</span></div></div><p>Burns plant matter (seeds, saplings, crops, kelp, sugar cane, cactus, bamboo, flowers, sweet berries, nether wart...) from the tag <code>voltworks:biomass_fuel</code>. Low output but fuel you can farm without end.</p><div class="kv"><div>Output</div><div>20 FE/t</div><div>Burn time per item</div><div>200 ticks</div><div>Energy per item</div><div>4,000 FE</div></div></div>
+<div class="recipe" id="coal_generator"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/coal_generator.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/coal_generator.html">Coal Generator</a></h3><span class="badge">Generators</span></div></div><p>The first generator. Burns any furnace fuel (coal, charcoal, wood, lava buckets...) and produces a steady output while burning; it stops, without wasting fuel, when its buffer is full. A hopper can feed it. The output is the configured coal rate (see stats).</p><div class="kv"><div>Output</div><div>40 FE/t while burning</div><div>1 coal (1,600 ticks)</div><div>64,000 FE</div></div></div>
+<div class="recipe" id="creative_generator"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/creative_generator.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/creative_generator.html">Creative Generator</a></h3><span class="badge">Generators</span></div></div><p>Creative-only: produces a huge amount of FE every tick forever. Handy for testing cable lines. It can burn thin cables in seconds under the default overload mode!</p><div class="kv"><div>Output</div><div>1,000,000 FE/t</div></div></div>
+<div class="recipe" id="diesel_generator"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/diesel_generator.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/diesel_generator.html">Diesel Generator</a></h3><span class="badge">Generators</span></div></div><p></p></div>
+<div class="recipe" id="solar_panel_elite"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/solar_panel_elite.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/solar_panel_elite.html">Elite Solar Panel</a></h3><span class="badge">Generators</span></div></div><p></p></div>
+<div class="recipe" id="geothermal_generator"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/geothermal_generator.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/geothermal_generator.html">Geothermal Generator</a></h3><span class="badge">Generators</span></div></div><p>Sits next to lava. Each lava source block on its sides (not the top) adds output; lava is not consumed. Its slot also burns a lava bucket for a big temporary boost. Everything is multiplied in the Nether.</p><div class="kv"><div>Per lava source on a side</div><div>12 FE/t</div><div>Maximum (5 faces)</div><div>60 FE/t</div><div>Lava bucket in slot</div><div>+100 FE/t for 5000 ticks (500,000 FE)</div><div>Nether multiplier</div><div>x1.25</div></div></div>
+<div class="recipe" id="liquid_fuel_generator"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/liquid_fuel_generator.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/liquid_fuel_generator.html">Liquid-Fuel Generator</a></h3><span class="badge">Generators</span></div></div><p></p></div>
+<div class="recipe" id="solar_panel_medium"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/solar_panel_medium.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/solar_panel_medium.html">Medium Solar Panel</a></h3><span class="badge">Generators</span></div></div><p>The mid-tier solar panel: four times the Basic peak output. Same sun, rain and sky rules.</p><div class="kv"><div>Peak output (noon, clear sky)</div><div>32 FE/t</div><div>Day average (about peak / pi)</div><div>10.2 FE/t</div><div>Rain / thunder</div><div>x0.5 / x0.25</div></div></div>
+<div class="recipe" id="reinforced_generator"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/reinforced_generator.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/reinforced_generator.html">Reinforced Combustion Generator</a></h3><span class="badge">Generators</span></div></div><p></p></div>
+<div class="recipe" id="steam_turbine"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/steam_turbine.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/steam_turbine.html">Steam Turbine</a></h3><span class="badge">Generators</span></div></div><p></p></div>
+<div class="recipe" id="steam_turbine_mk2"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/steam_turbine_mk2.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/steam_turbine_mk2.html">Steam Turbine Mk2</a></h3><span class="badge">Generators</span></div></div><p></p></div>
+<div class="recipe" id="thermoelectric_generator"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/thermoelectric_generator.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/thermoelectric_generator.html">Thermoelectric Generator</a></h3><span class="badge">Generators</span></div></div><p>Needs a hot neighbour (lava) and a cold neighbour (water, ice or blue ice) on different faces. Colder is better: water &lt; ice &lt; blue ice. No fuel needed.</p><div class="kv"><div>Cold = water</div><div>30 FE/t</div><div>Cold = ice / packed ice</div><div>60 FE/t</div><div>Cold = blue ice</div><div>90 FE/t</div></div></div>
+<div class="recipe" id="water_turbine"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/water_turbine.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/water_turbine.html">Water Turbine</a></h3><span class="badge">Generators</span></div></div><p>Needs FLOWING water (not still water) on its four sides: each flowing block adds output. Rivers and oceans give a bonus.</p><div class="kv"><div>Per flowing water block</div><div>6 FE/t</div><div>Maximum (4 sides)</div><div>24 FE/t</div><div>River / ocean biome</div><div>x1.5</div></div></div>
+<div class="recipe" id="wind_turbine"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/wind_turbine.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/wind_turbine.html">Wind Turbine</a></h3><span class="badge">Generators</span></div></div><p>Output grows with height: nothing at or below Y 64, maximum at Y 192 and above. It needs a free 5x5 area in front of the rotor, gets a bonus in rain and thunder and loses 25 % for every other turbine within 8 blocks.</p><div class="kv"><div>Maximum output</div><div>48 FE/t at Y 192 and above</div><div>Zero at or below</div><div>Y 64</div><div>Rain / thunder</div><div>x1.5 / x2.0</div><div>Crowding</div><div>x0.75 per other turbine within 8 blocks</div></div></div>
+<div class="recipe" id="aluminum_battery"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/aluminum_battery.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/aluminum_battery.html">Aluminum Battery</a></h3><span class="badge">Batteries</span></div></div><p>Ten times the capacity of a tin battery and four times the throughput.</p><div class="kv"><div>Capacity</div><div>400,000 FE</div><div>Max in / out per tick</div><div>1,000 FE/t</div><div>Time to fill at full input</div><div>20 s</div></div></div>
+<div class="recipe" id="lead_acid_battery"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/lead_acid_battery.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/lead_acid_battery.html">Lead-Acid Battery</a></h3><span class="badge">Batteries</span></div></div><p>A cheap mid-size battery: a lot of capacity per ingot, limited throughput.</p><div class="kv"><div>Capacity</div><div>250,000 FE</div><div>Max in / out per tick</div><div>256 FE/t</div><div>Time to fill at full input</div><div>49 s</div></div></div>
+<div class="recipe" id="lithium_battery"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/lithium_battery.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/lithium_battery.html">Lithium Battery</a></h3><span class="badge">Batteries</span></div></div><p></p></div>
+<div class="recipe" id="tin_battery"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/tin_battery.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/tin_battery.html">Tin Battery</a></h3><span class="badge">Batteries</span></div></div><p>The first battery. Six face buttons set each side to off / input / output / both. Comparators read its charge.</p><div class="kv"><div>Capacity</div><div>40,000 FE</div><div>Max in / out per tick</div><div>200 FE/t</div><div>Time to fill at full input</div><div>10 s</div></div></div>
+<div class="recipe" id="titanium_capacitor_bank"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/titanium_capacitor_bank.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/titanium_capacitor_bank.html">Titanium Capacitor Bank</a></h3><span class="badge">Batteries</span></div></div><p>The biggest storage: 10 million FE and very high in/out. Place it at the heart of a high-voltage grid.</p><div class="kv"><div>Capacity</div><div>10,000,000 FE</div><div>Max in / out per tick</div><div>16,384 FE/t</div><div>Time to fill at full input</div><div>31 s</div></div></div>
+<div class="recipe" id="circuit_breaker"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/circuit_breaker.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/circuit_breaker.html">Circuit Breaker</a></h3><span class="badge">Protection</span></div></div><p>An inline switch with a GUI to set the trip level (FE/t). When the flow through it passes the level it opens the circuit; right-click or a redstone pulse resets it. Comparator output is 15 when tripped.</p></div>
+<div class="recipe" id="fuse_1024"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/fuse_1024.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/fuse_1024.html">Fuse (1,024 FE/t)</a></h3><span class="badge">Protection</span></div></div><p>A one-shot fuse for the Fuse Holder. It blows when the energy passing through reaches 1,024 FE/t and must then be replaced. Pick the rating of the cable it protects.</p><div class="kv"><div>Blows at</div><div>1,024 FE/t</div></div></div>
+<div class="recipe" id="fuse_16384"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/fuse_16384.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/fuse_16384.html">Fuse (16,384 FE/t)</a></h3><span class="badge">Protection</span></div></div><p>A one-shot fuse for the Fuse Holder. It blows when the energy passing through reaches 16,384 FE/t and must then be replaced. Pick the rating of the cable it protects.</p><div class="kv"><div>Blows at</div><div>16,384 FE/t</div></div></div>
+<div class="recipe" id="fuse_256"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/fuse_256.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/fuse_256.html">Fuse (256 FE/t)</a></h3><span class="badge">Protection</span></div></div><p>A one-shot fuse for the Fuse Holder. It blows when the energy passing through reaches 256 FE/t and must then be replaced. Pick the rating of the cable it protects.</p><div class="kv"><div>Blows at</div><div>256 FE/t</div></div></div>
+<div class="recipe" id="fuse_262144"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/fuse_262144.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/fuse_262144.html">Fuse (262,144 FE/t)</a></h3><span class="badge">Protection</span></div></div><p>A one-shot fuse for the Fuse Holder. It blows when the energy passing through reaches 262,144 FE/t and must then be replaced. Pick the rating of the cable it protects.</p><div class="kv"><div>Blows at</div><div>262,144 FE/t</div></div></div>
+<div class="recipe" id="fuse_4096"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/fuse_4096.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/fuse_4096.html">Fuse (4,096 FE/t)</a></h3><span class="badge">Protection</span></div></div><p>A one-shot fuse for the Fuse Holder. It blows when the energy passing through reaches 4,096 FE/t and must then be replaced. Pick the rating of the cable it protects.</p><div class="kv"><div>Blows at</div><div>4,096 FE/t</div></div></div>
+<div class="recipe" id="fuse_64"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/fuse_64.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/fuse_64.html">Fuse (64 FE/t)</a></h3><span class="badge">Protection</span></div></div><p>A one-shot fuse for the Fuse Holder. It blows when the energy passing through reaches 64 FE/t and must then be replaced. Pick the rating of the cable it protects.</p><div class="kv"><div>Blows at</div><div>64 FE/t</div></div></div>
+<div class="recipe" id="fuse_65536"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/fuse_65536.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/fuse_65536.html">Fuse (65,536 FE/t)</a></h3><span class="badge">Protection</span></div></div><p>A one-shot fuse for the Fuse Holder. It blows when the energy passing through reaches 65,536 FE/t and must then be replaced. Pick the rating of the cable it protects.</p><div class="kv"><div>Blows at</div><div>65,536 FE/t</div></div></div>
+<div class="recipe" id="fuse_holder"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/fuse_holder.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/fuse_holder.html">Fuse Holder</a></h3><span class="badge">Protection</span></div></div><p>A block you place inline in a cable run. Right-click it with a fuse to insert one; when the flow passes the fuse rating, the fuse blows and must be replaced.</p></div>
+<div class="recipe" id="multimeter"><div class="itemhead" style="margin:0"><img class="pix" style="width:96px;height:96px" src="../../img/icons/voltworks/multimeter.png" alt=""><div><h3 style="margin:0"><a href="../../mods/voltworks/items/multimeter.html">Multimeter</a></h3><span class="badge">Tools</span></div></div><p>Right-click a cable, generator, battery or machine to read type, capacity, loss, flow (FE/t average), load and heat stage, and the path loss to the nearest consumer/producer.</p></div>
+<footer>Hive Mods Wiki &middot; generated from the mod sources (Minecraft 26.1.2, NeoForge 26.1.2.130) &middot; numbers come from the code and config defaults &middot; <a href="../../about.html">about</a></footer></main></div></body></html>

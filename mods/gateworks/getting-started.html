@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gateworks: Getting started - Hive Mods Wiki</title><meta name="description" content="Gateworks - Getting started">
+<link rel="icon" href="../../img/favicon.png"><link rel="stylesheet" href="../../css/style.css"><script src="../../js/app.js"></script><script src="../../search-index.js" defer></script></head>
+<body data-root="../../"><header class="top"><button id="menu-btn" aria-label="Menu">&#9776;</button>
+<a class="logo" href="../../index.html"><img class="pix" src="../../img/favicon.png" alt=""><span>Hive Mods Wiki</span></a>
+<div class="search"><input id="q" type="search" placeholder="Search items, machines, recipes, guides...  ( / )" autocomplete="off"><div id="results"></div></div>
+<button id="theme-btn">Dark</button></header>
+<div class="layout"><nav class="side"><a href="../../index.html" class="">Home</a>
+<details><summary><i style="background:#6fae5a"></i>Villageworks</summary>
+<a href="../../mods/villageworks/index.html" class="">Overview</a>
+<a href="../../mods/villageworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/villageworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/villageworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/villageworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/villageworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/villageworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/villageworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/villageworks/config.html" class="">Config reference</a>
+<a href="../../mods/villageworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/villageworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/villageworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/villageworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#d98c3a"></i>Ore Crusher</summary>
+<a href="../../mods/orecrusher/index.html" class="">Overview</a>
+<a href="../../mods/orecrusher/getting-started.html" class="">Getting started</a>
+<a href="../../mods/orecrusher/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/orecrusher/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/orecrusher/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/orecrusher/recipes.html" class="">All recipes</a>
+<a href="../../mods/orecrusher/setups.html" class="">Recommended setups</a>
+<a href="../../mods/orecrusher/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/orecrusher/config.html" class="">Config reference</a>
+<a href="../../mods/orecrusher/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/orecrusher/tips.html" class="">Pro tips</a>
+<a href="../../mods/orecrusher/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/orecrusher/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#46a3e6"></i>Voltworks</summary>
+<a href="../../mods/voltworks/index.html" class="">Overview</a>
+<a href="../../mods/voltworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/voltworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/voltworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/voltworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/voltworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/voltworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/voltworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/voltworks/config.html" class="">Config reference</a>
+<a href="../../mods/voltworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/voltworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/voltworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/voltworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8fb339"></i>Rubber Trees</summary>
+<a href="../../mods/rubbertrees/index.html" class="">Overview</a>
+<a href="../../mods/rubbertrees/getting-started.html" class="">Getting started</a>
+<a href="../../mods/rubbertrees/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/rubbertrees/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/rubbertrees/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/rubbertrees/recipes.html" class="">All recipes</a>
+<a href="../../mods/rubbertrees/setups.html" class="">Recommended setups</a>
+<a href="../../mods/rubbertrees/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/rubbertrees/config.html" class="">Config reference</a>
+<a href="../../mods/rubbertrees/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/rubbertrees/tips.html" class="">Pro tips</a>
+<a href="../../mods/rubbertrees/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/rubbertrees/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b86adf"></i>Tubeworks</summary>
+<a href="../../mods/tubeworks/index.html" class="">Overview</a>
+<a href="../../mods/tubeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tubeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tubeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tubeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tubeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tubeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tubeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tubeworks/config.html" class="">Config reference</a>
+<a href="../../mods/tubeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tubeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tubeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tubeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#35b8c8"></i>Hullworks</summary>
+<a href="../../mods/hullworks/index.html" class="">Overview</a>
+<a href="../../mods/hullworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/hullworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/hullworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/hullworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/hullworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/hullworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/hullworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/hullworks/config.html" class="">Config reference</a>
+<a href="../../mods/hullworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/hullworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/hullworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/hullworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#e8c020"></i>Autoworks</summary>
+<a href="../../mods/autoworks/index.html" class="">Overview</a>
+<a href="../../mods/autoworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/autoworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/autoworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/autoworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/autoworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/autoworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/autoworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/autoworks/config.html" class="">Config reference</a>
+<a href="../../mods/autoworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/autoworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/autoworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/autoworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7fc8e8"></i>Buildworks</summary>
+<a href="../../mods/buildworks/index.html" class="">Overview</a>
+<a href="../../mods/buildworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/buildworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/buildworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/buildworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/buildworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/buildworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/buildworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/buildworks/config.html" class="">Config reference</a>
+<a href="../../mods/buildworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/buildworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/buildworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/buildworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c9a05a"></i>Stowage</summary>
+<a href="../../mods/stowage/index.html" class="">Overview</a>
+<a href="../../mods/stowage/getting-started.html" class="">Getting started</a>
+<a href="../../mods/stowage/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/stowage/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/stowage/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/stowage/recipes.html" class="">All recipes</a>
+<a href="../../mods/stowage/setups.html" class="">Recommended setups</a>
+<a href="../../mods/stowage/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/stowage/config.html" class="">Config reference</a>
+<a href="../../mods/stowage/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/stowage/tips.html" class="">Pro tips</a>
+<a href="../../mods/stowage/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/stowage/changelog.html" class="">Changelog</a>
+</details>
+<details open><summary><i style="background:#2fd6c4"></i>Gateworks</summary>
+<a href="../../mods/gateworks/index.html" class="">Overview</a>
+<a href="../../mods/gateworks/getting-started.html" class="cur">Getting started</a>
+<a href="../../mods/gateworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/gateworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/gateworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/gateworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/gateworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/gateworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/gateworks/config.html" class="">Config reference</a>
+<a href="../../mods/gateworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/gateworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/gateworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/gateworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b07a3c"></i>Engineworks</summary>
+<a href="../../mods/engineworks/index.html" class="">Overview</a>
+<a href="../../mods/engineworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/engineworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/engineworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/engineworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/engineworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/engineworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/engineworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/engineworks/config.html" class="">Config reference</a>
+<a href="../../mods/engineworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/engineworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/engineworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/engineworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3a"></i>Petroworks</summary>
+<a href="../../mods/petroworks/index.html" class="">Overview</a>
+<a href="../../mods/petroworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/petroworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/petroworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/petroworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/petroworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/petroworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/petroworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/petroworks/config.html" class="">Config reference</a>
+<a href="../../mods/petroworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/petroworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/petroworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/petroworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#ffd966"></i>Lightworks</summary>
+<a href="../../mods/lightworks/index.html" class="">Overview</a>
+<a href="../../mods/lightworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/lightworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/lightworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/lightworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/lightworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/lightworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/lightworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/lightworks/config.html" class="">Config reference</a>
+<a href="../../mods/lightworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/lightworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/lightworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/lightworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c0503a"></i>Railworks</summary>
+<a href="../../mods/railworks/index.html" class="">Overview</a>
+<a href="../../mods/railworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/railworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/railworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/railworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/railworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/railworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/railworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/railworks/config.html" class="">Config reference</a>
+<a href="../../mods/railworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/railworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/railworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/railworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f7a3a"></i>Timberworks</summary>
+<a href="../../mods/timberworks/index.html" class="">Overview</a>
+<a href="../../mods/timberworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/timberworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/timberworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/timberworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/timberworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/timberworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/timberworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/timberworks/config.html" class="">Config reference</a>
+<a href="../../mods/timberworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/timberworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/timberworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/timberworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6b3b"></i>Mapworks</summary>
+<a href="../../mods/mapworks/index.html" class="">Overview</a>
+<a href="../../mods/mapworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/mapworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/mapworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/mapworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/mapworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/mapworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/mapworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/mapworks/config.html" class="">Config reference</a>
+<a href="../../mods/mapworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/mapworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/mapworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/mapworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8713d"></i>Furnishworks</summary>
+<a href="../../mods/furnishworks/index.html" class="">Overview</a>
+<a href="../../mods/furnishworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/furnishworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/furnishworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/furnishworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/furnishworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/furnishworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/furnishworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/furnishworks/config.html" class="">Config reference</a>
+<a href="../../mods/furnishworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/furnishworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/furnishworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/furnishworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c8553d"></i>Birdsong</summary>
+<a href="../../mods/birdsong/index.html" class="">Overview</a>
+<a href="../../mods/birdsong/getting-started.html" class="">Getting started</a>
+<a href="../../mods/birdsong/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/birdsong/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/birdsong/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/birdsong/recipes.html" class="">All recipes</a>
+<a href="../../mods/birdsong/setups.html" class="">Recommended setups</a>
+<a href="../../mods/birdsong/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/birdsong/config.html" class="">Config reference</a>
+<a href="../../mods/birdsong/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/birdsong/tips.html" class="">Pro tips</a>
+<a href="../../mods/birdsong/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/birdsong/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b0741f"></i>Cellarworks</summary>
+<a href="../../mods/cellarworks/index.html" class="">Overview</a>
+<a href="../../mods/cellarworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/cellarworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/cellarworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/cellarworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/cellarworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/cellarworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/cellarworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/cellarworks/config.html" class="">Config reference</a>
+<a href="../../mods/cellarworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/cellarworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/cellarworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/cellarworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c0632b"></i>Harvestworks</summary>
+<a href="../../mods/harvestworks/index.html" class="">Overview</a>
+<a href="../../mods/harvestworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/harvestworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/harvestworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/harvestworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/harvestworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/harvestworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/harvestworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/harvestworks/config.html" class="">Config reference</a>
+<a href="../../mods/harvestworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/harvestworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/harvestworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/harvestworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8742f"></i>Bakeworks</summary>
+<a href="../../mods/bakeworks/index.html" class="">Overview</a>
+<a href="../../mods/bakeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/bakeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/bakeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/bakeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/bakeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/bakeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/bakeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/bakeworks/config.html" class="">Config reference</a>
+<a href="../../mods/bakeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/bakeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/bakeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/bakeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7a5c8e"></i>Dungeonworks</summary>
+<a href="../../mods/dungeonworks/index.html" class="">Overview</a>
+<a href="../../mods/dungeonworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/dungeonworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/dungeonworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/dungeonworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/dungeonworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/dungeonworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/dungeonworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/dungeonworks/config.html" class="">Config reference</a>
+<a href="../../mods/dungeonworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/dungeonworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/dungeonworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/dungeonworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a8f96"></i>Fenceworks</summary>
+<a href="../../mods/fenceworks/index.html" class="">Overview</a>
+<a href="../../mods/fenceworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/fenceworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/fenceworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/fenceworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/fenceworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/fenceworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/fenceworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/fenceworks/config.html" class="">Config reference</a>
+<a href="../../mods/fenceworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/fenceworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/fenceworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/fenceworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3b"></i>Ranchworks</summary>
+<a href="../../mods/ranchworks/index.html" class="">Overview</a>
+<a href="../../mods/ranchworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/ranchworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/ranchworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/ranchworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/ranchworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/ranchworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/ranchworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/ranchworks/config.html" class="">Config reference</a>
+<a href="../../mods/ranchworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/ranchworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/ranchworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/ranchworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#5aa9d6"></i>Skyworks</summary>
+<a href="../../mods/skyworks/index.html" class="">Overview</a>
+<a href="../../mods/skyworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/skyworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/skyworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/skyworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/skyworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/skyworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/skyworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/skyworks/config.html" class="">Config reference</a>
+<a href="../../mods/skyworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/skyworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/skyworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/skyworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#1f7a8c"></i>Tideworks</summary>
+<a href="../../mods/tideworks/index.html" class="">Overview</a>
+<a href="../../mods/tideworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tideworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tideworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tideworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tideworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tideworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tideworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tideworks/config.html" class="">Config reference</a>
+<a href="../../mods/tideworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tideworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tideworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tideworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f8a3c"></i>Groveworks</summary>
+<a href="../../mods/groveworks/index.html" class="">Overview</a>
+<a href="../../mods/groveworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/groveworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/groveworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/groveworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/groveworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/groveworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/groveworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/groveworks/config.html" class="">Config reference</a>
+<a href="../../mods/groveworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/groveworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/groveworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/groveworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4a76b8"></i>Weatherworks</summary>
+<a href="../../mods/weatherworks/index.html" class="">Overview</a>
+<a href="../../mods/weatherworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/weatherworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/weatherworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/weatherworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/weatherworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/weatherworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/weatherworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/weatherworks/config.html" class="">Config reference</a>
+<a href="../../mods/weatherworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/weatherworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/weatherworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/weatherworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#2f6f5e"></i>Nightchorus</summary>
+<a href="../../mods/nightchorus/index.html" class="">Overview</a>
+<a href="../../mods/nightchorus/getting-started.html" class="">Getting started</a>
+<a href="../../mods/nightchorus/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/nightchorus/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/nightchorus/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/nightchorus/recipes.html" class="">All recipes</a>
+<a href="../../mods/nightchorus/setups.html" class="">Recommended setups</a>
+<a href="../../mods/nightchorus/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/nightchorus/config.html" class="">Config reference</a>
+<a href="../../mods/nightchorus/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/nightchorus/tips.html" class="">Pro tips</a>
+<a href="../../mods/nightchorus/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/nightchorus/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b86b3a"></i>Chemworks</summary>
+<a href="../../mods/chemworks/index.html" class="">Overview</a>
+<a href="../../mods/chemworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/chemworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/chemworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/chemworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/chemworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/chemworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/chemworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/chemworks/config.html" class="">Config reference</a>
+<a href="../../mods/chemworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/chemworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/chemworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/chemworks/changelog.html" class="">Changelog</a>
+</details>
+<h4>Cross-mod guides</h4>
+<a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
+<a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
+<a href="../../guides/power-planning.html" class="" style="padding-left:12px">Power planning cheat sheet</a>
+<a href="../../guides/the-pack.html" class="" style="padding-left:12px">The Pack</a>
+<a href="../../guides/hive-guide.html" class="" style="padding-left:12px">The Hive Guide</a>
+<h4>Bannerlord</h4>
+<a href="../../bannerlord/index.html" class="" style="padding-left:12px">Bannerlord overview</a>
+<a href="../../bannerlord/soma-overview.html" class="" style="padding-left:12px">Soma overview</a>
+<a href="../../bannerlord/soma-races.html" class="" style="padding-left:12px">Soma: Races</a>
+<a href="../../bannerlord/soma-giants.html" class="" style="padding-left:12px">Soma: Giants</a>
+<a href="../../bannerlord/soma-physics.html" class="" style="padding-left:12px">Soma: Physics</a>
+<a href="../../bannerlord/giant-weapons.html" class="" style="padding-left:12px">Giant Weapons</a>
+<a href="../../bannerlord/bannerlord-install.html" class="" style="padding-left:12px">Install, FAQ &amp; builds</a>
+<a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
+<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#preview-window">Preview window</a><a class="l2" href="#cargo">Cargo</a><a class="l2" href="#another-dimension">Another dimension</a><a class="l2" href="#vehicles-pets-and-who-may-use-it">Vehicles, pets and who may use it</a><a class="l2" href="#address-book">Address book</a><a class="l2" href="#map">Map</a><a class="l2" href="#twilight-forest">Twilight Forest</a><a class="l2" href="#modules">Modules</a><a class="l2" href="#recall-charm">Recall Charm</a><a class="l2" href="#wayrings">Wayrings</a><a class="l3" href="#build-a-ring">Build a ring</a><a class="l3" href="#addresses-and-dialing">Addresses and dialing</a><a class="l3" href="#dial-and-walk-through">Dial and walk through</a><a class="l3" href="#sigil-plinth">Sigil Plinth</a><a class="l3" href="#veyrite-cell-and-cell-infuser">Veyrite Cell and Cell Infuser</a><a class="l3" href="#ward-shutter">Ward Shutter</a><a class="l3" href="#address-tablets">Address Tablets</a><a class="l3" href="#recipes">Recipes</a><a class="l3" href="#config">Config</a><a class="l2" href="#dialing-by-computer-cc-tweaked-optional">Dialing by computer (CC: Tweaked, optional)</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/gateworks/index.html">Gateworks</a> / Getting started</div><h1>Gateworks - Getting started</h1><ol><li>Craft Gate Frames (steel, or iron if no mod provides steel; obsidian; an ender pearl), two Gate Controllers and a Link Card.</li><li>Build an upright rectangle of frames <strong>with corners</strong>. The smallest has an opening 1 wide and 2 high. Replace one bottom block (not a corner) with the controller. Its front is the front of the gate.</li><li>Build the second gate wherever you want to travel to.</li><li>Sneak-use the card on the first controller, then use it on the second. The openings fill with a swirl.</li><li>Connect power to each controller you travel <strong>from</strong>. A Voltworks copper cable matches its 256 FE/t input. A tin cable can burn.</li><li>Walk straight through, or stand in the swirl for half a second. You come out of the same face you entered. A dim swirl means not enough power.</li></ol>
+<p>A redstone signal closes a gate. A comparator reads how full its buffer is.</p>
+<div class="tablewrap"><table><thead><tr><th>Trip</th><th>FE</th></tr></thead><tbody><tr><td>100 blocks</td><td>2,800</td></tr><tr><td>1,000 blocks</td><td>10,000</td></tr><tr><td>5,000 blocks</td><td>42,000</td></tr><tr><td>12,250 blocks or more</td><td>100,000</td></tr><tr><td>A stack of items</td><td>200</td></tr><tr><td>Overworld to Nether, matching spot</td><td>52,000</td></tr><tr><td>To or from the End</td><td>distance cost + 150,000</td></tr></tbody></table></div>
+<p>A mob, boat or minecart pays half of a player's trip; riders pay on top.</p>
+<h2 id="preview-window">Preview window<a class="anchor" href="#preview-window" aria-label="link">#</a></h2>
+<p>An open gate or Wayring shows what is on the other side: the blocks in front of the far end, seen from where you stand, as they look to someone who has just stepped through. It appears within 24 blocks, for players who may use the gate, from either face. It is a picture, not a hole: no players, animals or items show, chests and signs are plain boxes, and it reaches 16 blocks deep and is refreshed every 2 seconds. A gate that is closed, unpowered or switched off by redstone shows nothing.</p>
+<div class="tablewrap"><table><thead><tr><th>Config key</th><th>Default</th><th>Range</th><th>Effect</th></tr></thead><tbody><tr><td>preview_window</td><td>true</td><td>true or false</td><td>Server: send the far side at all</td></tr><tr><td>preview_show</td><td>true</td><td>true or false</td><td>Draw the window (false: only the swirl)</td></tr><tr><td>preview_range</td><td>24</td><td>4 to 64</td><td>How close you must be (blocks)</td></tr><tr><td>preview_refresh_ticks</td><td>40</td><td>10 to 600</td><td>How often the far side is read again</td></tr></tbody></table></div>
+<p>While somebody looks, the far side is loaded (nothing there ticks). Blocks that nobody could see from anywhere are sent as stone, so the window cannot be used to find ores. Shader packs are not tested with it.</p>
+<h2 id="cargo">Cargo<a class="anchor" href="#cargo" aria-label="link">#</a></h2>
+<p>Craft a <strong>Cargo Hatch</strong> (hopper, Gate Frame, ender chest) and put it against the frame of each gate. Sneak-use the far one with an empty hand: it now <strong>receives</strong>. Feed the near one with hoppers, pipes or buckets, and the items and fluids come out at the far hatch, which pushes them into the chest, pipe or tank touching it. A hatch holds 9 stacks and 16,000 mB and sends up to 64 items and 4,000 mB a second. The sending gate pays 500 FE per stack or per 1,000 mB. A hatch only works on your own gates (or your team's gates set to Team).</p>
+<p>Items thrown or dropped through a gate go straight into a chest or pipe next to the arriving controller (switch it off in the controller screen). Up to 9 stacks wait in the controller while there is no room.</p>
+<h2 id="another-dimension">Another dimension<a class="anchor" href="#another-dimension" aria-label="link">#</a></h2>
+<p>Craft a <strong>Dimension Core</strong> for each gate (titanium or diamonds, blaze rods, eyes of ender, a diamond block) and right-click both controllers with it, then link them with the card: carry the card through a Nether portal. The End can be linked once the Ender Dragon has been killed. Distance is counted in Overworld blocks, so a Nether block counts as eight.</p>
+<h2 id="vehicles-pets-and-who-may-use-it">Vehicles, pets and who may use it<a class="anchor" href="#vehicles-pets-and-who-may-use-it" aria-label="link">#</a></h2>
+<p>The controller screen has a switch for items, vehicles, pets, animals, monsters and arrows, and an access button: <strong>private</strong> (only you), <strong>team</strong> (your scoreboard team) or <strong>public</strong>. Rails may run through the bottom row for minecarts, and the bottom row may hold water for boats. Everything that travels with you is paid at once: without enough power nobody moves.</p>
+<h2 id="address-book">Address book<a class="anchor" href="#address-book" aria-label="link">#</a></h2>
+<p>Open a controller and press <strong>Address book</strong>. Type a name for the gate and press Rename. The list shows every gate you may use with its dimension and the cost of a trip; search it or filter by dimension, and click one to dial it. A gate that had no destination is pointed back at yours, so you can return. Card pairing still works.</p>
+<h2 id="map">Map<a class="anchor" href="#map" aria-label="link">#</a></h2>
+<p>With JourneyMap, every linked gate you own or may use is a waypoint: cyan for your own, purple (with the owner's name) for others. Name your gates in the Address book to tell them apart. The map follows renames and drops unlinked gates. A gate waypoint you delete stays gone until you log in again. JourneyMap opens its full map with J. (FTB Chunks is only used for claiming land in the Hive Pack.)</p>
+<h2 id="twilight-forest">Twilight Forest<a class="anchor" href="#twilight-forest" aria-label="link">#</a></h2>
+<p>Gates may lead into the Twilight Forest like into any other dimension: a Dimension Core in both gates, +100,000 FE. Go there once through its own portal to build the far gate. Twilight Forest bosses cannot travel.</p>
+<h2 id="modules">Modules<a class="anchor" href="#modules" aria-label="link">#</a></h2>
+<p>Right-click a controller with them; eject them again from the screen.</p>
+<div class="tablewrap"><table><thead><tr><th>Module</th><th>Effect</th><th>Most per gate</th></tr></thead><tbody><tr><td>Capacitor Module</td><td>+500,000 FE buffer, +256 FE/t input</td><td>3</td></tr><tr><td>Efficiency Module</td><td>15 % cheaper trips</td><td>2</td></tr></tbody></table></div>
+<p>A capacitor-boosted controller can take more than a copper cable carries.</p>
+<h2 id="recall-charm">Recall Charm<a class="anchor" href="#recall-charm" aria-label="link">#</a></h2>
+<p>Sneak-use it on a controller to bind it, use it on a controller to fill it from that gate's buffer (or charge it in any FE item charger), then hold the use button for three seconds. It costs as much as a gate trip over the same distance. Damage breaks it off. Another dimension needs a Dimension Core in the bound gate. It does not carry mounts or leashed animals.</p>
+<h2 id="wayrings">Wayrings<a class="anchor" href="#wayrings" aria-label="link">#</a></h2>
+<p>Wayrings are a second kind of portal, new in 0.4.5. A Wayring is a ring with its own <strong>address</strong>. You do not pair it with a Link Card: a Sigil Plinth dials it by address.</p>
+<h3 id="build-a-ring">Build a ring<a class="anchor" href="#build-a-ring" aria-label="link">#</a></h3>
+<ol><li>Craft a <strong>Wayring Keystone</strong> and place it. It is the bottom centre of the ring.</li><li>Keep a free upright space above it, <strong>9 wide and 9 tall</strong>. The opening inside is 7 x 7. The game says so if the space is not free.</li><li>Use <strong>8 Wayring Segments</strong> on the keystone, one at a time. Each one sets one side of the ring and reports "Segment set (n of 8)".</li><li>The eighth segment completes the ring and shows its address. Until then the keystone reads <strong>Ring unfinished</strong>; a complete ring reads <strong>Ready</strong>.</li></ol>
+<p>Each ring has an owner; other players get "Only the ring's owner can do that". Name the ring in its screen. The keystone has a buffer of 4,000,000 FE and takes up to 4,096 FE/t (a Voltworks gold cable carries 4,096). Its screen and Jade show the ring's segments, address and shutter. Jade says when no complete ring is in range.</p>
+<h3 id="addresses-and-dialing">Addresses and dialing<a class="anchor" href="#addresses-and-dialing" aria-label="link">#</a></h3>
+<p>Every complete ring has an address made of sigils. There are 32 sigils in four families of eight:</p>
+<div class="tablewrap"><table><thead><tr><th>Family</th><th>Sigils</th></tr></thead><tbody><tr><td>Sky</td><td>Dawn, Gale, Cloud, Rain, Star, Dusk, Thunder, Comet</td></tr><tr><td>Water</td><td>Spring, Tide, Brook, Frost, Mist, Well, Delta, Foam</td></tr><tr><td>Stone</td><td>Peak, Cave, Flint, Ridge, Ember, Ore, Arch, Dune</td></tr><tr><td>Life</td><td>Seed, Leaf, Root, Antler, Feather, Shell, Thorn, Bloom</td></tr></tbody></table></div>
+<p>A dial moves through the ring's clasps at 12 ticks (0.6 s) each. A dial waits up to 15 s for the far side to load. An opening stays open for 30 s, plus 10 s for each traveller, to 120 s at most. A ring that is busy says "That ring is busy"; an address no ring answers says "No ring answers that address". A failed dial costs 1 % of an opening.</p>
+<p>A ring in a Reach that cannot pay still dials the last address that arrived there. A ring can get a <strong>new address</strong> once per game day for 100,000 FE in its keystone (the New address button).</p>
+<p>Each opening takes cell charge from the Veyrite Cell in the Sigil Plinth. With no charged cell, the keystone's buffer pays 2 FE per charge instead:</p>
+<div class="tablewrap"><table><thead><tr><th>Opening</th><th>Cell charge</th><th>FE with no cell</th></tr></thead><tbody><tr><td>Inside one dimension</td><td>10,000</td><td>20,000</td></tr><tr><td>To another dimension</td><td>40,000</td><td>80,000</td></tr><tr><td>To, from or between Reaches</td><td>60,000</td><td>120,000</td></tr></tbody></table></div>
+<h3 id="dial-and-walk-through">Dial and walk through<a class="anchor" href="#dial-and-walk-through" aria-label="link">#</a></h3>
+<ol><li>Place a Sigil Plinth within 16 blocks of the ring and put a charged Veyrite Cell in it (or give the keystone FE).</li><li>Use the Plinth. Click six sigils, then <strong>Seal</strong> in the middle, or click an address you already know in the list on the right.</li><li>The clasps light one by one, then the Flow fills the ring. Walk, ride or drive through; it works both ways and costs travellers nothing. <strong>Close</strong> on the Plinth, or a redstone signal on the keystone, shuts it early.</li></ol>
+<p>Tip: sink the ring's bottom row into the ground so you can walk straight in. New rings are <strong>private</strong>: set Team or Public in the keystone screen before friends dial you. You learn an address by building the ring, travelling through it or reading a tablet. Reaches belong to a later mod and do not exist yet.</p>
+<h3 id="sigil-plinth">Sigil Plinth<a class="anchor" href="#sigil-plinth" aria-label="link">#</a></h3>
+<p>The Sigil Plinth is the dialer. It works the nearest Wayring within 16 blocks. Right-click it with a Veyrite Cell to load it; with an empty hand, use it to dial. Its screen shows the ring it works, the cell's charge, or "No cell (ring buffer pays)" when no cell is in it. It says "No complete ring nearby" when there is no ring to work. Other players get "Only the Plinth's owner can do that".</p>
+<h3 id="veyrite-cell-and-cell-infuser">Veyrite Cell and Cell Infuser<a class="anchor" href="#veyrite-cell-and-cell-infuser" aria-label="link">#</a></h3>
+<ul><li><strong>Veyrite Cell:</strong> a full cell holds 250,000,000 charge. At the default costs that is 25,000 openings inside a dimension, or about 6,250 to another dimension. Only a Sigil Plinth can draw from it. A spent cell becomes an <strong>Empty Veyrite Cell</strong>.</li><li><strong>Cell Infuser:</strong> fills a cell at 2 FE per charge and takes up to 2,048 FE/t. An empty cell needs 500,000,000 FE (250,000,000 x 2), about 3 h 23 min at the full 2,048 FE/t. Right-click it with a cell to put the cell in, or with an empty hand to take it out. Hoppers take it out when it is full.</li></ul>
+<p>The Veyrite Cell recipe needs a Veyrite ingot. Gateworks does not make one, so until another mod adds them, the nether star recipe makes the empty cell.</p>
+<h3 id="ward-shutter">Ward Shutter<a class="anchor" href="#ward-shutter" aria-label="link">#</a></h3>
+<ul><li>Right-click a Wayring Keystone with a Ward Shutter to install it. A ring takes one shutter.</li><li>Close it from the keystone screen (Shutter: closed or open). <strong>Eject shutter</strong> takes it out again.</li><li>A closed shutter <strong>turns arrivals back, unharmed</strong>. Jade shows "Ward Shutter closed" or "Ward Shutter open".</li></ul>
+<h3 id="address-tablets">Address Tablets<a class="anchor" href="#address-tablets" aria-label="link">#</a></h3>
+<ul><li>A <strong>Blank Address Tablet</strong> is a blank stone. The recipe makes two.</li><li>At a Sigil Plinth, the <strong>Carve tablet</strong> button writes an address you already know onto a Blank Address Tablet. You need a blank tablet, and you can only carve an address you know.</li><li>Use an Address Tablet to learn its address: "Address learned" when it is new, "You already know this address" when it is not.</li><li>The list of known addresses has a <strong>Forget</strong> button.</li></ul>
+<h3 id="recipes">Recipes<a class="anchor" href="#recipes" aria-label="link">#</a></h3>
+<p>A blank in a shape is an empty slot. Rows are read top to bottom. Where a second version is listed, it is used when the item tag it needs is empty (no mod provides that item).</p>
+<div class="tablewrap"><table><thead><tr><th>Item</th><th>Rows</th><th>Ingredients</th></tr></thead><tbody><tr><td>Wayring Segment</td><td>TST / OQO / QTS</td><td>T titanium ingot, S steel ingot, O obsidian, Q quartz. Without titanium or steel: T diamond, S iron ingot</td></tr><tr><td>Wayring Keystone</td><td>TCT / BDB / TCT</td><td>T titanium ingot (gold ingot without titanium), C redstone block, B diamond storage block, D Dimension Core</td></tr><tr><td>Sigil Plinth</td><td>PAP / ALP / _SP</td><td>P titanium plate (iron ingot without plates), A amethyst, L lectern, S Wayring Segment</td></tr><tr><td>Empty Veyrite Cell</td><td>GVG / VBV / GVG</td><td>G glass block, V Veyrite ingot, B aluminum battery (Voltworks), or redstone block without Voltworks</td></tr><tr><td>Empty Veyrite Cell (star)</td><td>TET / ENE / TET</td><td>T titanium ingot (iron ingot without titanium), E echo shard, N nether star. Used without Veyrite ingots</td></tr><tr><td>Cell Infuser</td><td>GVG / VIV / DV_</td><td>G gold ingot, V Veyrite ingot (echo shard without Veyrite), I iron storage block, D diamond</td></tr><tr><td>Ward Shutter</td><td>PSP / PRP / PSP</td><td>P titanium plate, S steel ingot, R piston. Iron ingots for P and S without plates or steel</td></tr><tr><td>Blank Address Tablet (2)</td><td>DID</td><td>D polished deepslate, I ink sac</td></tr></tbody></table></div>
+<p>Gateworks declares the tags <code>c:ingots/veyrite</code> and <code>c:plates/titanium</code> as empty. A mod that adds those items switches the recipes above to the versions that use them.</p>
+<h3 id="config">Config<a class="anchor" href="#config" aria-label="link">#</a></h3>
+<p>These keys are in the Gateworks config. Ticks are 1/20 s.</p>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>Effect</th></tr></thead><tbody><tr><td>wayring_buffer_fe</td><td>4,000,000</td><td>1,000 to 1,000,000,000</td><td>Keystone energy buffer (FE)</td></tr><tr><td>wayring_max_input_fe_per_tick</td><td>4,096</td><td>1 to 1,000,000</td><td>Most FE/t a keystone accepts</td></tr><tr><td>wayring_cost_same_dimension</td><td>10,000</td><td>0 to 1,000,000,000</td><td>Cell charge for one opening inside a dimension</td></tr><tr><td>wayring_cost_other_dimension</td><td>40,000</td><td>0 to 1,000,000,000</td><td>Cell charge for one opening between two dimensions</td></tr><tr><td>wayring_cost_reach</td><td>60,000</td><td>0 to 1,000,000,000</td><td>Cell charge for one opening to, from or between Reaches</td></tr><tr><td>wayring_buffer_cost_factor</td><td>2</td><td>1 to 1,000</td><td>FE per cell charge when no charged cell is present</td></tr><tr><td>wayring_failed_dial_percent</td><td>1</td><td>0 to 100</td><td>A failed dial costs this % of the opening</td></tr><tr><td>wayring_free_return</td><td>true</td><td>true or false</td><td>A ring in a Reach that cannot pay still dials the last address that arrived there</td></tr><tr><td>wayring_ticks_per_sigil</td><td>12</td><td>1 to 200</td><td>Ticks per clasp while dialing</td></tr><tr><td>wayring_open_ticks</td><td>600</td><td>20 to 72,000</td><td>How long a ring stays open (30 s)</td></tr><tr><td>wayring_ticks_per_traveller</td><td>200</td><td>0 to 72,000</td><td>Extra open time per traveller (10 s)</td></tr><tr><td>wayring_max_open_ticks</td><td>2,400</td><td>20 to 72,000</td><td>Longest one opening (120 s)</td></tr><tr><td>wayring_load_timeout_ticks</td><td>300</td><td>20 to 6,000</td><td>How long a dial waits for the far side to load (15 s)</td></tr><tr><td>wayring_reroll_fe</td><td>100,000</td><td>0 to 1,000,000,000</td><td>FE for a new address, once per game day</td></tr><tr><td>sigil_plinth_range</td><td>16</td><td>2 to 64</td><td>Blocks within which a Sigil Plinth works a ring</td></tr><tr><td>veyrite_cell_charge</td><td>250,000,000</td><td>1,000 to 2,000,000,000</td><td>Charge of a full Veyrite Cell</td></tr><tr><td>cell_infuser_fe_per_charge</td><td>2</td><td>1 to 1,000</td><td>FE the Cell Infuser uses per cell charge</td></tr><tr><td>cell_infuser_fe_per_tick</td><td>2,048</td><td>2 to 1,000,000</td><td>Most FE/t a Cell Infuser takes and uses</td></tr></tbody></table></div>
+<h2 id="dialing-by-computer-cc-tweaked-optional">Dialing by computer (CC: Tweaked, optional)<a class="anchor" href="#dialing-by-computer-cc-tweaked-optional" aria-label="link">#</a></h2>
+<p>Put a computer next to the Wayring Keystone, then in Lua: <code>local ring = peripheral.find("wayring")</code> and <code>ring.dial("4-17-9-30-2-11")</code> (sigil numbers as Jade shows them) or <code>ring.dialKnown("Mine")</code>. With your Sigil Plinth in range it pays the normal price; without one the keystone's buffer pays 10 times as much. Events such as <code>wayring_incoming</code> let a program lower the Ward Shutter for strangers or log who passed.</p>
+<footer>Hive Mods Wiki &middot; generated from the mod sources (Minecraft 26.1.2, NeoForge 26.1.2.130) &middot; numbers come from the code and config defaults &middot; <a href="../../about.html">about</a></footer></main></div></body></html>
