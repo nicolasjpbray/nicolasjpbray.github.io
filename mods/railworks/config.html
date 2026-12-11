@@ -1,0 +1,941 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Railworks: config reference - Hive Mods Wiki</title><meta name="description" content="Railworks: config reference">
+<link rel="icon" href="../../img/favicon.png"><link rel="stylesheet" href="../../css/style.css"><script src="../../js/app.js"></script><script src="../../search-index.js" defer></script></head>
+<body data-root="../../"><header class="top"><button id="menu-btn" aria-label="Menu">&#9776;</button>
+<a class="logo" href="../../index.html"><img class="pix" src="../../img/favicon.png" alt=""><span>Hive Mods Wiki</span></a>
+<div class="search"><input id="q" type="search" placeholder="Search items, machines, recipes, guides...  ( / )" autocomplete="off"><div id="results"></div></div>
+<button id="theme-btn">Dark</button></header>
+<div class="layout"><nav class="side"><a href="../../index.html" class="">Home</a>
+<details><summary><i style="background:#6fae5a"></i>Villageworks</summary>
+<a href="../../mods/villageworks/index.html" class="">Overview</a>
+<a href="../../mods/villageworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/villageworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/villageworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/villageworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/villageworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/villageworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/villageworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/villageworks/config.html" class="">Config reference</a>
+<a href="../../mods/villageworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/villageworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/villageworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/villageworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#d98c3a"></i>Ore Crusher</summary>
+<a href="../../mods/orecrusher/index.html" class="">Overview</a>
+<a href="../../mods/orecrusher/getting-started.html" class="">Getting started</a>
+<a href="../../mods/orecrusher/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/orecrusher/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/orecrusher/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/orecrusher/recipes.html" class="">All recipes</a>
+<a href="../../mods/orecrusher/setups.html" class="">Recommended setups</a>
+<a href="../../mods/orecrusher/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/orecrusher/config.html" class="">Config reference</a>
+<a href="../../mods/orecrusher/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/orecrusher/tips.html" class="">Pro tips</a>
+<a href="../../mods/orecrusher/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/orecrusher/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#46a3e6"></i>Voltworks</summary>
+<a href="../../mods/voltworks/index.html" class="">Overview</a>
+<a href="../../mods/voltworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/voltworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/voltworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/voltworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/voltworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/voltworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/voltworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/voltworks/config.html" class="">Config reference</a>
+<a href="../../mods/voltworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/voltworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/voltworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/voltworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8fb339"></i>Rubber Trees</summary>
+<a href="../../mods/rubbertrees/index.html" class="">Overview</a>
+<a href="../../mods/rubbertrees/getting-started.html" class="">Getting started</a>
+<a href="../../mods/rubbertrees/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/rubbertrees/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/rubbertrees/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/rubbertrees/recipes.html" class="">All recipes</a>
+<a href="../../mods/rubbertrees/setups.html" class="">Recommended setups</a>
+<a href="../../mods/rubbertrees/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/rubbertrees/config.html" class="">Config reference</a>
+<a href="../../mods/rubbertrees/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/rubbertrees/tips.html" class="">Pro tips</a>
+<a href="../../mods/rubbertrees/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/rubbertrees/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b86adf"></i>Tubeworks</summary>
+<a href="../../mods/tubeworks/index.html" class="">Overview</a>
+<a href="../../mods/tubeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tubeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tubeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tubeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tubeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tubeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tubeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tubeworks/config.html" class="">Config reference</a>
+<a href="../../mods/tubeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tubeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tubeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tubeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#35b8c8"></i>Hullworks</summary>
+<a href="../../mods/hullworks/index.html" class="">Overview</a>
+<a href="../../mods/hullworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/hullworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/hullworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/hullworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/hullworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/hullworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/hullworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/hullworks/config.html" class="">Config reference</a>
+<a href="../../mods/hullworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/hullworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/hullworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/hullworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#e8c020"></i>Autoworks</summary>
+<a href="../../mods/autoworks/index.html" class="">Overview</a>
+<a href="../../mods/autoworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/autoworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/autoworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/autoworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/autoworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/autoworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/autoworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/autoworks/config.html" class="">Config reference</a>
+<a href="../../mods/autoworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/autoworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/autoworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/autoworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7fc8e8"></i>Buildworks</summary>
+<a href="../../mods/buildworks/index.html" class="">Overview</a>
+<a href="../../mods/buildworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/buildworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/buildworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/buildworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/buildworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/buildworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/buildworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/buildworks/config.html" class="">Config reference</a>
+<a href="../../mods/buildworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/buildworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/buildworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/buildworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c9a05a"></i>Stowage</summary>
+<a href="../../mods/stowage/index.html" class="">Overview</a>
+<a href="../../mods/stowage/getting-started.html" class="">Getting started</a>
+<a href="../../mods/stowage/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/stowage/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/stowage/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/stowage/recipes.html" class="">All recipes</a>
+<a href="../../mods/stowage/setups.html" class="">Recommended setups</a>
+<a href="../../mods/stowage/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/stowage/config.html" class="">Config reference</a>
+<a href="../../mods/stowage/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/stowage/tips.html" class="">Pro tips</a>
+<a href="../../mods/stowage/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/stowage/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#2fd6c4"></i>Gateworks</summary>
+<a href="../../mods/gateworks/index.html" class="">Overview</a>
+<a href="../../mods/gateworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/gateworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/gateworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/gateworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/gateworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/gateworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/gateworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/gateworks/config.html" class="">Config reference</a>
+<a href="../../mods/gateworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/gateworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/gateworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/gateworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b07a3c"></i>Engineworks</summary>
+<a href="../../mods/engineworks/index.html" class="">Overview</a>
+<a href="../../mods/engineworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/engineworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/engineworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/engineworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/engineworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/engineworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/engineworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/engineworks/config.html" class="">Config reference</a>
+<a href="../../mods/engineworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/engineworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/engineworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/engineworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3a"></i>Petroworks</summary>
+<a href="../../mods/petroworks/index.html" class="">Overview</a>
+<a href="../../mods/petroworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/petroworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/petroworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/petroworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/petroworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/petroworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/petroworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/petroworks/config.html" class="">Config reference</a>
+<a href="../../mods/petroworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/petroworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/petroworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/petroworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#ffd966"></i>Lightworks</summary>
+<a href="../../mods/lightworks/index.html" class="">Overview</a>
+<a href="../../mods/lightworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/lightworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/lightworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/lightworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/lightworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/lightworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/lightworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/lightworks/config.html" class="">Config reference</a>
+<a href="../../mods/lightworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/lightworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/lightworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/lightworks/changelog.html" class="">Changelog</a>
+</details>
+<details open><summary><i style="background:#c0503a"></i>Railworks</summary>
+<a href="../../mods/railworks/index.html" class="">Overview</a>
+<a href="../../mods/railworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/railworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/railworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/railworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/railworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/railworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/railworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/railworks/config.html" class="cur">Config reference</a>
+<a href="../../mods/railworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/railworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/railworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/railworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f7a3a"></i>Timberworks</summary>
+<a href="../../mods/timberworks/index.html" class="">Overview</a>
+<a href="../../mods/timberworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/timberworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/timberworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/timberworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/timberworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/timberworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/timberworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/timberworks/config.html" class="">Config reference</a>
+<a href="../../mods/timberworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/timberworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/timberworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/timberworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6b3b"></i>Mapworks</summary>
+<a href="../../mods/mapworks/index.html" class="">Overview</a>
+<a href="../../mods/mapworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/mapworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/mapworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/mapworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/mapworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/mapworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/mapworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/mapworks/config.html" class="">Config reference</a>
+<a href="../../mods/mapworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/mapworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/mapworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/mapworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8713d"></i>Furnishworks</summary>
+<a href="../../mods/furnishworks/index.html" class="">Overview</a>
+<a href="../../mods/furnishworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/furnishworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/furnishworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/furnishworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/furnishworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/furnishworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/furnishworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/furnishworks/config.html" class="">Config reference</a>
+<a href="../../mods/furnishworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/furnishworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/furnishworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/furnishworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c8553d"></i>Birdsong</summary>
+<a href="../../mods/birdsong/index.html" class="">Overview</a>
+<a href="../../mods/birdsong/getting-started.html" class="">Getting started</a>
+<a href="../../mods/birdsong/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/birdsong/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/birdsong/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/birdsong/recipes.html" class="">All recipes</a>
+<a href="../../mods/birdsong/setups.html" class="">Recommended setups</a>
+<a href="../../mods/birdsong/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/birdsong/config.html" class="">Config reference</a>
+<a href="../../mods/birdsong/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/birdsong/tips.html" class="">Pro tips</a>
+<a href="../../mods/birdsong/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/birdsong/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b0741f"></i>Cellarworks</summary>
+<a href="../../mods/cellarworks/index.html" class="">Overview</a>
+<a href="../../mods/cellarworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/cellarworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/cellarworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/cellarworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/cellarworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/cellarworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/cellarworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/cellarworks/config.html" class="">Config reference</a>
+<a href="../../mods/cellarworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/cellarworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/cellarworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/cellarworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c0632b"></i>Harvestworks</summary>
+<a href="../../mods/harvestworks/index.html" class="">Overview</a>
+<a href="../../mods/harvestworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/harvestworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/harvestworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/harvestworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/harvestworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/harvestworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/harvestworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/harvestworks/config.html" class="">Config reference</a>
+<a href="../../mods/harvestworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/harvestworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/harvestworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/harvestworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8742f"></i>Bakeworks</summary>
+<a href="../../mods/bakeworks/index.html" class="">Overview</a>
+<a href="../../mods/bakeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/bakeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/bakeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/bakeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/bakeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/bakeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/bakeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/bakeworks/config.html" class="">Config reference</a>
+<a href="../../mods/bakeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/bakeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/bakeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/bakeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7a5c8e"></i>Dungeonworks</summary>
+<a href="../../mods/dungeonworks/index.html" class="">Overview</a>
+<a href="../../mods/dungeonworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/dungeonworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/dungeonworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/dungeonworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/dungeonworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/dungeonworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/dungeonworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/dungeonworks/config.html" class="">Config reference</a>
+<a href="../../mods/dungeonworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/dungeonworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/dungeonworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/dungeonworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a8f96"></i>Fenceworks</summary>
+<a href="../../mods/fenceworks/index.html" class="">Overview</a>
+<a href="../../mods/fenceworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/fenceworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/fenceworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/fenceworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/fenceworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/fenceworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/fenceworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/fenceworks/config.html" class="">Config reference</a>
+<a href="../../mods/fenceworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/fenceworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/fenceworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/fenceworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3b"></i>Ranchworks</summary>
+<a href="../../mods/ranchworks/index.html" class="">Overview</a>
+<a href="../../mods/ranchworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/ranchworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/ranchworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/ranchworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/ranchworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/ranchworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/ranchworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/ranchworks/config.html" class="">Config reference</a>
+<a href="../../mods/ranchworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/ranchworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/ranchworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/ranchworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#5aa9d6"></i>Skyworks</summary>
+<a href="../../mods/skyworks/index.html" class="">Overview</a>
+<a href="../../mods/skyworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/skyworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/skyworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/skyworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/skyworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/skyworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/skyworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/skyworks/config.html" class="">Config reference</a>
+<a href="../../mods/skyworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/skyworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/skyworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/skyworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#1f7a8c"></i>Tideworks</summary>
+<a href="../../mods/tideworks/index.html" class="">Overview</a>
+<a href="../../mods/tideworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tideworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tideworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tideworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tideworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tideworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tideworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tideworks/config.html" class="">Config reference</a>
+<a href="../../mods/tideworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tideworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tideworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tideworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f8a3c"></i>Groveworks</summary>
+<a href="../../mods/groveworks/index.html" class="">Overview</a>
+<a href="../../mods/groveworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/groveworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/groveworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/groveworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/groveworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/groveworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/groveworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/groveworks/config.html" class="">Config reference</a>
+<a href="../../mods/groveworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/groveworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/groveworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/groveworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4a76b8"></i>Weatherworks</summary>
+<a href="../../mods/weatherworks/index.html" class="">Overview</a>
+<a href="../../mods/weatherworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/weatherworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/weatherworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/weatherworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/weatherworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/weatherworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/weatherworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/weatherworks/config.html" class="">Config reference</a>
+<a href="../../mods/weatherworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/weatherworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/weatherworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/weatherworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#2f6f5e"></i>Nightchorus</summary>
+<a href="../../mods/nightchorus/index.html" class="">Overview</a>
+<a href="../../mods/nightchorus/getting-started.html" class="">Getting started</a>
+<a href="../../mods/nightchorus/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/nightchorus/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/nightchorus/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/nightchorus/recipes.html" class="">All recipes</a>
+<a href="../../mods/nightchorus/setups.html" class="">Recommended setups</a>
+<a href="../../mods/nightchorus/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/nightchorus/config.html" class="">Config reference</a>
+<a href="../../mods/nightchorus/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/nightchorus/tips.html" class="">Pro tips</a>
+<a href="../../mods/nightchorus/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/nightchorus/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b86b3a"></i>Chemworks</summary>
+<a href="../../mods/chemworks/index.html" class="">Overview</a>
+<a href="../../mods/chemworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/chemworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/chemworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/chemworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/chemworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/chemworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/chemworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/chemworks/config.html" class="">Config reference</a>
+<a href="../../mods/chemworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/chemworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/chemworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/chemworks/changelog.html" class="">Changelog</a>
+</details>
+<h4>Cross-mod guides</h4>
+<a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
+<a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
+<a href="../../guides/power-planning.html" class="" style="padding-left:12px">Power planning cheat sheet</a>
+<a href="../../guides/the-pack.html" class="" style="padding-left:12px">The Pack</a>
+<a href="../../guides/hive-guide.html" class="" style="padding-left:12px">The Hive Guide</a>
+<h4>Bannerlord</h4>
+<a href="../../bannerlord/index.html" class="" style="padding-left:12px">Bannerlord overview</a>
+<a href="../../bannerlord/soma-overview.html" class="" style="padding-left:12px">Soma overview</a>
+<a href="../../bannerlord/soma-races.html" class="" style="padding-left:12px">Soma: Races</a>
+<a href="../../bannerlord/soma-giants.html" class="" style="padding-left:12px">Soma: Giants</a>
+<a href="../../bannerlord/soma-physics.html" class="" style="padding-left:12px">Soma: Physics</a>
+<a href="../../bannerlord/giant-weapons.html" class="" style="padding-left:12px">Giant Weapons</a>
+<a href="../../bannerlord/bannerlord-install.html" class="" style="padding-left:12px">Install, FAQ &amp; builds</a>
+<a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
+<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#physics">[physics]</a><a class="l2" href="#track">[track]</a><a class="l2" href="#vehicles">[vehicles]</a><a class="l2" href="#freight">[freight]</a><a class="l2" href="#electric">[electric]</a><a class="l2" href="#network">[network]</a><a class="l2" href="#high-speed">[high_speed]</a><a class="l2" href="#extras">[extras]</a><a class="l2" href="#maps">[maps]</a><a class="l2" href="#stations">[stations]</a><a class="l2" href="#mountain-and-mine">[mountain_and_mine]</a><a class="l2" href="#passengers">[passengers]</a><a class="l2" href="#server">[server]</a><a class="l2" href="#sample">Default file</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/railworks/index.html">Railworks</a> / Config reference</div>
+<h1>Railworks - config reference</h1>
+<p>Server config: <code>serverconfig/railworks-server.toml</code> in the world folder in singleplayer; <code>config/railworks-server.toml</code> on a dedicated server. Values come from the mod's <code>ModConfigSpec</code>; the defaults and ranges below are read from the source.</p>
+<h2 id="physics">[physics]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>simple_physics</code></td><td><code>false</code></td><td>true / false</td><td>Arcade switch: true = every train accelerates at arcade_accel to its top speed, ignoring mass and grade</td></tr>
+<tr><td><code>arcade_accel</code></td><td><code>1.0</code></td><td>0.05 .. 10.0</td><td>Acceleration in simple physics (b/s^2)</td></tr>
+<tr><td><code>service_brake</code></td><td><code>1.0</code></td><td>0.1 .. 10.0</td><td>Normal braking (b/s^2)</td></tr>
+<tr><td><code>emergency_brake</code></td><td><code>2.0</code></td><td>0.1 .. 20.0</td><td>Emergency braking (b/s^2)</td></tr>
+<tr><td><code>max_accel</code></td><td><code>0.6</code></td><td>0.05 .. 10.0</td><td>Highest acceleration any locomotive reaches (b/s^2)</td></tr>
+<tr><td><code>adhesion</code></td><td><code>0.25</code></td><td>0.01 .. 1.0</td><td>Wheel/rail adhesion: tractive force &lt;= adhesion x loco mass x 9.8</td></tr>
+<tr><td><code>rolling_resistance</code></td><td><code>0.004</code></td><td>0.0 .. 0.1</td><td>Rolling resistance (fraction of weight)</td></tr>
+<tr><td><code>max_speed_with_passengers</code></td><td><code>40.0</code></td><td>1.0 .. 80.0</td><td>Speed cap while a player rides (b/s)</td></tr>
+</tbody></table></div>
+<h2 id="track">[track]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>wooden_max_speed</code></td><td><code>6.0</code></td><td>1.0 .. 80.0</td><td>Wooden Track top speed (b/s)</td></tr>
+<tr><td><code>iron_max_speed</code></td><td><code>16.0</code></td><td>1.0 .. 80.0</td><td>Iron Track top speed (b/s)</td></tr>
+<tr><td><code>curve_factor</code></td><td><code>2.5</code></td><td>0.5 .. 20.0</td><td>Curve speed = curve_factor x sqrt(radius) b/s</td></tr>
+<tr><td><code>wooden_min_radius</code></td><td><code>4</code></td><td>2 .. 256</td><td>Smallest curve radius the track tool lays (Wooden)</td></tr>
+<tr><td><code>iron_min_radius</code></td><td><code>6</code></td><td>2 .. 256</td><td>Smallest curve radius the track tool lays (Iron)</td></tr>
+<tr><td><code>wooden_max_grade</code></td><td><code>0.25</code></td><td>0.01 .. 1.0</td><td>Steepest slope the track tool lays (rise/run, Wooden)</td></tr>
+<tr><td><code>iron_max_grade</code></td><td><code>0.125</code></td><td>0.01 .. 1.0</td><td>Steepest slope the track tool lays (rise/run, Iron)</td></tr>
+<tr><td><code>steel_max_speed</code></td><td><code>28.0</code></td><td>1.0 .. 80.0</td><td>Steel Track top speed (b/s)</td></tr>
+<tr><td><code>steel_min_radius</code></td><td><code>10</code></td><td>2 .. 256</td><td>Smallest curve radius the track tool lays (Steel)</td></tr>
+<tr><td><code>steel_max_grade</code></td><td><code>0.0833</code></td><td>0.01 .. 1.0</td><td>Steepest slope the track tool lays (rise/run, Steel)</td></tr>
+<tr><td><code>max_placement_length</code></td><td><code>32</code></td><td>16 .. 128</td><td>Longest piece one track-tool placement lays (blocks)</td></tr>
+<tr><td><code>converter_max_blocks</code></td><td><code>512</code></td><td>1 .. 4096</td><td>Rails the Track Converter converts per use</td></tr>
+</tbody></table></div>
+<h2 id="vehicles">[vehicles]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>tank_engine_power</code></td><td><code>60</code></td><td>1 .. 10000</td><td>Tank Engine power at full throttle (FE/t; 1 FE/t = 10 kW)</td></tr>
+<tr><td><code>tank_engine_top_speed</code></td><td><code>14.0</code></td><td>1.0 .. 80.0</td><td>Tank Engine top speed (b/s)</td></tr>
+<tr><td><code>tank_engine_water_per_tick</code></td><td><code>12</code></td><td>0 .. 10000</td><td>Water used at full power (mB/t)</td></tr>
+<tr><td><code>tank_engine_water_capacity</code></td><td><code>8000</code></td><td>100 .. 1000000</td><td>Tank Engine water tank (mB)</td></tr>
+<tr><td><code>fe_per_burn_tick</code></td><td><code>20</code></td><td>1 .. 1000</td><td>Energy per furnace burn tick of fuel (20 = 1 coal is 32,000 FE, half of a Voltworks coal generator: steam is less efficient)</td></tr>
+<tr><td><code>handcar_power</code></td><td><code>4</code></td><td>1 .. 1000</td><td>Power of a pumping player (FE/t)</td></tr>
+<tr><td><code>handcar_top_speed</code></td><td><code>5.0</code></td><td>0.5 .. 40.0</td><td>Handcar top speed (b/s)</td></tr>
+<tr><td><code>handcar_blocks_per_hunger</code></td><td><code>200</code></td><td>1 .. 100000</td><td>Blocks pumped per hunger point</td></tr>
+<tr><td><code>creative_power</code></td><td><code>400</code></td><td>1 .. 100000</td><td>Creative Locomotive power (FE/t, needs no fuel)</td></tr>
+<tr><td><code>creative_top_speed</code></td><td><code>50.0</code></td><td>1.0 .. 80.0</td><td>Creative Locomotive top speed (b/s)</td></tr>
+<tr><td><code>boiler_explosions</code></td><td><code>false</code></td><td>true / false</td><td>Reserved: boilers never explode in 0.1 (out of water = safe shutdown)</td></tr>
+</tbody></table></div>
+<h2 id="freight">[freight]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>diesel_shunter_power</code></td><td><code>80</code></td><td>1 .. 10000</td><td>Diesel Shunter power at full throttle (FE/t)</td></tr>
+<tr><td><code>diesel_shunter_top_speed</code></td><td><code>12.0</code></td><td>1.0 .. 80.0</td><td>Diesel Shunter top speed (b/s)</td></tr>
+<tr><td><code>diesel_shunter_tank</code></td><td><code>8000</code></td><td>100 .. 1000000</td><td>Diesel Shunter fuel tank (mB); fuel values are data: data/*/fuel_values</td></tr>
+<tr><td><code>tank_wagon_capacity</code></td><td><code>32000</code></td><td>1000 .. 10000000</td><td>Tank Wagon capacity (mB)</td></tr>
+<tr><td><code>tank_wagon_max_temperature</code></td><td><code>500</code></td><td>0 .. 100000</td><td>Fluids hotter than this (kelvin) do not go into a Tank Wagon (lava is 1300)</td></tr>
+<tr><td><code>hopper_wagon_slots</code></td><td><code>108</code></td><td>9 .. 108</td><td>Hopper Wagon slots (bulk items only: tag railworks:bulk)</td></tr>
+<tr><td><code>gondola_slots</code></td><td><code>81</code></td><td>9 .. 108</td><td>Gondola slots (any item)</td></tr>
+<tr><td><code>caboose_brake</code></td><td><code>2.0</code></td><td>0.0 .. 10.0</td><td>Extra emergency braking a Caboose gives its train (b/s^2)</td></tr>
+<tr><td><code>terminal_ticks_per_stack</code></td><td><code>4</code></td><td>1 .. 1200</td><td>Freight Terminal: ticks per item stack moved</td></tr>
+<tr><td><code>terminal_fluid_rate</code></td><td><code>1000</code></td><td>1 .. 1000000</td><td>Freight Terminal: fluid moved (mB/t)</td></tr>
+<tr><td><code>loading_chute_ticks_per_stack</code></td><td><code>5</code></td><td>1 .. 1200</td><td>Loading Chute: ticks per item stack</td></tr>
+<tr><td><code>dump_pit_ticks_per_stack</code></td><td><code>1</code></td><td>1 .. 1200</td><td>Dump Pit: ticks per item stack (1 = a hopper wagon in about 5 s)</td></tr>
+</tbody></table></div>
+<h2 id="electric">[electric]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>electric_locomotive_power</code></td><td><code>400</code></td><td>1 .. 100000</td><td>Electric Locomotive power at full throttle (FE/t)</td></tr>
+<tr><td><code>electric_locomotive_top_speed</code></td><td><code>40.0</code></td><td>1.0 .. 80.0</td><td>Electric Locomotive top speed (b/s)</td></tr>
+<tr><td><code>electric_locomotive_buffer</code></td><td><code>50000</code></td><td>0 .. 10000000</td><td>Electric Locomotive buffer that bridges gaps (FE)</td></tr>
+<tr><td><code>electric_locomotive_recharge</code></td><td><code>50</code></td><td>0 .. 100000</td><td>Buffer refill from a live line, on top of what is used (FE/t)</td></tr>
+<tr><td><code>battery_shunter_power</code></td><td><code>60</code></td><td>1 .. 100000</td><td>Battery Shunter power at full throttle (FE/t)</td></tr>
+<tr><td><code>battery_shunter_top_speed</code></td><td><code>10.0</code></td><td>1.0 .. 80.0</td><td>Battery Shunter top speed (b/s)</td></tr>
+<tr><td><code>battery_shunter_capacity</code></td><td><code>1000000</code></td><td>1000 .. 100000000</td><td>Battery Shunter battery (FE)</td></tr>
+<tr><td><code>battery_charge_rate</code></td><td><code>400</code></td><td>1 .. 1000000</td><td>Battery Shunter charging under a live line (FE/t)</td></tr>
+<tr><td><code>battery_wagon_capacity</code></td><td><code>4000000</code></td><td>1000 .. 1000000000</td><td>Battery Wagon capacity (FE)</td></tr>
+<tr><td><code>terminal_energy_rate</code></td><td><code>4096</code></td><td>1 .. 1000000</td><td>Freight Terminal: energy moved to/from a docked battery (FE/t)</td></tr>
+<tr><td><code>substation_buffer</code></td><td><code>500000</code></td><td>1000 .. 100000000</td><td>Feeder Substation store (FE)</td></tr>
+<tr><td><code>substation_input</code></td><td><code>16384</code></td><td>1 .. 10000000</td><td>Feeder Substation input (FE/t)</td></tr>
+<tr><td><code>third_rail_capacity</code></td><td><code>1024</code></td><td>1 .. 10000000</td><td>A third rail section carries (FE/t); above it the substation trips</td></tr>
+<tr><td><code>catenary_capacity</code></td><td><code>4096</code></td><td>1 .. 10000000</td><td>A fully wired catenary section carries (FE/t)</td></tr>
+<tr><td><code>third_rail_loss</code></td><td><code>0.2</code></td><td>0.0 .. 10.0</td><td>Third rail loss per block (%)</td></tr>
+<tr><td><code>catenary_loss</code></td><td><code>0.1</code></td><td>0.0 .. 10.0</td><td>Catenary loss per block (%)</td></tr>
+<tr><td><code>catenary_mast_spacing</code></td><td><code>16</code></td><td>2 .. 32</td><td>Most track blocks between two masts that carry a wire</td></tr>
+<tr><td><code>overload_trip_ticks</code></td><td><code>20</code></td><td>1 .. 1200</td><td>Ticks a section may be overloaded before its substations trip</td></tr>
+<tr><td><code>regen_efficiency</code></td><td><code>0.3</code></td><td>0.0 .. 1.0</td><td>Share of braking energy electric vehicles return</td></tr>
+<tr><td><code>third_rail_place_max</code></td><td><code>32</code></td><td>1 .. 512</td><td>Blocks a sneak-use of the Third Rail kit electrifies</td></tr>
+<tr><td><code>third_rail_shock</code></td><td><code>false</code></td><td>true / false</td><td>A live third rail hurts mobs and players on it</td></tr>
+<tr><td><code>substation_tickets</code></td><td><code>true</code></td><td>true / false</td><td>Keep a substation's chunk loaded while trains draw from it</td></tr>
+</tbody></table></div>
+<h2 id="network">[network]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>mainline_steam_power</code></td><td><code>180</code></td><td>1 .. 100000</td><td>Mainline Steam power at full throttle (FE/t)</td></tr>
+<tr><td><code>mainline_steam_top_speed</code></td><td><code>28.0</code></td><td>1.0 .. 80.0</td><td>Mainline Steam top speed (b/s)</td></tr>
+<tr><td><code>mainline_steam_water_per_tick</code></td><td><code>36</code></td><td>0 .. 10000</td><td>Mainline Steam water at full power (mB/t)</td></tr>
+<tr><td><code>mainline_steam_water_capacity</code></td><td><code>4000</code></td><td>100 .. 1000000</td><td>Water in the Mainline Steam boiler (mB); a Tender refills it</td></tr>
+<tr><td><code>tender_water_capacity</code></td><td><code>32000</code></td><td>100 .. 10000000</td><td>Tender water tank (mB)</td></tr>
+<tr><td><code>crossing_warn_seconds</code></td><td><code>12</code></td><td>10 .. 60</td><td>A level crossing closes this long before a train can arrive (s)</td></tr>
+<tr><td><code>depot_max_trains</code></td><td><code>16</code></td><td>1 .. 128</td><td>Trains one depot stores</td></tr>
+<tr><td><code>signal_box_max_routes</code></td><td><code>64</code></td><td>1 .. 256</td><td>Routes one Signal Box holds</td></tr>
+<tr><td><code>signal_box_radius</code></td><td><code>128</code></td><td>16 .. 256</td><td>A Signal Box sees and works track this far around it (blocks)</td></tr>
+</tbody></table></div>
+<h2 id="high-speed">[high_speed]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>high_speed_max_speed</code></td><td><code>50.0</code></td><td>1.0 .. 80.0</td><td>High-Speed Track top speed (b/s)</td></tr>
+<tr><td><code>high_speed_min_radius</code></td><td><code>48</code></td><td>2 .. 400</td><td>Smallest curve radius the track tool lays (High-Speed; full speed needs 400)</td></tr>
+<tr><td><code>high_speed_max_grade</code></td><td><code>0.04</code></td><td>0.01 .. 1.0</td><td>Steepest slope the track tool lays (rise/run, High-Speed)</td></tr>
+<tr><td><code>high_speed_max_placement_length</code></td><td><code>640</code></td><td>16 .. 640</td><td>Longest High-Speed piece one placement lays (blocks)</td></tr>
+<tr><td><code>mainline_diesel_power</code></td><td><code>300</code></td><td>1 .. 100000</td><td>Mainline Diesel power at full throttle (FE/t)</td></tr>
+<tr><td><code>mainline_diesel_top_speed</code></td><td><code>36.0</code></td><td>1.0 .. 80.0</td><td>Mainline Diesel top speed (b/s)</td></tr>
+<tr><td><code>mainline_diesel_tank</code></td><td><code>16000</code></td><td>100 .. 1000000</td><td>Mainline Diesel fuel tank (mB)</td></tr>
+<tr><td><code>high_speed_emu_power</code></td><td><code>600</code></td><td>1 .. 100000</td><td>High-Speed EMU power per car at full throttle (FE/t, catenary only)</td></tr>
+<tr><td><code>high_speed_emu_top_speed</code></td><td><code>50.0</code></td><td>1.0 .. 80.0</td><td>High-Speed EMU top speed (b/s); while a player rides, max_speed_with_passengers also applies</td></tr>
+<tr><td><code>high_speed_emu_buffer</code></td><td><code>50000</code></td><td>0 .. 10000000</td><td>Buffer per High-Speed EMU car that bridges gaps (FE)</td></tr>
+<tr><td><code>titanium_catenary_capacity</code></td><td><code>16384</code></td><td>1 .. 10000000</td><td>A section wired entirely with titanium wire carries (FE/t)</td></tr>
+<tr><td><code>titanium_catenary_loss</code></td><td><code>0.05</code></td><td>0.0 .. 10.0</td><td>Titanium contact wire loss per block (%)</td></tr>
+</tbody></table></div>
+<h2 id="extras">[extras]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>emu_power</code></td><td><code>150</code></td><td>1 .. 100000</td><td>Electric Multiple Unit power per car at full throttle (FE/t)</td></tr>
+<tr><td><code>emu_buffer</code></td><td><code>20000</code></td><td>0 .. 10000000</td><td>Buffer per EMU car that bridges gaps (FE)</td></tr>
+<tr><td><code>emu_top_speed</code></td><td><code>40.0</code></td><td>1.0 .. 80.0</td><td>Electric Multiple Unit top speed (b/s)</td></tr>
+<tr><td><code>insulated_tank_wagon_capacity</code></td><td><code>16000</code></td><td>1000 .. 1000000</td><td>Insulated Tank Wagon, any temperature (mB)</td></tr>
+<tr><td><code>livestock_wagon_capacity</code></td><td><code>4</code></td><td>1 .. 32</td><td>Animals a Livestock Wagon holds</td></tr>
+<tr><td><code>track_builder_interval</code></td><td><code>10</code></td><td>1 .. 200</td><td>Ticks between two pieces a Track Builder Wagon lays</td></tr>
+<tr><td><code>track_builder_needs_ballast</code></td><td><code>true</code></td><td>true / false</td><td>The Track Builder also uses one Ballast (or gravel) per track and beds the track on gravel</td></tr>
+<tr><td><code>trains_use_gates</code></td><td><code>false</code></td><td>true / false</td><td>Trains pass powered Gateworks gates (opening at least 3x3, the gate's Vehicles switch on; the gate pays the FE)</td></tr>
+<tr><td><code>drive_on_vanilla_rails</code></td><td><code>true</code></td><td>true / false</td><td>Trains may be placed on and drive along plain vanilla rails</td></tr>
+<tr><td><code>vanilla_rail_max_speed</code></td><td><code>8.0</code></td><td>1.0 .. 20.0</td><td>Top speed on plain vanilla rails (b/s)</td></tr>
+<tr><td><code>conductor_announces</code></td><td><code>true</code></td><td>true / false</td><td>A Conductor aboard tells the passengers the next station</td></tr>
+</tbody></table></div>
+<h2 id="maps">[maps]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>map_markers</code></td><td><code>true</code></td><td>true / false</td><td>Show trains and stations on JourneyMap / FTB Chunks (every player sees every train)</td></tr>
+<tr><td><code>map_update_ticks</code></td><td><code>20</code></td><td>4 .. 200</td><td>Ticks between map marker updates</td></tr>
+</tbody></table></div>
+<h2 id="stations">[stations]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>water_column_capacity</code></td><td><code>16000</code></td><td>1000 .. 1000000</td><td>Water Column tank (mB)</td></tr>
+<tr><td><code>water_column_fill_rate</code></td><td><code>1000</code></td><td>1 .. 100000</td><td>Water Column fills a stopped steam engine at (mB/t)</td></tr>
+<tr><td><code>water_column_source_rate</code></td><td><code>100</code></td><td>0 .. 100000</td><td>Water Column draws this much from a water source block right under it (mB/t); pipes can fill it too</td></tr>
+<tr><td><code>station_tickets</code></td><td><code>true</code></td><td>true / false</td><td>Keep a station's chunk loaded while a train is docked (Keep Loaded)</td></tr>
+<tr><td><code>station_ticket_max_ticks</code></td><td><code>6000</code></td><td>20 .. 72000</td><td>Longest a docked train keeps its station loaded (ticks)</td></tr>
+</tbody></table></div>
+<h2 id="mountain-and-mine">[mountain_and_mine]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>narrow_max_speed</code></td><td><code>10.0</code></td><td>1.0 .. 80.0</td><td>Narrow Gauge Track top speed (b/s)</td></tr>
+<tr><td><code>narrow_min_radius</code></td><td><code>3</code></td><td>2 .. 64</td><td>Smallest radius the track tool lays (Narrow Gauge)</td></tr>
+<tr><td><code>narrow_max_grade</code></td><td><code>0.2</code></td><td>0.01 .. 1.0</td><td>Steepest slope the track tool lays (rise/run, Narrow Gauge)</td></tr>
+<tr><td><code>rack_max_speed</code></td><td><code>6.0</code></td><td>1.0 .. 40.0</td><td>Rack Track top speed (b/s)</td></tr>
+<tr><td><code>rack_min_radius</code></td><td><code>8</code></td><td>2 .. 64</td><td>Smallest radius the track tool lays (Rack)</td></tr>
+<tr><td><code>rack_max_grade</code></td><td><code>1.0</code></td><td>0.1 .. 1.0</td><td>Steepest slope the track tool lays (rise/run, Rack; 1 = 45 degrees)</td></tr>
+<tr><td><code>rack_grade_factor</code></td><td><code>0.3</code></td><td>0.05 .. 1.0</td><td>Share of the climbing resistance a train on Rack Track feels (low cog gearing)</td></tr>
+<tr><td><code>mine_locomotive_power</code></td><td><code>20</code></td><td>1 .. 10000</td><td>Mine Locomotive power (FE/t)</td></tr>
+<tr><td><code>mine_locomotive_top_speed</code></td><td><code>8.0</code></td><td>1.0 .. 40.0</td><td>Mine Locomotive top speed (b/s)</td></tr>
+<tr><td><code>mine_locomotive_capacity</code></td><td><code>200000</code></td><td>1000 .. 100000000</td><td>Mine Locomotive battery (FE)</td></tr>
+<tr><td><code>crane_reach</code></td><td><code>8</code></td><td>2 .. 32</td><td>How far from its wagon the crane can lift and set down (blocks)</td></tr>
+<tr><td><code>crane_load_mass</code></td><td><code>4</code></td><td>0 .. 100</td><td>Mass of a lifted block (t)</td></tr>
+<tr><td><code>snowplough_ahead</code></td><td><code>3</code></td><td>1 .. 16</td><td>Blocks ahead of a leading Snowplough that are cleared</td></tr>
+<tr><td><code>snowplough_width</code></td><td><code>1</code></td><td>0 .. 4</td><td>Blocks cleared on each side of the track</td></tr>
+</tbody></table></div>
+<h2 id="passengers">[passengers]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>station_announcements</code></td><td><code>true</code></td><td>true / false</td><td>Stations announce arriving and departing trains with a chime</td></tr>
+<tr><td><code>announce_radius</code></td><td><code>24</code></td><td>4 .. 128</td><td>Players this close to the station block read the announcement</td></tr>
+<tr><td><code>chime_volume</code></td><td><code>1.0</code></td><td>0.0 .. 4.0</td><td>Chime volume (above 1 it carries further)</td></tr>
+<tr><td><code>dining_interval_ticks</code></td><td><code>200</code></td><td>20 .. 24000</td><td>Ticks between two portions for one hungry rider</td></tr>
+<tr><td><code>sleeper_car</code></td><td><code>true</code></td><td>true / false</td><td>Riders of a Sleeper Car can sleep through the night while the train runs</td></tr>
+<tr><td><code>sleep_ticks</code></td><td><code>100</code></td><td>20 .. 2400</td><td>Ticks in a bunk before a rider counts as asleep</td></tr>
+<tr><td><code>fares</code></td><td><code>false</code></td><td>true / false</td><td>Optional fares: Ticket Machines sell tickets and boarding near a priced one needs one</td></tr>
+<tr><td><code>fare_price</code></td><td><code>1</code></td><td>0 .. 64</td><td>Price (emeralds) of a newly placed Ticket Machine</td></tr>
+<tr><td><code>fare_radius</code></td><td><code>12</code></td><td>2 .. 48</td><td>A Ticket Machine charges for vehicles boarded within this many blocks</td></tr>
+</tbody></table></div>
+<h2 id="server">[server]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>computercraft_control</code></td><td><code>true</code></td><td>true / false</td><td>CC: Tweaked computers beside Railworks blocks may dispatch depots, set routes and timetables (false = read only)</td></tr>
+<tr><td><code>max_trains_per_player</code></td><td><code>32</code></td><td>1 .. 10000</td><td>Trains one player may own</td></tr>
+<tr><td><code>max_vehicles_per_train</code></td><td><code>32</code></td><td>1 .. 256</td><td>Vehicles in one train</td></tr>
+<tr><td><code>trains_hurt</code></td><td><code>true</code></td><td>true / false</td><td>Moving trains push and hurt mobs and players on the track</td></tr>
+<tr><td><code>pause_offline_trains</code></td><td><code>false</code></td><td>true / false</td><td>Pause trains whose owner is offline</td></tr>
+</tbody></table></div>
+<h2 id="sample">Default file</h2><pre class="code"><code># railworks-server.toml
+
+[physics]
+	#Arcade switch: true = every train accelerates at arcade_accel to its top speed, ignoring mass and grade
+	simple_physics = false
+	#Acceleration in simple physics (b/s^2)
+	arcade_accel = 1.0
+	#Normal braking (b/s^2)
+	service_brake = 1.0
+	#Emergency braking (b/s^2)
+	emergency_brake = 2.0
+	#Highest acceleration any locomotive reaches (b/s^2)
+	max_accel = 0.6
+	#Wheel/rail adhesion: tractive force &lt;= adhesion x loco mass x 9.8
+	adhesion = 0.25
+	#Rolling resistance (fraction of weight)
+	rolling_resistance = 0.004
+	#Speed cap while a player rides (b/s)
+	max_speed_with_passengers = 40.0
+
+[track]
+	#Wooden Track top speed (b/s)
+	wooden_max_speed = 6.0
+	#Iron Track top speed (b/s)
+	iron_max_speed = 16.0
+	#Curve speed = curve_factor x sqrt(radius) b/s
+	curve_factor = 2.5
+	#Smallest curve radius the track tool lays (Wooden)
+	wooden_min_radius = 4
+	#Smallest curve radius the track tool lays (Iron)
+	iron_min_radius = 6
+	#Steepest slope the track tool lays (rise/run, Wooden)
+	wooden_max_grade = 0.25
+	#Steepest slope the track tool lays (rise/run, Iron)
+	iron_max_grade = 0.125
+	#Steel Track top speed (b/s)
+	steel_max_speed = 28.0
+	#Smallest curve radius the track tool lays (Steel)
+	steel_min_radius = 10
+	#Steepest slope the track tool lays (rise/run, Steel)
+	steel_max_grade = 0.0833
+	#Longest piece one track-tool placement lays (blocks)
+	max_placement_length = 32
+	#Rails the Track Converter converts per use
+	converter_max_blocks = 512
+
+[vehicles]
+	#Tank Engine power at full throttle (FE/t; 1 FE/t = 10 kW)
+	tank_engine_power = 60
+	#Tank Engine top speed (b/s)
+	tank_engine_top_speed = 14.0
+	#Water used at full power (mB/t)
+	tank_engine_water_per_tick = 12
+	#Tank Engine water tank (mB)
+	tank_engine_water_capacity = 8000
+	#Energy per furnace burn tick of fuel (20 = 1 coal is 32,000 FE, half of a Voltworks coal generator: steam is less efficient)
+	fe_per_burn_tick = 20
+	#Power of a pumping player (FE/t)
+	handcar_power = 4
+	#Handcar top speed (b/s)
+	handcar_top_speed = 5.0
+	#Blocks pumped per hunger point
+	handcar_blocks_per_hunger = 200
+	#Creative Locomotive power (FE/t, needs no fuel)
+	creative_power = 400
+	#Creative Locomotive top speed (b/s)
+	creative_top_speed = 50.0
+	#Reserved: boilers never explode in 0.1 (out of water = safe shutdown)
+	boiler_explosions = false
+
+[freight]
+	#Diesel Shunter power at full throttle (FE/t)
+	diesel_shunter_power = 80
+	#Diesel Shunter top speed (b/s)
+	diesel_shunter_top_speed = 12.0
+	#Diesel Shunter fuel tank (mB); fuel values are data: data/*/fuel_values
+	diesel_shunter_tank = 8000
+	#Tank Wagon capacity (mB)
+	tank_wagon_capacity = 32000
+	#Fluids hotter than this (kelvin) do not go into a Tank Wagon (lava is 1300)
+	tank_wagon_max_temperature = 500
+	#Hopper Wagon slots (bulk items only: tag railworks:bulk)
+	hopper_wagon_slots = 108
+	#Gondola slots (any item)
+	gondola_slots = 81
+	#Extra emergency braking a Caboose gives its train (b/s^2)
+	caboose_brake = 2.0
+	#Freight Terminal: ticks per item stack moved
+	terminal_ticks_per_stack = 4
+	#Freight Terminal: fluid moved (mB/t)
+	terminal_fluid_rate = 1000
+	#Loading Chute: ticks per item stack
+	loading_chute_ticks_per_stack = 5
+	#Dump Pit: ticks per item stack (1 = a hopper wagon in about 5 s)
+	dump_pit_ticks_per_stack = 1
+
+[electric]
+	#Electric Locomotive power at full throttle (FE/t)
+	electric_locomotive_power = 400
+	#Electric Locomotive top speed (b/s)
+	electric_locomotive_top_speed = 40.0
+	#Electric Locomotive buffer that bridges gaps (FE)
+	electric_locomotive_buffer = 50000
+	#Buffer refill from a live line, on top of what is used (FE/t)
+	electric_locomotive_recharge = 50
+	#Battery Shunter power at full throttle (FE/t)
+	battery_shunter_power = 60
+	#Battery Shunter top speed (b/s)
+	battery_shunter_top_speed = 10.0
+	#Battery Shunter battery (FE)
+	battery_shunter_capacity = 1000000
+	#Battery Shunter charging under a live line (FE/t)
+	battery_charge_rate = 400
+	#Battery Wagon capacity (FE)
+	battery_wagon_capacity = 4000000
+	#Freight Terminal: energy moved to/from a docked battery (FE/t)
+	terminal_energy_rate = 4096
+	#Feeder Substation store (FE)
+	substation_buffer = 500000
+	#Feeder Substation input (FE/t)
+	substation_input = 16384
+	#A third rail section carries (FE/t); above it the substation trips
+	third_rail_capacity = 1024
+	#A fully wired catenary section carries (FE/t)
+	catenary_capacity = 4096
+	#Third rail loss per block (%)
+	third_rail_loss = 0.2
+	#Catenary loss per block (%)
+	catenary_loss = 0.1
+	#Most track blocks between two masts that carry a wire
+	catenary_mast_spacing = 16
+	#Ticks a section may be overloaded before its substations trip
+	overload_trip_ticks = 20
+	#Share of braking energy electric vehicles return
+	regen_efficiency = 0.3
+	#Blocks a sneak-use of the Third Rail kit electrifies
+	third_rail_place_max = 32
+	#A live third rail hurts mobs and players on it
+	third_rail_shock = false
+	#Keep a substation's chunk loaded while trains draw from it
+	substation_tickets = true
+
+[network]
+	#Mainline Steam power at full throttle (FE/t)
+	mainline_steam_power = 180
+	#Mainline Steam top speed (b/s)
+	mainline_steam_top_speed = 28.0
+	#Mainline Steam water at full power (mB/t)
+	mainline_steam_water_per_tick = 36
+	#Water in the Mainline Steam boiler (mB); a Tender refills it
+	mainline_steam_water_capacity = 4000
+	#Tender water tank (mB)
+	tender_water_capacity = 32000
+	#A level crossing closes this long before a train can arrive (s)
+	crossing_warn_seconds = 12
+	#Trains one depot stores
+	depot_max_trains = 16
+	#Routes one Signal Box holds
+	signal_box_max_routes = 64
+	#A Signal Box sees and works track this far around it (blocks)
+	signal_box_radius = 128
+
+[high_speed]
+	#High-Speed Track top speed (b/s)
+	high_speed_max_speed = 50.0
+	#Smallest curve radius the track tool lays (High-Speed; full speed needs 400)
+	high_speed_min_radius = 48
+	#Steepest slope the track tool lays (rise/run, High-Speed)
+	high_speed_max_grade = 0.04
+	#Longest High-Speed piece one placement lays (blocks)
+	high_speed_max_placement_length = 640
+	#Mainline Diesel power at full throttle (FE/t)
+	mainline_diesel_power = 300
+	#Mainline Diesel top speed (b/s)
+	mainline_diesel_top_speed = 36.0
+	#Mainline Diesel fuel tank (mB)
+	mainline_diesel_tank = 16000
+	#High-Speed EMU power per car at full throttle (FE/t, catenary only)
+	high_speed_emu_power = 600
+	#High-Speed EMU top speed (b/s); while a player rides, max_speed_with_passengers also applies
+	high_speed_emu_top_speed = 50.0
+	#Buffer per High-Speed EMU car that bridges gaps (FE)
+	high_speed_emu_buffer = 50000
+	#A section wired entirely with titanium wire carries (FE/t)
+	titanium_catenary_capacity = 16384
+	#Titanium contact wire loss per block (%)
+	titanium_catenary_loss = 0.05
+
+[extras]
+	#Electric Multiple Unit power per car at full throttle (FE/t)
+	emu_power = 150
+	#Buffer per EMU car that bridges gaps (FE)
+	emu_buffer = 20000
+	#Electric Multiple Unit top speed (b/s)
+	emu_top_speed = 40.0
+	#Insulated Tank Wagon, any temperature (mB)
+	insulated_tank_wagon_capacity = 16000
+	#Animals a Livestock Wagon holds
+	livestock_wagon_capacity = 4
+	#Ticks between two pieces a Track Builder Wagon lays
+	track_builder_interval = 10
+	#The Track Builder also uses one Ballast (or gravel) per track and beds the track on gravel
+	track_builder_needs_ballast = true
+	#Trains pass powered Gateworks gates (opening at least 3x3, the gate's Vehicles switch on; the gate pays the FE)
+	trains_use_gates = false
+	#Trains may be placed on and drive along plain vanilla rails
+	drive_on_vanilla_rails = true
+	#Top speed on plain vanilla rails (b/s)
+	vanilla_rail_max_speed = 8.0
+	#A Conductor aboard tells the passengers the next station
+	conductor_announces = true
+
+[maps]
+	#Show trains and stations on JourneyMap / FTB Chunks (every player sees every train)
+	map_markers = true
+	#Ticks between map marker updates
+	map_update_ticks = 20
+
+[stations]
+	#Water Column tank (mB)
+	water_column_capacity = 16000
+	#Water Column fills a stopped steam engine at (mB/t)
+	water_column_fill_rate = 1000
+	#Water Column draws this much from a water source block right under it (mB/t); pipes can fill it too
+	water_column_source_rate = 100
+	#Keep a station's chunk loaded while a train is docked (Keep Loaded)
+	station_tickets = true
+	#Longest a docked train keeps its station loaded (ticks)
+	station_ticket_max_ticks = 6000
+
+[mountain_and_mine]
+	#Narrow Gauge Track top speed (b/s)
+	narrow_max_speed = 10.0
+	#Smallest radius the track tool lays (Narrow Gauge)
+	narrow_min_radius = 3
+	#Steepest slope the track tool lays (rise/run, Narrow Gauge)
+	narrow_max_grade = 0.2
+	#Rack Track top speed (b/s)
+	rack_max_speed = 6.0
+	#Smallest radius the track tool lays (Rack)
+	rack_min_radius = 8
+	#Steepest slope the track tool lays (rise/run, Rack; 1 = 45 degrees)
+	rack_max_grade = 1.0
+	#Share of the climbing resistance a train on Rack Track feels (low cog gearing)
+	rack_grade_factor = 0.3
+	#Mine Locomotive power (FE/t)
+	mine_locomotive_power = 20
+	#Mine Locomotive top speed (b/s)
+	mine_locomotive_top_speed = 8.0
+	#Mine Locomotive battery (FE)
+	mine_locomotive_capacity = 200000
+	#How far from its wagon the crane can lift and set down (blocks)
+	crane_reach = 8
+	#Mass of a lifted block (t)
+	crane_load_mass = 4
+	#Blocks ahead of a leading Snowplough that are cleared
+	snowplough_ahead = 3
+	#Blocks cleared on each side of the track
+	snowplough_width = 1
+
+[passengers]
+	#Stations announce arriving and departing trains with a chime
+	station_announcements = true
+	#Players this close to the station block read the announcement
+	announce_radius = 24
+	#Chime volume (above 1 it carries further)
+	chime_volume = 1.0
+	#Ticks between two portions for one hungry rider
+	dining_interval_ticks = 200
+	#Riders of a Sleeper Car can sleep through the night while the train runs
+	sleeper_car = true
+	#Ticks in a bunk before a rider counts as asleep
+	sleep_ticks = 100
+	#Optional fares: Ticket Machines sell tickets and boarding near a priced one needs one
+	fares = false
+	#Price (emeralds) of a newly placed Ticket Machine
+	fare_price = 1
+	#A Ticket Machine charges for vehicles boarded within this many blocks
+	fare_radius = 12
+
+[server]
+	#CC: Tweaked computers beside Railworks blocks may dispatch depots, set routes and timetables (false = read only)
+	computercraft_control = true
+	#Trains one player may own
+	max_trains_per_player = 32
+	#Vehicles in one train
+	max_vehicles_per_train = 32
+	#Moving trains push and hurt mobs and players on the track
+	trains_hurt = true
+	#Pause trains whose owner is offline
+	pause_offline_trains = false</code></pre>
+
+<footer>Hive Mods Wiki &middot; generated from the mod sources (Minecraft 26.1.2, NeoForge 26.1.2.130) &middot; numbers come from the code and config defaults &middot; <a href="../../about.html">about</a></footer></main></div></body></html>

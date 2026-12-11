@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hullworks: config reference - Hive Mods Wiki</title><meta name="description" content="Hullworks: config reference">
+<link rel="icon" href="../../img/favicon.png"><link rel="stylesheet" href="../../css/style.css"><script src="../../js/app.js"></script><script src="../../search-index.js" defer></script></head>
+<body data-root="../../"><header class="top"><button id="menu-btn" aria-label="Menu">&#9776;</button>
+<a class="logo" href="../../index.html"><img class="pix" src="../../img/favicon.png" alt=""><span>Hive Mods Wiki</span></a>
+<div class="search"><input id="q" type="search" placeholder="Search items, machines, recipes, guides...  ( / )" autocomplete="off"><div id="results"></div></div>
+<button id="theme-btn">Dark</button></header>
+<div class="layout"><nav class="side"><a href="../../index.html" class="">Home</a>
+<details><summary><i style="background:#6fae5a"></i>Villageworks</summary>
+<a href="../../mods/villageworks/index.html" class="">Overview</a>
+<a href="../../mods/villageworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/villageworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/villageworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/villageworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/villageworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/villageworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/villageworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/villageworks/config.html" class="">Config reference</a>
+<a href="../../mods/villageworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/villageworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/villageworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/villageworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#d98c3a"></i>Ore Crusher</summary>
+<a href="../../mods/orecrusher/index.html" class="">Overview</a>
+<a href="../../mods/orecrusher/getting-started.html" class="">Getting started</a>
+<a href="../../mods/orecrusher/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/orecrusher/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/orecrusher/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/orecrusher/recipes.html" class="">All recipes</a>
+<a href="../../mods/orecrusher/setups.html" class="">Recommended setups</a>
+<a href="../../mods/orecrusher/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/orecrusher/config.html" class="">Config reference</a>
+<a href="../../mods/orecrusher/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/orecrusher/tips.html" class="">Pro tips</a>
+<a href="../../mods/orecrusher/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/orecrusher/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#46a3e6"></i>Voltworks</summary>
+<a href="../../mods/voltworks/index.html" class="">Overview</a>
+<a href="../../mods/voltworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/voltworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/voltworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/voltworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/voltworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/voltworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/voltworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/voltworks/config.html" class="">Config reference</a>
+<a href="../../mods/voltworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/voltworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/voltworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/voltworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8fb339"></i>Rubber Trees</summary>
+<a href="../../mods/rubbertrees/index.html" class="">Overview</a>
+<a href="../../mods/rubbertrees/getting-started.html" class="">Getting started</a>
+<a href="../../mods/rubbertrees/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/rubbertrees/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/rubbertrees/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/rubbertrees/recipes.html" class="">All recipes</a>
+<a href="../../mods/rubbertrees/setups.html" class="">Recommended setups</a>
+<a href="../../mods/rubbertrees/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/rubbertrees/config.html" class="">Config reference</a>
+<a href="../../mods/rubbertrees/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/rubbertrees/tips.html" class="">Pro tips</a>
+<a href="../../mods/rubbertrees/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/rubbertrees/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b86adf"></i>Tubeworks</summary>
+<a href="../../mods/tubeworks/index.html" class="">Overview</a>
+<a href="../../mods/tubeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tubeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tubeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tubeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tubeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tubeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tubeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tubeworks/config.html" class="">Config reference</a>
+<a href="../../mods/tubeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tubeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tubeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tubeworks/changelog.html" class="">Changelog</a>
+</details>
+<details open><summary><i style="background:#35b8c8"></i>Hullworks</summary>
+<a href="../../mods/hullworks/index.html" class="">Overview</a>
+<a href="../../mods/hullworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/hullworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/hullworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/hullworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/hullworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/hullworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/hullworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/hullworks/config.html" class="cur">Config reference</a>
+<a href="../../mods/hullworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/hullworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/hullworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/hullworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#e8c020"></i>Autoworks</summary>
+<a href="../../mods/autoworks/index.html" class="">Overview</a>
+<a href="../../mods/autoworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/autoworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/autoworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/autoworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/autoworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/autoworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/autoworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/autoworks/config.html" class="">Config reference</a>
+<a href="../../mods/autoworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/autoworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/autoworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/autoworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7fc8e8"></i>Buildworks</summary>
+<a href="../../mods/buildworks/index.html" class="">Overview</a>
+<a href="../../mods/buildworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/buildworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/buildworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/buildworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/buildworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/buildworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/buildworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/buildworks/config.html" class="">Config reference</a>
+<a href="../../mods/buildworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/buildworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/buildworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/buildworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c9a05a"></i>Stowage</summary>
+<a href="../../mods/stowage/index.html" class="">Overview</a>
+<a href="../../mods/stowage/getting-started.html" class="">Getting started</a>
+<a href="../../mods/stowage/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/stowage/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/stowage/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/stowage/recipes.html" class="">All recipes</a>
+<a href="../../mods/stowage/setups.html" class="">Recommended setups</a>
+<a href="../../mods/stowage/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/stowage/config.html" class="">Config reference</a>
+<a href="../../mods/stowage/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/stowage/tips.html" class="">Pro tips</a>
+<a href="../../mods/stowage/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/stowage/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#2fd6c4"></i>Gateworks</summary>
+<a href="../../mods/gateworks/index.html" class="">Overview</a>
+<a href="../../mods/gateworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/gateworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/gateworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/gateworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/gateworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/gateworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/gateworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/gateworks/config.html" class="">Config reference</a>
+<a href="../../mods/gateworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/gateworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/gateworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/gateworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b07a3c"></i>Engineworks</summary>
+<a href="../../mods/engineworks/index.html" class="">Overview</a>
+<a href="../../mods/engineworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/engineworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/engineworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/engineworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/engineworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/engineworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/engineworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/engineworks/config.html" class="">Config reference</a>
+<a href="../../mods/engineworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/engineworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/engineworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/engineworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3a"></i>Petroworks</summary>
+<a href="../../mods/petroworks/index.html" class="">Overview</a>
+<a href="../../mods/petroworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/petroworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/petroworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/petroworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/petroworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/petroworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/petroworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/petroworks/config.html" class="">Config reference</a>
+<a href="../../mods/petroworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/petroworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/petroworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/petroworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#ffd966"></i>Lightworks</summary>
+<a href="../../mods/lightworks/index.html" class="">Overview</a>
+<a href="../../mods/lightworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/lightworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/lightworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/lightworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/lightworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/lightworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/lightworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/lightworks/config.html" class="">Config reference</a>
+<a href="../../mods/lightworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/lightworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/lightworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/lightworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c0503a"></i>Railworks</summary>
+<a href="../../mods/railworks/index.html" class="">Overview</a>
+<a href="../../mods/railworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/railworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/railworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/railworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/railworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/railworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/railworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/railworks/config.html" class="">Config reference</a>
+<a href="../../mods/railworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/railworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/railworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/railworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f7a3a"></i>Timberworks</summary>
+<a href="../../mods/timberworks/index.html" class="">Overview</a>
+<a href="../../mods/timberworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/timberworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/timberworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/timberworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/timberworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/timberworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/timberworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/timberworks/config.html" class="">Config reference</a>
+<a href="../../mods/timberworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/timberworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/timberworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/timberworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6b3b"></i>Mapworks</summary>
+<a href="../../mods/mapworks/index.html" class="">Overview</a>
+<a href="../../mods/mapworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/mapworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/mapworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/mapworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/mapworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/mapworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/mapworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/mapworks/config.html" class="">Config reference</a>
+<a href="../../mods/mapworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/mapworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/mapworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/mapworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8713d"></i>Furnishworks</summary>
+<a href="../../mods/furnishworks/index.html" class="">Overview</a>
+<a href="../../mods/furnishworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/furnishworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/furnishworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/furnishworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/furnishworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/furnishworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/furnishworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/furnishworks/config.html" class="">Config reference</a>
+<a href="../../mods/furnishworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/furnishworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/furnishworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/furnishworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c8553d"></i>Birdsong</summary>
+<a href="../../mods/birdsong/index.html" class="">Overview</a>
+<a href="../../mods/birdsong/getting-started.html" class="">Getting started</a>
+<a href="../../mods/birdsong/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/birdsong/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/birdsong/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/birdsong/recipes.html" class="">All recipes</a>
+<a href="../../mods/birdsong/setups.html" class="">Recommended setups</a>
+<a href="../../mods/birdsong/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/birdsong/config.html" class="">Config reference</a>
+<a href="../../mods/birdsong/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/birdsong/tips.html" class="">Pro tips</a>
+<a href="../../mods/birdsong/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/birdsong/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b0741f"></i>Cellarworks</summary>
+<a href="../../mods/cellarworks/index.html" class="">Overview</a>
+<a href="../../mods/cellarworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/cellarworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/cellarworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/cellarworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/cellarworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/cellarworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/cellarworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/cellarworks/config.html" class="">Config reference</a>
+<a href="../../mods/cellarworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/cellarworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/cellarworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/cellarworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c0632b"></i>Harvestworks</summary>
+<a href="../../mods/harvestworks/index.html" class="">Overview</a>
+<a href="../../mods/harvestworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/harvestworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/harvestworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/harvestworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/harvestworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/harvestworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/harvestworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/harvestworks/config.html" class="">Config reference</a>
+<a href="../../mods/harvestworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/harvestworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/harvestworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/harvestworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8742f"></i>Bakeworks</summary>
+<a href="../../mods/bakeworks/index.html" class="">Overview</a>
+<a href="../../mods/bakeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/bakeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/bakeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/bakeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/bakeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/bakeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/bakeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/bakeworks/config.html" class="">Config reference</a>
+<a href="../../mods/bakeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/bakeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/bakeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/bakeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7a5c8e"></i>Dungeonworks</summary>
+<a href="../../mods/dungeonworks/index.html" class="">Overview</a>
+<a href="../../mods/dungeonworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/dungeonworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/dungeonworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/dungeonworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/dungeonworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/dungeonworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/dungeonworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/dungeonworks/config.html" class="">Config reference</a>
+<a href="../../mods/dungeonworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/dungeonworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/dungeonworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/dungeonworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a8f96"></i>Fenceworks</summary>
+<a href="../../mods/fenceworks/index.html" class="">Overview</a>
+<a href="../../mods/fenceworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/fenceworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/fenceworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/fenceworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/fenceworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/fenceworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/fenceworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/fenceworks/config.html" class="">Config reference</a>
+<a href="../../mods/fenceworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/fenceworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/fenceworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/fenceworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3b"></i>Ranchworks</summary>
+<a href="../../mods/ranchworks/index.html" class="">Overview</a>
+<a href="../../mods/ranchworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/ranchworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/ranchworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/ranchworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/ranchworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/ranchworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/ranchworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/ranchworks/config.html" class="">Config reference</a>
+<a href="../../mods/ranchworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/ranchworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/ranchworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/ranchworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#5aa9d6"></i>Skyworks</summary>
+<a href="../../mods/skyworks/index.html" class="">Overview</a>
+<a href="../../mods/skyworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/skyworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/skyworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/skyworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/skyworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/skyworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/skyworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/skyworks/config.html" class="">Config reference</a>
+<a href="../../mods/skyworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/skyworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/skyworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/skyworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#1f7a8c"></i>Tideworks</summary>
+<a href="../../mods/tideworks/index.html" class="">Overview</a>
+<a href="../../mods/tideworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tideworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tideworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tideworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tideworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tideworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tideworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tideworks/config.html" class="">Config reference</a>
+<a href="../../mods/tideworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tideworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tideworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tideworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f8a3c"></i>Groveworks</summary>
+<a href="../../mods/groveworks/index.html" class="">Overview</a>
+<a href="../../mods/groveworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/groveworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/groveworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/groveworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/groveworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/groveworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/groveworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/groveworks/config.html" class="">Config reference</a>
+<a href="../../mods/groveworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/groveworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/groveworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/groveworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4a76b8"></i>Weatherworks</summary>
+<a href="../../mods/weatherworks/index.html" class="">Overview</a>
+<a href="../../mods/weatherworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/weatherworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/weatherworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/weatherworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/weatherworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/weatherworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/weatherworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/weatherworks/config.html" class="">Config reference</a>
+<a href="../../mods/weatherworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/weatherworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/weatherworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/weatherworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#2f6f5e"></i>Nightchorus</summary>
+<a href="../../mods/nightchorus/index.html" class="">Overview</a>
+<a href="../../mods/nightchorus/getting-started.html" class="">Getting started</a>
+<a href="../../mods/nightchorus/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/nightchorus/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/nightchorus/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/nightchorus/recipes.html" class="">All recipes</a>
+<a href="../../mods/nightchorus/setups.html" class="">Recommended setups</a>
+<a href="../../mods/nightchorus/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/nightchorus/config.html" class="">Config reference</a>
+<a href="../../mods/nightchorus/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/nightchorus/tips.html" class="">Pro tips</a>
+<a href="../../mods/nightchorus/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/nightchorus/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b86b3a"></i>Chemworks</summary>
+<a href="../../mods/chemworks/index.html" class="">Overview</a>
+<a href="../../mods/chemworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/chemworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/chemworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/chemworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/chemworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/chemworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/chemworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/chemworks/config.html" class="">Config reference</a>
+<a href="../../mods/chemworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/chemworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/chemworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/chemworks/changelog.html" class="">Changelog</a>
+</details>
+<h4>Cross-mod guides</h4>
+<a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
+<a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
+<a href="../../guides/power-planning.html" class="" style="padding-left:12px">Power planning cheat sheet</a>
+<a href="../../guides/the-pack.html" class="" style="padding-left:12px">The Pack</a>
+<a href="../../guides/hive-guide.html" class="" style="padding-left:12px">The Hive Guide</a>
+<h4>Bannerlord</h4>
+<a href="../../bannerlord/index.html" class="" style="padding-left:12px">Bannerlord overview</a>
+<a href="../../bannerlord/soma-overview.html" class="" style="padding-left:12px">Soma overview</a>
+<a href="../../bannerlord/soma-races.html" class="" style="padding-left:12px">Soma: Races</a>
+<a href="../../bannerlord/soma-giants.html" class="" style="padding-left:12px">Soma: Giants</a>
+<a href="../../bannerlord/soma-physics.html" class="" style="padding-left:12px">Soma: Physics</a>
+<a href="../../bannerlord/giant-weapons.html" class="" style="padding-left:12px">Giant Weapons</a>
+<a href="../../bannerlord/bannerlord-install.html" class="" style="padding-left:12px">Install, FAQ &amp; builds</a>
+<a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
+<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#section">[?]</a><a class="l2" href="#speed">[speed]</a><a class="l2" href="#motor">[motor]</a><a class="l2" href="#combustion">[combustion]</a><a class="l2" href="#chart">[chart]</a><a class="l2" href="#battery">[battery]</a><a class="l2" href="#dock-charger">[dock_charger]</a><a class="l2" href="#cleat">[cleat]</a><a class="l2" href="#rods">[rods]</a><a class="l2" href="#sonar">[sonar]</a><a class="l2" href="#trawl">[trawl]</a><a class="l2" href="#dock-unloader">[dock_unloader]</a><a class="l2" href="#wind">[wind]</a><a class="l2" href="#hull">[hull]</a><a class="l2" href="#slipway">[slipway]</a><a class="l2" href="#buoy">[buoy]</a><a class="l2" href="#submersible">[submersible]</a><a class="l2" href="#diving">[diving]</a><a class="l2" href="#searchlight">[searchlight]</a><a class="l2" href="#crane">[crane]</a><a class="l2" href="#towing">[towing]</a><a class="l2" href="#tanker">[tanker]</a><a class="l2" href="#dock-crane">[dock_crane]</a><a class="l2" href="#current">[current]</a><a class="l2" href="#sample">Default file</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/hullworks/index.html">Hullworks</a> / Config reference</div>
+<h1>Hullworks - config reference</h1>
+<p>Server config: <code>serverconfig/hullworks-server.toml</code> in the world folder in singleplayer; <code>config/hullworks-server.toml</code> on a dedicated server. Values come from the mod's <code>ModConfigSpec</code>; the defaults and ranges below are read from the source.</p>
+<h2 id="section">[?]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>need_player_aboard</code></td><td><code>true</code></td><td>true / false</td><td>Rod holders only catch with a player aboard.</td></tr>
+</tbody></table></div>
+<h2 id="speed">[speed]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>canoe_paddle</code></td><td><code>9</code></td><td>1 .. 20</td><td>Canoe top speed when paddled (b/s). Vanilla boat: 8.</td></tr>
+<tr><td><code>rowboat_paddle</code></td><td><code>7</code></td><td>1 .. 20</td><td>Rowboat paddle speed, in HALF b/s steps see rowboat_paddle_tenths.</td></tr>
+<tr><td><code>rowboat_paddle_tenths</code></td><td><code>5</code></td><td>0 .. 9</td><td>Tenths added to rowboat_paddle (default 7.5 b/s).</td></tr>
+<tr><td><code>skiff_paddle</code></td><td><code>7</code></td><td>1 .. 20</td><td>Fishing Skiff paddle speed.</td></tr>
+<tr><td><code>rowboat_mk1</code></td><td><code>11</code></td><td>1 .. 20</td><td>Rowboat top speed with Outboard Mk1.</td></tr>
+<tr><td><code>skiff_mk1</code></td><td><code>12</code></td><td>1 .. 20</td><td>Skiff top speed with Outboard Mk1.</td></tr>
+<tr><td><code>skiff_mk2</code></td><td><code>16</code></td><td>1 .. 20</td><td>Skiff top speed with Outboard Mk2.</td></tr>
+<tr><td><code>raft_paddle</code></td><td><code>6</code></td><td>1 .. 20</td><td>Inflatable Raft paddle speed.</td></tr>
+<tr><td><code>raft_mk1</code></td><td><code>10</code></td><td>1 .. 20</td><td>Inflatable Raft top speed with Outboard Mk1.</td></tr>
+<tr><td><code>pontoon_paddle</code></td><td><code>3</code></td><td>0 .. 20</td><td>Pontoon Boat paddle speed (it really needs a motor).</td></tr>
+<tr><td><code>pontoon_mk2</code></td><td><code>12</code></td><td>1 .. 20</td><td>Pontoon Boat top speed with Outboard Mk2.</td></tr>
+<tr><td><code>pontoon_mk3</code></td><td><code>16</code></td><td>1 .. 20</td><td>Pontoon Boat top speed with the Inboard Engine Mk3.</td></tr>
+<tr><td><code>trawler_paddle</code></td><td><code>1</code></td><td>0 .. 20</td><td>Trawler speed without power (it is a motor boat).</td></tr>
+<tr><td><code>trawler_mk2</code></td><td><code>10</code></td><td>1 .. 20</td><td>Trawler top speed with Outboard Mk2.</td></tr>
+<tr><td><code>trawler_mk3</code></td><td><code>14</code></td><td>1 .. 20</td><td>Trawler top speed with the Inboard Engine Mk3.</td></tr>
+<tr><td><code>runabout_paddle</code></td><td><code>2</code></td><td>0 .. 20</td><td>Runabout speed without power (it is a motor boat).</td></tr>
+<tr><td><code>runabout_mk2</code></td><td><code>16</code></td><td>1 .. 40</td><td>Runabout top speed with Outboard Mk2.</td></tr>
+<tr><td><code>runabout_mk3</code></td><td><code>20</code></td><td>1 .. 40</td><td>Runabout top speed with the Inboard Engine Mk3.</td></tr>
+<tr><td><code>runabout_combustion</code></td><td><code>12</code></td><td>1 .. 40</td><td>Runabout top speed with the Combustion Outboard.</td></tr>
+<tr><td><code>pontoon_combustion</code></td><td><code>9</code></td><td>1 .. 20</td><td>Pontoon Boat top speed with the Combustion Outboard.</td></tr>
+<tr><td><code>cruiser_paddle</code></td><td><code>1</code></td><td>0 .. 20</td><td>Expedition Cruiser speed without power.</td></tr>
+<tr><td><code>cruiser_mk3</code></td><td><code>18</code></td><td>1 .. 40</td><td>Expedition Cruiser top speed with the Inboard Engine Mk3.</td></tr>
+<tr><td><code>sloop_paddle</code></td><td><code>3</code></td><td>0 .. 20</td><td>Sloop speed head to wind or in a calm (paddled).</td></tr>
+<tr><td><code>catamaran_paddle</code></td><td><code>3</code></td><td>0 .. 20</td><td>Catamaran speed head to wind or in a calm (paddled).</td></tr>
+<tr><td><code>sloop_sail</code></td><td><code>12</code></td><td>1 .. 40</td><td>Sloop speed on a broad reach, full sail, 100% wind.</td></tr>
+<tr><td><code>catamaran_sail</code></td><td><code>16</code></td><td>1 .. 40</td><td>Catamaran speed on a broad reach, full sail, 100% wind.</td></tr>
+<tr><td><code>tugboat_paddle</code></td><td><code>2</code></td><td>0 .. 20</td><td>Tugboat speed without power.</td></tr>
+<tr><td><code>tugboat_mk2</code></td><td><code>9</code></td><td>1 .. 20</td><td>Tugboat top speed with Outboard Mk2 (no barges).</td></tr>
+<tr><td><code>tugboat_mk3</code></td><td><code>13</code></td><td>1 .. 20</td><td>Tugboat top speed with the Inboard Engine Mk3 (no barges).</td></tr>
+<tr><td><code>tugboat_combustion</code></td><td><code>8</code></td><td>1 .. 20</td><td>Tugboat top speed with the Combustion Outboard.</td></tr>
+<tr><td><code>ferry_paddle</code></td><td><code>2</code></td><td>0 .. 20</td><td>Livestock Ferry speed without power.</td></tr>
+<tr><td><code>ferry_mk2</code></td><td><code>10</code></td><td>1 .. 20</td><td>Livestock Ferry top speed with Outboard Mk2.</td></tr>
+<tr><td><code>ferry_mk3</code></td><td><code>14</code></td><td>1 .. 20</td><td>Livestock Ferry top speed with the Inboard Engine Mk3.</td></tr>
+<tr><td><code>ferry_combustion</code></td><td><code>8</code></td><td>1 .. 20</td><td>Livestock Ferry top speed with the Combustion Outboard.</td></tr>
+<tr><td><code>cap</code></td><td><code>20</code></td><td>1 .. 40</td><td>No boat goes faster than this.</td></tr>
+</tbody></table></div>
+<h2 id="motor">[motor]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>slow_speed_percent</code></td><td><code>50</code></td><td>10 .. 100</td><td>Top speed at the SLOW throttle step (percent of full).</td></tr>
+<tr><td><code>cruise_speed_percent</code></td><td><code>75</code></td><td>10 .. 100</td><td>Top speed at the CRUISE throttle step (percent of full).</td></tr>
+<tr><td><code>slow_power_percent</code></td><td><code>25</code></td><td>1 .. 100</td><td>FE use at SLOW (percent of full).</td></tr>
+<tr><td><code>cruise_power_percent</code></td><td><code>55</code></td><td>1 .. 100</td><td>FE use at CRUISE (percent of full).</td></tr>
+<tr><td><code>mk1_fe_per_tick</code></td><td><code>40</code></td><td>0 .. 100000</td><td>Outboard Mk1 FE per tick at full throttle.</td></tr>
+<tr><td><code>mk2_fe_per_tick</code></td><td><code>120</code></td><td>0 .. 100000</td><td>Outboard Mk2 FE per tick at full throttle.</td></tr>
+<tr><td><code>mk3_fe_per_tick</code></td><td><code>360</code></td><td>0 .. 100000</td><td>Inboard Engine Mk3 FE per tick at full throttle.</td></tr>
+</tbody></table></div>
+<h2 id="combustion">[combustion]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>fuel_tank_mb</code></td><td><code>4000</code></td><td>100 .. 100000</td><td>Petrol outboard fuel tank, millibuckets.</td></tr>
+</tbody></table></div>
+<h2 id="chart">[chart]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>blocks_per_point</code></td><td><code>16</code></td><td>4 .. 256</td><td>The Expedition Cruiser's chart adds a point every this many blocks.</td></tr>
+<tr><td><code>max_points</code></td><td><code>1024</code></td><td>16 .. 4096</td><td>Most points a chart keeps; when full, every other old point is dropped.</td></tr>
+</tbody></table></div>
+<h2 id="battery">[battery]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>lead_acid_capacity</code></td><td><code>400000</code></td><td>1 .. 100000000</td><td>Marine Battery (lead-acid) FE.</td></tr>
+<tr><td><code>nickel_iron_capacity</code></td><td><code>1500000</code></td><td>1 .. 100000000</td><td>Marine Battery (nickel-iron) FE.</td></tr>
+<tr><td><code>in_out_per_tick</code></td><td><code>1024</code></td><td>1 .. 1000000</td><td>FE per tick a Marine Battery item accepts or gives.</td></tr>
+</tbody></table></div>
+<h2 id="dock-charger">[dock_charger]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>fe_per_tick</code></td><td><code>1024</code></td><td>1 .. 1000000</td><td>Most FE per tick a Dock Charger takes in and puts into batteries.</td></tr>
+<tr><td><code>buffer</code></td><td><code>100000</code></td><td>1 .. 100000000</td><td>Dock Charger FE buffer.</td></tr>
+<tr><td><code>range</code></td><td><code>2</code></td><td>0 .. 8</td><td>Boats within this many blocks are charged.</td></tr>
+</tbody></table></div>
+<h2 id="cleat">[cleat]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>range</code></td><td><code>4</code></td><td>1 .. 8</td><td>A Cleat ties the nearest Hullworks boat within this many blocks.</td></tr>
+</tbody></table></div>
+<h2 id="rods">[rods]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>min_ticks</code></td><td><code>600</code></td><td>20 .. 100000</td><td>Fastest wait between catches of one rod holder.</td></tr>
+<tr><td><code>max_ticks</code></td><td><code>1200</code></td><td>20 .. 100000</td><td>Slowest wait between catches of one rod holder.</td></tr>
+<tr><td><code>lure_ticks_per_level</code></td><td><code>100</code></td><td>0 .. 1000</td><td>Ticks each Lure level takes off the wait.</td></tr>
+<tr><td><code>max_boat_speed_tenths</code></td><td><code>10</code></td><td>0 .. 200</td><td>Rods only catch while the boat is slower than this (tenths of b/s).</td></tr>
+</tbody></table></div>
+<h2 id="sonar">[sonar]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>range</code></td><td><code>48</code></td><td>4 .. 96</td><td>Sonar sees fish within this many blocks (horizontally).</td></tr>
+<tr><td><code>ping_ticks</code></td><td><code>40</code></td><td>5 .. 1200</td><td>Ticks between pings.</td></tr>
+<tr><td><code>boat_fe_per_tick</code></td><td><code>5</code></td><td>0 .. 10000</td><td>FE per tick a boat's sonar takes from the battery.</td></tr>
+<tr><td><code>handheld_fe_per_ping</code></td><td><code>10</code></td><td>0 .. 10000</td><td>FE one ping of the handheld sonar takes.</td></tr>
+<tr><td><code>handheld_capacity</code></td><td><code>50000</code></td><td>1 .. 10000000</td><td>Handheld sonar FE.</td></tr>
+</tbody></table></div>
+<h2 id="trawl">[trawl]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>min_speed_tenths</code></td><td><code>30</code></td><td>0 .. 400</td><td>The net only catches at least this fast (tenths of b/s).</td></tr>
+<tr><td><code>max_speed_tenths</code></td><td><code>80</code></td><td>0 .. 400</td><td>... and at most this fast (tenths of b/s).</td></tr>
+<tr><td><code>min_water_depth</code></td><td><code>8</code></td><td>1 .. 64</td><td>Water blocks needed under the boat.</td></tr>
+<tr><td><code>ticks_per_haul</code></td><td><code>200</code></td><td>10 .. 100000</td><td>Ticks of trawling for one haul.</td></tr>
+<tr><td><code>min_fish</code></td><td><code>1</code></td><td>0 .. 64</td><td>Fewest fish in a haul.</td></tr>
+<tr><td><code>max_fish</code></td><td><code>3</code></td><td>0 .. 64</td><td>Most fish in a haul.</td></tr>
+<tr><td><code>winch_fe_per_tick</code></td><td><code>15</code></td><td>0 .. 10000</td><td>Net winch FE per tick while trawling.</td></tr>
+</tbody></table></div>
+<h2 id="dock-unloader">[dock_unloader]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>fe_per_stack</code></td><td><code>10</code></td><td>0 .. 100000</td><td>FE to move one stack out of a boat.</td></tr>
+<tr><td><code>ticks_per_stack</code></td><td><code>20</code></td><td>1 .. 1200</td><td>Ticks between stacks.</td></tr>
+<tr><td><code>buffer</code></td><td><code>10000</code></td><td>1 .. 10000000</td><td>Dock Unloader FE buffer.</td></tr>
+<tr><td><code>range</code></td><td><code>2</code></td><td>0 .. 8</td><td>Boats within this many blocks are unloaded.</td></tr>
+</tbody></table></div>
+<h2 id="wind">[wind]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>change_ticks</code></td><td><code>6000</code></td><td>200 .. 1000000</td><td>Ticks the wind takes to swing to its next direction.</td></tr>
+<tr><td><code>rain_percent</code></td><td><code>125</code></td><td>50 .. 300</td><td>Wind strength in rain, percent of clear weather.</td></tr>
+<tr><td><code>thunder_percent</code></td><td><code>150</code></td><td>50 .. 300</td><td>Wind strength in a thunderstorm, percent of clear weather.</td></tr>
+<tr><td><code>polyester_sail_percent</code></td><td><code>115</code></td><td>50 .. 300</td><td>Speed with polyester sails, percent of canvas.</td></tr>
+</tbody></table></div>
+<h2 id="hull">[hull]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>holed_speed_percent</code></td><td><code>50</code></td><td>1 .. 100</td><td>Top speed of a holed boat, as percent of paddling.</td></tr>
+<tr><td><code>crash_min_speed</code></td><td><code>10</code></td><td>0 .. 40</td><td>Ramming something faster than this (b/s) damages the hull. 0 = never.</td></tr>
+<tr><td><code>crash_damage_percent</code></td><td><code>100</code></td><td>0 .. 1000</td><td>Hull points per b/s above crash_min_speed, in percent.</td></tr>
+<tr><td><code>repair_percent</code></td><td><code>25</code></td><td>1 .. 100</td><td>One use of a Hull Repair Kit restores this share of the hull.</td></tr>
+</tbody></table></div>
+<h2 id="slipway">[slipway]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>range</code></td><td><code>4</code></td><td>1 .. 8</td><td>A Slipway hauls the nearest Hullworks boat within this many blocks.</td></tr>
+</tbody></table></div>
+<h2 id="buoy">[buoy]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>range</code></td><td><code>4</code></td><td>1 .. 8</td><td>A Mooring Buoy ties the nearest Hullworks boat within this many blocks.</td></tr>
+</tbody></table></div>
+<h2 id="submersible">[submersible]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>speed</code></td><td><code>6</code></td><td>1 .. 20</td><td>Mini-submersible top speed (b/s).</td></tr>
+<tr><td><code>vertical_speed_tenths</code></td><td><code>30</code></td><td>5 .. 100</td><td>Fastest dive and rise, tenths of b/s.</td></tr>
+<tr><td><code>fe_per_tick</code></td><td><code>40</code></td><td>0 .. 10000</td><td>FE per tick while the thrusters run or ballast is blown.</td></tr>
+<tr><td><code>headlight_fe_per_tick</code></td><td><code>5</code></td><td>0 .. 10000</td><td>FE per tick of the headlight.</td></tr>
+</tbody></table></div>
+<h2 id="diving">[diving]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>hose_range</code></td><td><code>24</code></td><td>4 .. 64</td><td>A diver gets air within this many blocks of the boat feeding the hose.</td></tr>
+<tr><td><code>pump_fe_per_tick</code></td><td><code>5</code></td><td>0 .. 10000</td><td>FE per tick of the air pump (without power a crew member pumps by hand).</td></tr>
+</tbody></table></div>
+<h2 id="searchlight">[searchlight]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>fe_per_tick</code></td><td><code>10</code></td><td>0 .. 10000</td><td>FE per tick of a hull searchlight.</td></tr>
+</tbody></table></div>
+<h2 id="crane">[crane]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>radius</code></td><td><code>4</code></td><td>1 .. 8</td><td>The salvage crane reaches this far sideways (blocks).</td></tr>
+<tr><td><code>depth</code></td><td><code>32</code></td><td>4 .. 64</td><td>... and this deep.</td></tr>
+<tr><td><code>fe_per_tick</code></td><td><code>40</code></td><td>0 .. 10000</td><td>FE per tick while the crane lifts.</td></tr>
+<tr><td><code>base_ticks</code></td><td><code>40</code></td><td>1 .. 1200</td><td>Ticks every lift takes, plus per-block ticks.</td></tr>
+<tr><td><code>ticks_per_block</code></td><td><code>5</code></td><td>0 .. 100</td><td>Extra ticks per block of depth.</td></tr>
+</tbody></table></div>
+<h2 id="towing">[towing]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>max_barges</code></td><td><code>3</code></td><td>1 .. 3</td><td>Most barges one tugboat tows.</td></tr>
+<tr><td><code>attach_range</code></td><td><code>8</code></td><td>3 .. 16</td><td>A Tow Line hooks a barge to a tugboat (or the last barge of its train) within this many blocks.</td></tr>
+<tr><td><code>speed_loss_percent_per_barge</code></td><td><code>10</code></td><td>0 .. 30</td><td>Each towed barge takes this share off the tugboat's top speed.</td></tr>
+</tbody></table></div>
+<h2 id="tanker">[tanker]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>capacity_mb</code></td><td><code>64000</code></td><td>1000 .. 10000000</td><td>Tanker Barge tank, millibuckets.</td></tr>
+</tbody></table></div>
+<h2 id="dock-crane">[dock_crane]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>range</code></td><td><code>5</code></td><td>1 .. 8</td><td>Barges within this many blocks are unloaded.</td></tr>
+<tr><td><code>ticks_per_lift</code></td><td><code>10</code></td><td>1 .. 1200</td><td>Ticks between lifts.</td></tr>
+<tr><td><code>fe_per_lift</code></td><td><code>20</code></td><td>0 .. 100000</td><td>FE per lifted stack or tank load.</td></tr>
+<tr><td><code>fluid_per_lift_mb</code></td><td><code>1000</code></td><td>1 .. 1000000</td><td>Millibuckets pumped out of a tanker per lift.</td></tr>
+<tr><td><code>tank_mb</code></td><td><code>16000</code></td><td>1000 .. 10000000</td><td>Dock Crane buffer tank, millibuckets.</td></tr>
+<tr><td><code>buffer</code></td><td><code>20000</code></td><td>1 .. 10000000</td><td>Dock Crane FE buffer.</td></tr>
+</tbody></table></div>
+<h2 id="current">[current]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>big_hull_percent</code></td><td><code>70</code></td><td>0 .. 300</td><td>Share of the current a big hull (3 blocks wide) takes.</td></tr>
+<tr><td><code>light_hull_percent</code></td><td><code>120</code></td><td>0 .. 300</td><td>Share of the current a canoe or raft takes.</td></tr>
+</tbody></table></div>
+<h2 id="sample">Default file</h2><pre class="code"><code># hullworks-server.toml
+
+[?]
+	#Rod holders only catch with a player aboard.
+	need_player_aboard = true
+
+[speed]
+	#Canoe top speed when paddled (b/s). Vanilla boat: 8.
+	canoe_paddle = 9
+	#Rowboat paddle speed, in HALF b/s steps see rowboat_paddle_tenths.
+	rowboat_paddle = 7
+	#Tenths added to rowboat_paddle (default 7.5 b/s).
+	rowboat_paddle_tenths = 5
+	#Fishing Skiff paddle speed.
+	skiff_paddle = 7
+	#Rowboat top speed with Outboard Mk1.
+	rowboat_mk1 = 11
+	#Skiff top speed with Outboard Mk1.
+	skiff_mk1 = 12
+	#Skiff top speed with Outboard Mk2.
+	skiff_mk2 = 16
+	#Inflatable Raft paddle speed.
+	raft_paddle = 6
+	#Inflatable Raft top speed with Outboard Mk1.
+	raft_mk1 = 10
+	#Pontoon Boat paddle speed (it really needs a motor).
+	pontoon_paddle = 3
+	#Pontoon Boat top speed with Outboard Mk2.
+	pontoon_mk2 = 12
+	#Pontoon Boat top speed with the Inboard Engine Mk3.
+	pontoon_mk3 = 16
+	#Trawler speed without power (it is a motor boat).
+	trawler_paddle = 1
+	#Trawler top speed with Outboard Mk2.
+	trawler_mk2 = 10
+	#Trawler top speed with the Inboard Engine Mk3.
+	trawler_mk3 = 14
+	#Runabout speed without power (it is a motor boat).
+	runabout_paddle = 2
+	#Runabout top speed with Outboard Mk2.
+	runabout_mk2 = 16
+	#Runabout top speed with the Inboard Engine Mk3.
+	runabout_mk3 = 20
+	#Runabout top speed with the Combustion Outboard.
+	runabout_combustion = 12
+	#Pontoon Boat top speed with the Combustion Outboard.
+	pontoon_combustion = 9
+	#Expedition Cruiser speed without power.
+	cruiser_paddle = 1
+	#Expedition Cruiser top speed with the Inboard Engine Mk3.
+	cruiser_mk3 = 18
+	#Sloop speed head to wind or in a calm (paddled).
+	sloop_paddle = 3
+	#Catamaran speed head to wind or in a calm (paddled).
+	catamaran_paddle = 3
+	#Sloop speed on a broad reach, full sail, 100% wind.
+	sloop_sail = 12
+	#Catamaran speed on a broad reach, full sail, 100% wind.
+	catamaran_sail = 16
+	#Tugboat speed without power.
+	tugboat_paddle = 2
+	#Tugboat top speed with Outboard Mk2 (no barges).
+	tugboat_mk2 = 9
+	#Tugboat top speed with the Inboard Engine Mk3 (no barges).
+	tugboat_mk3 = 13
+	#Tugboat top speed with the Combustion Outboard.
+	tugboat_combustion = 8
+	#Livestock Ferry speed without power.
+	ferry_paddle = 2
+	#Livestock Ferry top speed with Outboard Mk2.
+	ferry_mk2 = 10
+	#Livestock Ferry top speed with the Inboard Engine Mk3.
+	ferry_mk3 = 14
+	#Livestock Ferry top speed with the Combustion Outboard.
+	ferry_combustion = 8
+	#No boat goes faster than this.
+	cap = 20
+
+[motor]
+	#Top speed at the SLOW throttle step (percent of full).
+	slow_speed_percent = 50
+	#Top speed at the CRUISE throttle step (percent of full).
+	cruise_speed_percent = 75
+	#FE use at SLOW (percent of full).
+	slow_power_percent = 25
+	#FE use at CRUISE (percent of full).
+	cruise_power_percent = 55
+	#Outboard Mk1 FE per tick at full throttle.
+	mk1_fe_per_tick = 40
+	#Outboard Mk2 FE per tick at full throttle.
+	mk2_fe_per_tick = 120
+	#Inboard Engine Mk3 FE per tick at full throttle.
+	mk3_fe_per_tick = 360
+
+[combustion]
+	#Petrol outboard fuel tank, millibuckets.
+	fuel_tank_mb = 4000
+
+[chart]
+	#The Expedition Cruiser's chart adds a point every this many blocks.
+	blocks_per_point = 16
+	#Most points a chart keeps; when full, every other old point is dropped.
+	max_points = 1024
+
+[battery]
+	#Marine Battery (lead-acid) FE.
+	lead_acid_capacity = 400000
+	#Marine Battery (nickel-iron) FE.
+	nickel_iron_capacity = 1500000
+	#FE per tick a Marine Battery item accepts or gives.
+	in_out_per_tick = 1024
+
+[dock_charger]
+	#Most FE per tick a Dock Charger takes in and puts into batteries.
+	fe_per_tick = 1024
+	#Dock Charger FE buffer.
+	buffer = 100000
+	#Boats within this many blocks are charged.
+	range = 2
+
+[cleat]
+	#A Cleat ties the nearest Hullworks boat within this many blocks.
+	range = 4
+
+[rods]
+	#Fastest wait between catches of one rod holder.
+	min_ticks = 600
+	#Slowest wait between catches of one rod holder.
+	max_ticks = 1200
+	#Ticks each Lure level takes off the wait.
+	lure_ticks_per_level = 100
+	#Rods only catch while the boat is slower than this (tenths of b/s).
+	max_boat_speed_tenths = 10
+
+[sonar]
+	#Sonar sees fish within this many blocks (horizontally).
+	range = 48
+	#Ticks between pings.
+	ping_ticks = 40
+	#FE per tick a boat's sonar takes from the battery.
+	boat_fe_per_tick = 5
+	#FE one ping of the handheld sonar takes.
+	handheld_fe_per_ping = 10
+	#Handheld sonar FE.
+	handheld_capacity = 50000
+
+[trawl]
+	#The net only catches at least this fast (tenths of b/s).
+	min_speed_tenths = 30
+	#... and at most this fast (tenths of b/s).
+	max_speed_tenths = 80
+	#Water blocks needed under the boat.
+	min_water_depth = 8
+	#Ticks of trawling for one haul.
+	ticks_per_haul = 200
+	#Fewest fish in a haul.
+	min_fish = 1
+	#Most fish in a haul.
+	max_fish = 3
+	#Net winch FE per tick while trawling.
+	winch_fe_per_tick = 15
+
+[dock_unloader]
+	#FE to move one stack out of a boat.
+	fe_per_stack = 10
+	#Ticks between stacks.
+	ticks_per_stack = 20
+	#Dock Unloader FE buffer.
+	buffer = 10000
+	#Boats within this many blocks are unloaded.
+	range = 2
+
+[wind]
+	#Ticks the wind takes to swing to its next direction.
+	change_ticks = 6000
+	#Wind strength in rain, percent of clear weather.
+	rain_percent = 125
+	#Wind strength in a thunderstorm, percent of clear weather.
+	thunder_percent = 150
+	#Speed with polyester sails, percent of canvas.
+	polyester_sail_percent = 115
+
+[hull]
+	#Top speed of a holed boat, as percent of paddling.
+	holed_speed_percent = 50
+	#Ramming something faster than this (b/s) damages the hull. 0 = never.
+	crash_min_speed = 10
+	#Hull points per b/s above crash_min_speed, in percent.
+	crash_damage_percent = 100
+	#One use of a Hull Repair Kit restores this share of the hull.
+	repair_percent = 25
+
+[slipway]
+	#A Slipway hauls the nearest Hullworks boat within this many blocks.
+	range = 4
+
+[buoy]
+	#A Mooring Buoy ties the nearest Hullworks boat within this many blocks.
+	range = 4
+
+[submersible]
+	#Mini-submersible top speed (b/s).
+	speed = 6
+	#Fastest dive and rise, tenths of b/s.
+	vertical_speed_tenths = 30
+	#FE per tick while the thrusters run or ballast is blown.
+	fe_per_tick = 40
+	#FE per tick of the headlight.
+	headlight_fe_per_tick = 5
+
+[diving]
+	#A diver gets air within this many blocks of the boat feeding the hose.
+	hose_range = 24
+	#FE per tick of the air pump (without power a crew member pumps by hand).
+	pump_fe_per_tick = 5
+
+[searchlight]
+	#FE per tick of a hull searchlight.
+	fe_per_tick = 10
+
+[crane]
+	#The salvage crane reaches this far sideways (blocks).
+	radius = 4
+	#... and this deep.
+	depth = 32
+	#FE per tick while the crane lifts.
+	fe_per_tick = 40
+	#Ticks every lift takes, plus per-block ticks.
+	base_ticks = 40
+	#Extra ticks per block of depth.
+	ticks_per_block = 5
+
+[towing]
+	#Most barges one tugboat tows.
+	max_barges = 3
+	#A Tow Line hooks a barge to a tugboat (or the last barge of its train) within this many blocks.
+	attach_range = 8
+	#Each towed barge takes this share off the tugboat's top speed.
+	speed_loss_percent_per_barge = 10
+
+[tanker]
+	#Tanker Barge tank, millibuckets.
+	capacity_mb = 64000
+
+[dock_crane]
+	#Barges within this many blocks are unloaded.
+	range = 5
+	#Ticks between lifts.
+	ticks_per_lift = 10
+	#FE per lifted stack or tank load.
+	fe_per_lift = 20
+	#Millibuckets pumped out of a tanker per lift.
+	fluid_per_lift_mb = 1000
+	#Dock Crane buffer tank, millibuckets.
+	tank_mb = 16000
+	#Dock Crane FE buffer.
+	buffer = 20000
+
+[current]
+	#Share of the current a big hull (3 blocks wide) takes.
+	big_hull_percent = 70
+	#Share of the current a canoe or raft takes.
+	light_hull_percent = 120</code></pre>
+
+<footer>Hive Mods Wiki &middot; generated from the mod sources (Minecraft 26.1.2, NeoForge 26.1.2.130) &middot; numbers come from the code and config defaults &middot; <a href="../../about.html">about</a></footer></main></div></body></html>

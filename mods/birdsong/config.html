@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Birdsong: config reference - Hive Mods Wiki</title><meta name="description" content="Birdsong: config reference">
+<link rel="icon" href="../../img/favicon.png"><link rel="stylesheet" href="../../css/style.css"><script src="../../js/app.js"></script><script src="../../search-index.js" defer></script></head>
+<body data-root="../../"><header class="top"><button id="menu-btn" aria-label="Menu">&#9776;</button>
+<a class="logo" href="../../index.html"><img class="pix" src="../../img/favicon.png" alt=""><span>Hive Mods Wiki</span></a>
+<div class="search"><input id="q" type="search" placeholder="Search items, machines, recipes, guides...  ( / )" autocomplete="off"><div id="results"></div></div>
+<button id="theme-btn">Dark</button></header>
+<div class="layout"><nav class="side"><a href="../../index.html" class="">Home</a>
+<details><summary><i style="background:#6fae5a"></i>Villageworks</summary>
+<a href="../../mods/villageworks/index.html" class="">Overview</a>
+<a href="../../mods/villageworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/villageworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/villageworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/villageworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/villageworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/villageworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/villageworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/villageworks/config.html" class="">Config reference</a>
+<a href="../../mods/villageworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/villageworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/villageworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/villageworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#d98c3a"></i>Ore Crusher</summary>
+<a href="../../mods/orecrusher/index.html" class="">Overview</a>
+<a href="../../mods/orecrusher/getting-started.html" class="">Getting started</a>
+<a href="../../mods/orecrusher/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/orecrusher/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/orecrusher/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/orecrusher/recipes.html" class="">All recipes</a>
+<a href="../../mods/orecrusher/setups.html" class="">Recommended setups</a>
+<a href="../../mods/orecrusher/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/orecrusher/config.html" class="">Config reference</a>
+<a href="../../mods/orecrusher/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/orecrusher/tips.html" class="">Pro tips</a>
+<a href="../../mods/orecrusher/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/orecrusher/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#46a3e6"></i>Voltworks</summary>
+<a href="../../mods/voltworks/index.html" class="">Overview</a>
+<a href="../../mods/voltworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/voltworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/voltworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/voltworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/voltworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/voltworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/voltworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/voltworks/config.html" class="">Config reference</a>
+<a href="../../mods/voltworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/voltworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/voltworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/voltworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8fb339"></i>Rubber Trees</summary>
+<a href="../../mods/rubbertrees/index.html" class="">Overview</a>
+<a href="../../mods/rubbertrees/getting-started.html" class="">Getting started</a>
+<a href="../../mods/rubbertrees/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/rubbertrees/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/rubbertrees/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/rubbertrees/recipes.html" class="">All recipes</a>
+<a href="../../mods/rubbertrees/setups.html" class="">Recommended setups</a>
+<a href="../../mods/rubbertrees/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/rubbertrees/config.html" class="">Config reference</a>
+<a href="../../mods/rubbertrees/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/rubbertrees/tips.html" class="">Pro tips</a>
+<a href="../../mods/rubbertrees/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/rubbertrees/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b86adf"></i>Tubeworks</summary>
+<a href="../../mods/tubeworks/index.html" class="">Overview</a>
+<a href="../../mods/tubeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tubeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tubeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tubeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tubeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tubeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tubeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tubeworks/config.html" class="">Config reference</a>
+<a href="../../mods/tubeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tubeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tubeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tubeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#35b8c8"></i>Hullworks</summary>
+<a href="../../mods/hullworks/index.html" class="">Overview</a>
+<a href="../../mods/hullworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/hullworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/hullworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/hullworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/hullworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/hullworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/hullworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/hullworks/config.html" class="">Config reference</a>
+<a href="../../mods/hullworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/hullworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/hullworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/hullworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#e8c020"></i>Autoworks</summary>
+<a href="../../mods/autoworks/index.html" class="">Overview</a>
+<a href="../../mods/autoworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/autoworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/autoworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/autoworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/autoworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/autoworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/autoworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/autoworks/config.html" class="">Config reference</a>
+<a href="../../mods/autoworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/autoworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/autoworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/autoworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7fc8e8"></i>Buildworks</summary>
+<a href="../../mods/buildworks/index.html" class="">Overview</a>
+<a href="../../mods/buildworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/buildworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/buildworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/buildworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/buildworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/buildworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/buildworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/buildworks/config.html" class="">Config reference</a>
+<a href="../../mods/buildworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/buildworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/buildworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/buildworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c9a05a"></i>Stowage</summary>
+<a href="../../mods/stowage/index.html" class="">Overview</a>
+<a href="../../mods/stowage/getting-started.html" class="">Getting started</a>
+<a href="../../mods/stowage/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/stowage/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/stowage/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/stowage/recipes.html" class="">All recipes</a>
+<a href="../../mods/stowage/setups.html" class="">Recommended setups</a>
+<a href="../../mods/stowage/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/stowage/config.html" class="">Config reference</a>
+<a href="../../mods/stowage/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/stowage/tips.html" class="">Pro tips</a>
+<a href="../../mods/stowage/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/stowage/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#2fd6c4"></i>Gateworks</summary>
+<a href="../../mods/gateworks/index.html" class="">Overview</a>
+<a href="../../mods/gateworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/gateworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/gateworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/gateworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/gateworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/gateworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/gateworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/gateworks/config.html" class="">Config reference</a>
+<a href="../../mods/gateworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/gateworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/gateworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/gateworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b07a3c"></i>Engineworks</summary>
+<a href="../../mods/engineworks/index.html" class="">Overview</a>
+<a href="../../mods/engineworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/engineworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/engineworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/engineworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/engineworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/engineworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/engineworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/engineworks/config.html" class="">Config reference</a>
+<a href="../../mods/engineworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/engineworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/engineworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/engineworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3a"></i>Petroworks</summary>
+<a href="../../mods/petroworks/index.html" class="">Overview</a>
+<a href="../../mods/petroworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/petroworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/petroworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/petroworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/petroworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/petroworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/petroworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/petroworks/config.html" class="">Config reference</a>
+<a href="../../mods/petroworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/petroworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/petroworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/petroworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#ffd966"></i>Lightworks</summary>
+<a href="../../mods/lightworks/index.html" class="">Overview</a>
+<a href="../../mods/lightworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/lightworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/lightworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/lightworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/lightworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/lightworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/lightworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/lightworks/config.html" class="">Config reference</a>
+<a href="../../mods/lightworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/lightworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/lightworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/lightworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c0503a"></i>Railworks</summary>
+<a href="../../mods/railworks/index.html" class="">Overview</a>
+<a href="../../mods/railworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/railworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/railworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/railworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/railworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/railworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/railworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/railworks/config.html" class="">Config reference</a>
+<a href="../../mods/railworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/railworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/railworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/railworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f7a3a"></i>Timberworks</summary>
+<a href="../../mods/timberworks/index.html" class="">Overview</a>
+<a href="../../mods/timberworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/timberworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/timberworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/timberworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/timberworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/timberworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/timberworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/timberworks/config.html" class="">Config reference</a>
+<a href="../../mods/timberworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/timberworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/timberworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/timberworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6b3b"></i>Mapworks</summary>
+<a href="../../mods/mapworks/index.html" class="">Overview</a>
+<a href="../../mods/mapworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/mapworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/mapworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/mapworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/mapworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/mapworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/mapworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/mapworks/config.html" class="">Config reference</a>
+<a href="../../mods/mapworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/mapworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/mapworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/mapworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8713d"></i>Furnishworks</summary>
+<a href="../../mods/furnishworks/index.html" class="">Overview</a>
+<a href="../../mods/furnishworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/furnishworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/furnishworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/furnishworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/furnishworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/furnishworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/furnishworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/furnishworks/config.html" class="">Config reference</a>
+<a href="../../mods/furnishworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/furnishworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/furnishworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/furnishworks/changelog.html" class="">Changelog</a>
+</details>
+<details open><summary><i style="background:#c8553d"></i>Birdsong</summary>
+<a href="../../mods/birdsong/index.html" class="">Overview</a>
+<a href="../../mods/birdsong/getting-started.html" class="">Getting started</a>
+<a href="../../mods/birdsong/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/birdsong/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/birdsong/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/birdsong/recipes.html" class="">All recipes</a>
+<a href="../../mods/birdsong/setups.html" class="">Recommended setups</a>
+<a href="../../mods/birdsong/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/birdsong/config.html" class="cur">Config reference</a>
+<a href="../../mods/birdsong/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/birdsong/tips.html" class="">Pro tips</a>
+<a href="../../mods/birdsong/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/birdsong/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b0741f"></i>Cellarworks</summary>
+<a href="../../mods/cellarworks/index.html" class="">Overview</a>
+<a href="../../mods/cellarworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/cellarworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/cellarworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/cellarworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/cellarworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/cellarworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/cellarworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/cellarworks/config.html" class="">Config reference</a>
+<a href="../../mods/cellarworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/cellarworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/cellarworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/cellarworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c0632b"></i>Harvestworks</summary>
+<a href="../../mods/harvestworks/index.html" class="">Overview</a>
+<a href="../../mods/harvestworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/harvestworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/harvestworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/harvestworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/harvestworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/harvestworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/harvestworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/harvestworks/config.html" class="">Config reference</a>
+<a href="../../mods/harvestworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/harvestworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/harvestworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/harvestworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8742f"></i>Bakeworks</summary>
+<a href="../../mods/bakeworks/index.html" class="">Overview</a>
+<a href="../../mods/bakeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/bakeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/bakeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/bakeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/bakeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/bakeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/bakeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/bakeworks/config.html" class="">Config reference</a>
+<a href="../../mods/bakeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/bakeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/bakeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/bakeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7a5c8e"></i>Dungeonworks</summary>
+<a href="../../mods/dungeonworks/index.html" class="">Overview</a>
+<a href="../../mods/dungeonworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/dungeonworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/dungeonworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/dungeonworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/dungeonworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/dungeonworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/dungeonworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/dungeonworks/config.html" class="">Config reference</a>
+<a href="../../mods/dungeonworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/dungeonworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/dungeonworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/dungeonworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a8f96"></i>Fenceworks</summary>
+<a href="../../mods/fenceworks/index.html" class="">Overview</a>
+<a href="../../mods/fenceworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/fenceworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/fenceworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/fenceworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/fenceworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/fenceworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/fenceworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/fenceworks/config.html" class="">Config reference</a>
+<a href="../../mods/fenceworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/fenceworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/fenceworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/fenceworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3b"></i>Ranchworks</summary>
+<a href="../../mods/ranchworks/index.html" class="">Overview</a>
+<a href="../../mods/ranchworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/ranchworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/ranchworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/ranchworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/ranchworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/ranchworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/ranchworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/ranchworks/config.html" class="">Config reference</a>
+<a href="../../mods/ranchworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/ranchworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/ranchworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/ranchworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#5aa9d6"></i>Skyworks</summary>
+<a href="../../mods/skyworks/index.html" class="">Overview</a>
+<a href="../../mods/skyworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/skyworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/skyworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/skyworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/skyworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/skyworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/skyworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/skyworks/config.html" class="">Config reference</a>
+<a href="../../mods/skyworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/skyworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/skyworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/skyworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#1f7a8c"></i>Tideworks</summary>
+<a href="../../mods/tideworks/index.html" class="">Overview</a>
+<a href="../../mods/tideworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tideworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tideworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tideworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tideworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tideworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tideworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tideworks/config.html" class="">Config reference</a>
+<a href="../../mods/tideworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tideworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tideworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tideworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f8a3c"></i>Groveworks</summary>
+<a href="../../mods/groveworks/index.html" class="">Overview</a>
+<a href="../../mods/groveworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/groveworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/groveworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/groveworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/groveworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/groveworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/groveworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/groveworks/config.html" class="">Config reference</a>
+<a href="../../mods/groveworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/groveworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/groveworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/groveworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4a76b8"></i>Weatherworks</summary>
+<a href="../../mods/weatherworks/index.html" class="">Overview</a>
+<a href="../../mods/weatherworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/weatherworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/weatherworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/weatherworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/weatherworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/weatherworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/weatherworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/weatherworks/config.html" class="">Config reference</a>
+<a href="../../mods/weatherworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/weatherworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/weatherworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/weatherworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#2f6f5e"></i>Nightchorus</summary>
+<a href="../../mods/nightchorus/index.html" class="">Overview</a>
+<a href="../../mods/nightchorus/getting-started.html" class="">Getting started</a>
+<a href="../../mods/nightchorus/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/nightchorus/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/nightchorus/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/nightchorus/recipes.html" class="">All recipes</a>
+<a href="../../mods/nightchorus/setups.html" class="">Recommended setups</a>
+<a href="../../mods/nightchorus/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/nightchorus/config.html" class="">Config reference</a>
+<a href="../../mods/nightchorus/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/nightchorus/tips.html" class="">Pro tips</a>
+<a href="../../mods/nightchorus/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/nightchorus/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b86b3a"></i>Chemworks</summary>
+<a href="../../mods/chemworks/index.html" class="">Overview</a>
+<a href="../../mods/chemworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/chemworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/chemworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/chemworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/chemworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/chemworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/chemworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/chemworks/config.html" class="">Config reference</a>
+<a href="../../mods/chemworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/chemworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/chemworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/chemworks/changelog.html" class="">Changelog</a>
+</details>
+<h4>Cross-mod guides</h4>
+<a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
+<a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
+<a href="../../guides/power-planning.html" class="" style="padding-left:12px">Power planning cheat sheet</a>
+<a href="../../guides/the-pack.html" class="" style="padding-left:12px">The Pack</a>
+<a href="../../guides/hive-guide.html" class="" style="padding-left:12px">The Hive Guide</a>
+<h4>Bannerlord</h4>
+<a href="../../bannerlord/index.html" class="" style="padding-left:12px">Bannerlord overview</a>
+<a href="../../bannerlord/soma-overview.html" class="" style="padding-left:12px">Soma overview</a>
+<a href="../../bannerlord/soma-races.html" class="" style="padding-left:12px">Soma: Races</a>
+<a href="../../bannerlord/soma-giants.html" class="" style="padding-left:12px">Soma: Giants</a>
+<a href="../../bannerlord/soma-physics.html" class="" style="padding-left:12px">Soma: Physics</a>
+<a href="../../bannerlord/giant-weapons.html" class="" style="padding-left:12px">Giant Weapons</a>
+<a href="../../bannerlord/bannerlord-install.html" class="" style="padding-left:12px">Install, FAQ &amp; builds</a>
+<a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
+<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#spawning">[spawning]</a><a class="l2" href="#feeders">[feeders]</a><a class="l2" href="#seasons">[seasons]</a><a class="l2" href="#nesting">[nesting]</a><a class="l2" href="#crops">[crops]</a><a class="l2" href="#water">[water]</a><a class="l2" href="#night">[night]</a><a class="l2" href="#crows">[crows]</a><a class="l2" href="#pets">[pets]</a><a class="l2" href="#falconry">[falconry]</a><a class="l2" href="#rewards">[rewards]</a><a class="l2" href="#autofeeder">[autoFeeder]</a><a class="l2" href="#species">[species]</a><a class="l2" href="#client-sound">[client: sound]</a><a class="l2" href="#sample">Default file</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/birdsong/index.html">Birdsong</a> / Config reference</div>
+<h1>Birdsong - config reference</h1>
+<p>Server config: <code>config/birdsong-server.toml</code> (serverconfig in a singleplayer world). Values come from the mod's <code>ModConfigSpec</code>; the defaults and ranges below are read from the source.</p>
+<h2 id="spawning">[spawning]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>wildBirdsNearPlayer</code></td><td><code>24</code></td><td>0 .. 200</td><td>Most wild birds within 96 blocks of a player.</td></tr>
+<tr><td><code>wildBirdsOnServer</code></td><td><code>80</code></td><td>0 .. 1000</td><td>Most wild birds on the whole server.</td></tr>
+<tr><td><code>spawnIntervalTicks</code></td><td><code>40</code></td><td>5 .. 12000</td><td>Ticks between spawn attempts per player.</td></tr>
+</tbody></table></div>
+<h2 id="feeders">[feeders]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>checkIntervalTicks</code></td><td><code>600</code></td><td>20 .. 24000</td><td>Ticks between visit checks of a feeder or bird bath.</td></tr>
+<tr><td><code>visitChancePercent</code></td><td><code>25</code></td><td>0 .. 100</td><td>Chance of a visit per check (x1.5 near a bath, x0.5 near a cat).</td></tr>
+<tr><td><code>maxVisitors</code></td><td><code>4</code></td><td>0 .. 16</td><td>Most birds visiting one feeder at once.</td></tr>
+<tr><td><code>bathFeatherChancePercent</code></td><td><code>5</code></td><td>0 .. 100</td><td>Chance a bathing bird leaves a plume.</td></tr>
+</tbody></table></div>
+<h2 id="seasons">[seasons]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>forceSeason</code></td><td><code>0</code></td><td>0 .. 4</td><td>0 = follow Serene Seasons (if installed), 1 spring, 2 summer, 3 autumn, 4 winter.</td></tr>
+</tbody></table></div>
+<h2 id="nesting">[nesting]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>enabled</code></td><td><code>1</code></td><td>0 .. 1</td><td>1 = birds build nests and use birdhouses.</td></tr>
+<tr><td><code>intervalTicks</code></td><td><code>1200</code></td><td>20 .. 72000</td><td>Ticks between nesting attempts per player.</td></tr>
+<tr><td><code>chancePercent</code></td><td><code>25</code></td><td>0 .. 100</td><td>Chance an attempt starts a clutch.</td></tr>
+<tr><td><code>maxNestsNearPlayer</code></td><td><code>4</code></td><td>0 .. 64</td><td>Most clutches within 48 blocks.</td></tr>
+<tr><td><code>incubationTicks</code></td><td><code>48000</code></td><td>20 .. 1000000</td><td>Ticks until eggs hatch (loaded chunks only).</td></tr>
+<tr><td><code>fledgingTicks</code></td><td><code>48000</code></td><td>20 .. 1000000</td><td>Ticks until chicks leave the nest.</td></tr>
+<tr><td><code>growUpTicks</code></td><td><code>24000</code></td><td>20 .. 1000000</td><td>Ticks until a fledgling is an adult.</td></tr>
+</tbody></table></div>
+<h2 id="crops">[crops]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>birdsEatCrops</code></td><td><code>1</code></td><td>0 .. 1</td><td>1 = seed and fruit eaters may set a crop back one stage (needs mobGriefing).</td></tr>
+<tr><td><code>chancePercent</code></td><td><code>4</code></td><td>0 .. 100</td><td>Chance an idle bird looks for a crop.</td></tr>
+<tr><td><code>maxBitesPerChunkPerDay</code></td><td><code>8</code></td><td>0 .. 1000</td><td>Most bites in one chunk per game day.</td></tr>
+</tbody></table></div>
+<h2 id="water">[water]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>birdsHuntFish</code></td><td><code>1</code></td><td>0 .. 1</td><td>1 = herons, kingfishers and gulls catch small fish and dive on bait balls.</td></tr>
+<tr><td><code>huntCooldownTicks</code></td><td><code>2400</code></td><td>20 .. 72000</td><td>Ticks after a catch until a bird is hungry again.</td></tr>
+</tbody></table></div>
+<h2 id="night">[night]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>nightBirdsNearPlayer</code></td><td><code>8</code></td><td>0 .. 200</td><td>Most owls and night singers within 96 blocks of a player.</td></tr>
+</tbody></table></div>
+<h2 id="crows">[crows]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>gifts</code></td><td><code>1</code></td><td>0 .. 1</td><td>1 = a crow you have fed five times brings a small gift once a day.</td></tr>
+</tbody></table></div>
+<h2 id="pets">[pets]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>budgerigarTameChancePercent</code></td><td><code>20</code></td><td>0 .. 100</td><td>Chance one seed tames a budgerigar.</td></tr>
+<tr><td><code>zebraFinchTameChancePercent</code></td><td><code>25</code></td><td>0 .. 100</td><td>Chance one seed tames a zebra finch.</td></tr>
+<tr><td><code>cockatooTameChancePercent</code></td><td><code>15</code></td><td>0 .. 100</td><td>Chance one seed tames a sulphur-crested cockatoo.</td></tr>
+</tbody></table></div>
+<h2 id="falconry">[falconry]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>tameChancePercent</code></td><td><code>10</code></td><td>0 .. 100</td><td>Chance one piece of meat tames a young red-tailed hawk.</td></tr>
+<tr><td><code>restTicks</code></td><td><code>12000</code></td><td>0 .. 1000000</td><td>Rest after a successful hunt.</td></tr>
+<tr><td><code>youngHawkChancePercent</code></td><td><code>15</code></td><td>0 .. 100</td><td>Chance a wild hawk that appears is still young.</td></tr>
+<tr><td><code>wildHawksHuntRabbits</code></td><td><code>1</code></td><td>0 .. 1</td><td>1 = hungry wild hawks take rabbits (never named or leashed ones).</td></tr>
+</tbody></table></div>
+<h2 id="rewards">[rewards]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>whistleCooldownTicks</code></td><td><code>600</code></td><td>0 .. 72000</td><td>Wait between two blasts of the bird call whistle.</td></tr>
+<tr><td><code>musicBoxSongGapTicks</code></td><td><code>160</code></td><td>20 .. 2400</td><td>Ticks between two songs of the music box.</td></tr>
+<tr><td><code>ornithologistTitle</code></td><td><code>1</code></td><td>0 .. 1</td><td>1 = players who saw every bird get a title in chat and the player list.</td></tr>
+</tbody></table></div>
+<h2 id="autofeeder">[autoFeeder]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>radius</code></td><td><code>5</code></td><td>1 .. 12</td><td>Blocks around the auto feeder in which feeders are refilled.</td></tr>
+</tbody></table></div>
+<h2 id="species">[species]</h2><p>Spawn weight per species (0 = never).</p>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>american_robin_weight</code></td><td><code>20</code></td><td>0 .. 1000</td><td>Spawn weight of american robin (0 = never)</td></tr>
+<tr><td><code>european_robin_weight</code></td><td><code>12</code></td><td>0 .. 1000</td><td>Spawn weight of european robin (0 = never)</td></tr>
+<tr><td><code>eastern_bluebird_weight</code></td><td><code>10</code></td><td>0 .. 1000</td><td>Spawn weight of eastern bluebird (0 = never)</td></tr>
+<tr><td><code>northern_cardinal_weight</code></td><td><code>12</code></td><td>0 .. 1000</td><td>Spawn weight of northern cardinal (0 = never)</td></tr>
+<tr><td><code>blue_jay_weight</code></td><td><code>10</code></td><td>0 .. 1000</td><td>Spawn weight of blue jay (0 = never)</td></tr>
+<tr><td><code>american_goldfinch_weight</code></td><td><code>14</code></td><td>0 .. 1000</td><td>Spawn weight of american goldfinch (0 = never)</td></tr>
+<tr><td><code>black_capped_chickadee_weight</code></td><td><code>14</code></td><td>0 .. 1000</td><td>Spawn weight of black capped chickadee (0 = never)</td></tr>
+<tr><td><code>house_sparrow_weight</code></td><td><code>20</code></td><td>0 .. 1000</td><td>Spawn weight of house sparrow (0 = never)</td></tr>
+<tr><td><code>house_finch_weight</code></td><td><code>12</code></td><td>0 .. 1000</td><td>Spawn weight of house finch (0 = never)</td></tr>
+<tr><td><code>great_tit_weight</code></td><td><code>12</code></td><td>0 .. 1000</td><td>Spawn weight of great tit (0 = never)</td></tr>
+<tr><td><code>yellow_warbler_weight</code></td><td><code>8</code></td><td>0 .. 1000</td><td>Spawn weight of yellow warbler (0 = never)</td></tr>
+<tr><td><code>house_wren_weight</code></td><td><code>8</code></td><td>0 .. 1000</td><td>Spawn weight of house wren (0 = never)</td></tr>
+<tr><td><code>common_nightingale_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of common nightingale (0 = never)</td></tr>
+<tr><td><code>wood_thrush_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of wood thrush (0 = never)</td></tr>
+<tr><td><code>eurasian_blackbird_weight</code></td><td><code>12</code></td><td>0 .. 1000</td><td>Spawn weight of eurasian blackbird (0 = never)</td></tr>
+<tr><td><code>barn_swallow_weight</code></td><td><code>10</code></td><td>0 .. 1000</td><td>Spawn weight of barn swallow (0 = never)</td></tr>
+<tr><td><code>ruby_throated_hummingbird_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of ruby throated hummingbird (0 = never)</td></tr>
+<tr><td><code>downy_woodpecker_weight</code></td><td><code>8</code></td><td>0 .. 1000</td><td>Spawn weight of downy woodpecker (0 = never)</td></tr>
+<tr><td><code>european_goldfinch_weight</code></td><td><code>8</code></td><td>0 .. 1000</td><td>Spawn weight of european goldfinch (0 = never)</td></tr>
+<tr><td><code>blue_tit_weight</code></td><td><code>10</code></td><td>0 .. 1000</td><td>Spawn weight of blue tit (0 = never)</td></tr>
+<tr><td><code>song_sparrow_weight</code></td><td><code>10</code></td><td>0 .. 1000</td><td>Spawn weight of song sparrow (0 = never)</td></tr>
+<tr><td><code>carolina_wren_weight</code></td><td><code>7</code></td><td>0 .. 1000</td><td>Spawn weight of carolina wren (0 = never)</td></tr>
+<tr><td><code>cedar_waxwing_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of cedar waxwing (0 = never)</td></tr>
+<tr><td><code>scarlet_tanager_weight</code></td><td><code>5</code></td><td>0 .. 1000</td><td>Spawn weight of scarlet tanager (0 = never)</td></tr>
+<tr><td><code>baltimore_oriole_weight</code></td><td><code>5</code></td><td>0 .. 1000</td><td>Spawn weight of baltimore oriole (0 = never)</td></tr>
+<tr><td><code>indigo_bunting_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of indigo bunting (0 = never)</td></tr>
+<tr><td><code>northern_mockingbird_weight</code></td><td><code>5</code></td><td>0 .. 1000</td><td>Spawn weight of northern mockingbird (0 = never)</td></tr>
+<tr><td><code>annas_hummingbird_weight</code></td><td><code>5</code></td><td>0 .. 1000</td><td>Spawn weight of annas hummingbird (0 = never)</td></tr>
+<tr><td><code>pileated_woodpecker_weight</code></td><td><code>4</code></td><td>0 .. 1000</td><td>Spawn weight of pileated woodpecker (0 = never)</td></tr>
+<tr><td><code>barn_owl_weight</code></td><td><code>5</code></td><td>0 .. 1000</td><td>Spawn weight of barn owl (0 = never)</td></tr>
+<tr><td><code>great_horned_owl_weight</code></td><td><code>4</code></td><td>0 .. 1000</td><td>Spawn weight of great horned owl (0 = never)</td></tr>
+<tr><td><code>american_crow_weight</code></td><td><code>8</code></td><td>0 .. 1000</td><td>Spawn weight of american crow (0 = never)</td></tr>
+<tr><td><code>rock_pigeon_weight</code></td><td><code>8</code></td><td>0 .. 1000</td><td>Spawn weight of rock pigeon (0 = never)</td></tr>
+<tr><td><code>mourning_dove_weight</code></td><td><code>8</code></td><td>0 .. 1000</td><td>Spawn weight of mourning dove (0 = never)</td></tr>
+<tr><td><code>mallard_weight</code></td><td><code>10</code></td><td>0 .. 1000</td><td>Spawn weight of mallard (0 = never)</td></tr>
+<tr><td><code>great_blue_heron_weight</code></td><td><code>4</code></td><td>0 .. 1000</td><td>Spawn weight of great blue heron (0 = never)</td></tr>
+<tr><td><code>belted_kingfisher_weight</code></td><td><code>5</code></td><td>0 .. 1000</td><td>Spawn weight of belted kingfisher (0 = never)</td></tr>
+<tr><td><code>herring_gull_weight</code></td><td><code>8</code></td><td>0 .. 1000</td><td>Spawn weight of herring gull (0 = never)</td></tr>
+<tr><td><code>white_throated_sparrow_weight</code></td><td><code>8</code></td><td>0 .. 1000</td><td>Spawn weight of white throated sparrow (0 = never)</td></tr>
+<tr><td><code>purple_finch_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of purple finch (0 = never)</td></tr>
+<tr><td><code>zebra_finch_weight</code></td><td><code>8</code></td><td>0 .. 1000</td><td>Spawn weight of zebra finch (0 = never)</td></tr>
+<tr><td><code>yellow_rumped_warbler_weight</code></td><td><code>7</code></td><td>0 .. 1000</td><td>Spawn weight of yellow rumped warbler (0 = never)</td></tr>
+<tr><td><code>eastern_meadowlark_weight</code></td><td><code>8</code></td><td>0 .. 1000</td><td>Spawn weight of eastern meadowlark (0 = never)</td></tr>
+<tr><td><code>snow_bunting_weight</code></td><td><code>8</code></td><td>0 .. 1000</td><td>Spawn weight of snow bunting (0 = never)</td></tr>
+<tr><td><code>great_spotted_woodpecker_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of great spotted woodpecker (0 = never)</td></tr>
+<tr><td><code>snowy_owl_weight</code></td><td><code>4</code></td><td>0 .. 1000</td><td>Spawn weight of snowy owl (0 = never)</td></tr>
+<tr><td><code>eastern_screech_owl_weight</code></td><td><code>5</code></td><td>0 .. 1000</td><td>Spawn weight of eastern screech owl (0 = never)</td></tr>
+<tr><td><code>bald_eagle_weight</code></td><td><code>3</code></td><td>0 .. 1000</td><td>Spawn weight of bald eagle (0 = never)</td></tr>
+<tr><td><code>red_tailed_hawk_weight</code></td><td><code>5</code></td><td>0 .. 1000</td><td>Spawn weight of red tailed hawk (0 = never)</td></tr>
+<tr><td><code>osprey_weight</code></td><td><code>4</code></td><td>0 .. 1000</td><td>Spawn weight of osprey (0 = never)</td></tr>
+<tr><td><code>common_raven_weight</code></td><td><code>5</code></td><td>0 .. 1000</td><td>Spawn weight of common raven (0 = never)</td></tr>
+<tr><td><code>canada_goose_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of canada goose (0 = never)</td></tr>
+<tr><td><code>mute_swan_weight</code></td><td><code>4</code></td><td>0 .. 1000</td><td>Spawn weight of mute swan (0 = never)</td></tr>
+<tr><td><code>brown_pelican_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of brown pelican (0 = never)</td></tr>
+<tr><td><code>atlantic_puffin_weight</code></td><td><code>7</code></td><td>0 .. 1000</td><td>Spawn weight of atlantic puffin (0 = never)</td></tr>
+<tr><td><code>great_cormorant_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of great cormorant (0 = never)</td></tr>
+<tr><td><code>budgerigar_weight</code></td><td><code>10</code></td><td>0 .. 1000</td><td>Spawn weight of budgerigar (0 = never)</td></tr>
+<tr><td><code>wild_turkey_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of wild turkey (0 = never)</td></tr>
+<tr><td><code>blackburnian_warbler_weight</code></td><td><code>4</code></td><td>0 .. 1000</td><td>Spawn weight of blackburnian warbler (0 = never)</td></tr>
+<tr><td><code>painted_bunting_weight</code></td><td><code>3</code></td><td>0 .. 1000</td><td>Spawn weight of painted bunting (0 = never)</td></tr>
+<tr><td><code>purple_martin_weight</code></td><td><code>7</code></td><td>0 .. 1000</td><td>Spawn weight of purple martin (0 = never)</td></tr>
+<tr><td><code>rufous_hummingbird_weight</code></td><td><code>4</code></td><td>0 .. 1000</td><td>Spawn weight of rufous hummingbird (0 = never)</td></tr>
+<tr><td><code>peregrine_falcon_weight</code></td><td><code>3</code></td><td>0 .. 1000</td><td>Spawn weight of peregrine falcon (0 = never)</td></tr>
+<tr><td><code>american_kestrel_weight</code></td><td><code>5</code></td><td>0 .. 1000</td><td>Spawn weight of american kestrel (0 = never)</td></tr>
+<tr><td><code>eurasian_magpie_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of eurasian magpie (0 = never)</td></tr>
+<tr><td><code>flamingo_weight</code></td><td><code>5</code></td><td>0 .. 1000</td><td>Spawn weight of flamingo (0 = never)</td></tr>
+<tr><td><code>sulphur_crested_cockatoo_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of sulphur crested cockatoo (0 = never)</td></tr>
+<tr><td><code>toco_toucan_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of toco toucan (0 = never)</td></tr>
+<tr><td><code>resplendent_quetzal_weight</code></td><td><code>2</code></td><td>0 .. 1000</td><td>Spawn weight of resplendent quetzal (0 = never)</td></tr>
+<tr><td><code>ring_necked_pheasant_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of ring necked pheasant (0 = never)</td></tr>
+<tr><td><code>california_quail_weight</code></td><td><code>7</code></td><td>0 .. 1000</td><td>Spawn weight of california quail (0 = never)</td></tr>
+</tbody></table></div>
+<h2 id="client-sound">[client: sound]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>birdVolumePercent</code></td><td><code>100</code></td><td>0 .. 100</td><td>birdsong-client.toml, section [sound]: volume of wild bird songs and calls. 0 = silent.</td></tr>
+<tr><td><code>maxBirdVoices</code></td><td><code>6</code></td><td>1 .. 16</td><td>birdsong-client.toml, section [sound]: most bird songs that start within three seconds.</td></tr>
+</tbody></table></div>
+<h2 id="sample">Default file</h2><pre class="code"><code># birdsong-server.toml
+
+[spawning]
+	#Most wild birds within 96 blocks of a player.
+	wildBirdsNearPlayer = 24
+	#Most wild birds on the whole server.
+	wildBirdsOnServer = 80
+	#Ticks between spawn attempts per player.
+	spawnIntervalTicks = 40
+
+[feeders]
+	#Ticks between visit checks of a feeder or bird bath.
+	checkIntervalTicks = 600
+	#Chance of a visit per check (x1.5 near a bath, x0.5 near a cat).
+	visitChancePercent = 25
+	#Most birds visiting one feeder at once.
+	maxVisitors = 4
+	#Chance a bathing bird leaves a plume.
+	bathFeatherChancePercent = 5
+
+[seasons]
+	#0 = follow Serene Seasons (if installed), 1 spring, 2 summer, 3 autumn, 4 winter.
+	forceSeason = 0
+
+[nesting]
+	#1 = birds build nests and use birdhouses.
+	enabled = 1
+	#Ticks between nesting attempts per player.
+	intervalTicks = 1200
+	#Chance an attempt starts a clutch.
+	chancePercent = 25
+	#Most clutches within 48 blocks.
+	maxNestsNearPlayer = 4
+	#Ticks until eggs hatch (loaded chunks only).
+	incubationTicks = 48000
+	#Ticks until chicks leave the nest.
+	fledgingTicks = 48000
+	#Ticks until a fledgling is an adult.
+	growUpTicks = 24000
+
+[crops]
+	#1 = seed and fruit eaters may set a crop back one stage (needs mobGriefing).
+	birdsEatCrops = 1
+	#Chance an idle bird looks for a crop.
+	chancePercent = 4
+	#Most bites in one chunk per game day.
+	maxBitesPerChunkPerDay = 8
+
+[water]
+	#1 = herons, kingfishers and gulls catch small fish and dive on bait balls.
+	birdsHuntFish = 1
+	#Ticks after a catch until a bird is hungry again.
+	huntCooldownTicks = 2400
+
+[night]
+	#Most owls and night singers within 96 blocks of a player.
+	nightBirdsNearPlayer = 8
+
+[crows]
+	#1 = a crow you have fed five times brings a small gift once a day.
+	gifts = 1
+
+[pets]
+	#Chance one seed tames a budgerigar.
+	budgerigarTameChancePercent = 20
+	#Chance one seed tames a zebra finch.
+	zebraFinchTameChancePercent = 25
+	#Chance one seed tames a sulphur-crested cockatoo.
+	cockatooTameChancePercent = 15
+
+[falconry]
+	#Chance one piece of meat tames a young red-tailed hawk.
+	tameChancePercent = 10
+	#Rest after a successful hunt.
+	restTicks = 12000
+	#Chance a wild hawk that appears is still young.
+	youngHawkChancePercent = 15
+	#1 = hungry wild hawks take rabbits (never named or leashed ones).
+	wildHawksHuntRabbits = 1
+
+[rewards]
+	#Wait between two blasts of the bird call whistle.
+	whistleCooldownTicks = 600
+	#Ticks between two songs of the music box.
+	musicBoxSongGapTicks = 160
+	#1 = players who saw every bird get a title in chat and the player list.
+	ornithologistTitle = 1
+
+[autoFeeder]
+	#Blocks around the auto feeder in which feeders are refilled.
+	radius = 5
+
+[species]
+	#Spawn weight of american robin (0 = never)
+	american_robin_weight = 20
+	#Spawn weight of european robin (0 = never)
+	european_robin_weight = 12
+	#Spawn weight of eastern bluebird (0 = never)
+	eastern_bluebird_weight = 10
+	#Spawn weight of northern cardinal (0 = never)
+	northern_cardinal_weight = 12
+	#Spawn weight of blue jay (0 = never)
+	blue_jay_weight = 10
+	#Spawn weight of american goldfinch (0 = never)
+	american_goldfinch_weight = 14
+	#Spawn weight of black capped chickadee (0 = never)
+	black_capped_chickadee_weight = 14
+	#Spawn weight of house sparrow (0 = never)
+	house_sparrow_weight = 20
+	#Spawn weight of house finch (0 = never)
+	house_finch_weight = 12
+	#Spawn weight of great tit (0 = never)
+	great_tit_weight = 12
+	#Spawn weight of yellow warbler (0 = never)
+	yellow_warbler_weight = 8
+	#Spawn weight of house wren (0 = never)
+	house_wren_weight = 8
+	#Spawn weight of common nightingale (0 = never)
+	common_nightingale_weight = 6
+	#Spawn weight of wood thrush (0 = never)
+	wood_thrush_weight = 6
+	#Spawn weight of eurasian blackbird (0 = never)
+	eurasian_blackbird_weight = 12
+	#Spawn weight of barn swallow (0 = never)
+	barn_swallow_weight = 10
+	#Spawn weight of ruby throated hummingbird (0 = never)
+	ruby_throated_hummingbird_weight = 6
+	#Spawn weight of downy woodpecker (0 = never)
+	downy_woodpecker_weight = 8
+	#Spawn weight of european goldfinch (0 = never)
+	european_goldfinch_weight = 8
+	#Spawn weight of blue tit (0 = never)
+	blue_tit_weight = 10
+	#Spawn weight of song sparrow (0 = never)
+	song_sparrow_weight = 10
+	#Spawn weight of carolina wren (0 = never)
+	carolina_wren_weight = 7
+	#Spawn weight of cedar waxwing (0 = never)
+	cedar_waxwing_weight = 6
+	#Spawn weight of scarlet tanager (0 = never)
+	scarlet_tanager_weight = 5
+	#Spawn weight of baltimore oriole (0 = never)
+	baltimore_oriole_weight = 5
+	#Spawn weight of indigo bunting (0 = never)
+	indigo_bunting_weight = 6
+	#Spawn weight of northern mockingbird (0 = never)
+	northern_mockingbird_weight = 5
+	#Spawn weight of annas hummingbird (0 = never)
+	annas_hummingbird_weight = 5
+	#Spawn weight of pileated woodpecker (0 = never)
+	pileated_woodpecker_weight = 4
+	#Spawn weight of barn owl (0 = never)
+	barn_owl_weight = 5
+	#Spawn weight of great horned owl (0 = never)
+	great_horned_owl_weight = 4
+	#Spawn weight of american crow (0 = never)
+	american_crow_weight = 8
+	#Spawn weight of rock pigeon (0 = never)
+	rock_pigeon_weight = 8
+	#Spawn weight of mourning dove (0 = never)
+	mourning_dove_weight = 8
+	#Spawn weight of mallard (0 = never)
+	mallard_weight = 10
+	#Spawn weight of great blue heron (0 = never)
+	great_blue_heron_weight = 4
+	#Spawn weight of belted kingfisher (0 = never)
+	belted_kingfisher_weight = 5
+	#Spawn weight of herring gull (0 = never)
+	herring_gull_weight = 8
+	#Spawn weight of white throated sparrow (0 = never)
+	white_throated_sparrow_weight = 8
+	#Spawn weight of purple finch (0 = never)
+	purple_finch_weight = 6
+	#Spawn weight of zebra finch (0 = never)
+	zebra_finch_weight = 8
+	#Spawn weight of yellow rumped warbler (0 = never)
+	yellow_rumped_warbler_weight = 7
+	#Spawn weight of eastern meadowlark (0 = never)
+	eastern_meadowlark_weight = 8
+	#Spawn weight of snow bunting (0 = never)
+	snow_bunting_weight = 8
+	#Spawn weight of great spotted woodpecker (0 = never)
+	great_spotted_woodpecker_weight = 6
+	#Spawn weight of snowy owl (0 = never)
+	snowy_owl_weight = 4
+	#Spawn weight of eastern screech owl (0 = never)
+	eastern_screech_owl_weight = 5
+	#Spawn weight of bald eagle (0 = never)
+	bald_eagle_weight = 3
+	#Spawn weight of red tailed hawk (0 = never)
+	red_tailed_hawk_weight = 5
+	#Spawn weight of osprey (0 = never)
+	osprey_weight = 4
+	#Spawn weight of common raven (0 = never)
+	common_raven_weight = 5
+	#Spawn weight of canada goose (0 = never)
+	canada_goose_weight = 6
+	#Spawn weight of mute swan (0 = never)
+	mute_swan_weight = 4
+	#Spawn weight of brown pelican (0 = never)
+	brown_pelican_weight = 6
+	#Spawn weight of atlantic puffin (0 = never)
+	atlantic_puffin_weight = 7
+	#Spawn weight of great cormorant (0 = never)
+	great_cormorant_weight = 6
+	#Spawn weight of budgerigar (0 = never)
+	budgerigar_weight = 10
+	#Spawn weight of wild turkey (0 = never)
+	wild_turkey_weight = 6
+	#Spawn weight of blackburnian warbler (0 = never)
+	blackburnian_warbler_weight = 4
+	#Spawn weight of painted bunting (0 = never)
+	painted_bunting_weight = 3
+	#Spawn weight of purple martin (0 = never)
+	purple_martin_weight = 7
+	#Spawn weight of rufous hummingbird (0 = never)
+	rufous_hummingbird_weight = 4
+	#Spawn weight of peregrine falcon (0 = never)
+	peregrine_falcon_weight = 3
+	#Spawn weight of american kestrel (0 = never)
+	american_kestrel_weight = 5
+	#Spawn weight of eurasian magpie (0 = never)
+	eurasian_magpie_weight = 6
+	#Spawn weight of flamingo (0 = never)
+	flamingo_weight = 5
+	#Spawn weight of sulphur crested cockatoo (0 = never)
+	sulphur_crested_cockatoo_weight = 6
+	#Spawn weight of toco toucan (0 = never)
+	toco_toucan_weight = 6
+	#Spawn weight of resplendent quetzal (0 = never)
+	resplendent_quetzal_weight = 2
+	#Spawn weight of ring necked pheasant (0 = never)
+	ring_necked_pheasant_weight = 6
+	#Spawn weight of california quail (0 = never)
+	california_quail_weight = 7
+
+[client: sound]
+	#birdsong-client.toml, section [sound]: volume of wild bird songs and calls. 0 = silent.
+	birdVolumePercent = 100
+	#birdsong-client.toml, section [sound]: most bird songs that start within three seconds.
+	maxBirdVoices = 6</code></pre>
+
+<footer>Hive Mods Wiki &middot; generated from the mod sources (Minecraft 26.1.2, NeoForge 26.1.2.130) &middot; numbers come from the code and config defaults &middot; <a href="../../about.html">about</a></footer></main></div></body></html>
