@@ -472,7 +472,7 @@
 <a href="../../bannerlord/giant-weapons.html" class="" style="padding-left:12px">Giant Weapons</a>
 <a href="../../bannerlord/bannerlord-install.html" class="" style="padding-left:12px">Install, FAQ &amp; builds</a>
 <a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
-<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#cables-tin">[cables.tin]</a><a class="l2" href="#cables-copper">[cables.copper]</a><a class="l2" href="#cables-aluminum">[cables.aluminum]</a><a class="l2" href="#cables-gold">[cables.gold]</a><a class="l2" href="#cables-insulated-copper">[cables.insulated_copper]</a><a class="l2" href="#cables-titanium">[cables.titanium]</a><a class="l2" href="#cables-superconductor">[cables.superconductor]</a><a class="l2" href="#cables-silver">[cables.silver]</a><a class="l2" href="#generators">[generators]</a><a class="l2" href="#batteries">[batteries]</a><a class="l2" href="#network">[network]</a><a class="l2" href="#overload">[overload]</a><a class="l2" href="#transformers">[transformers]</a><a class="l2" href="#redstone">[redstone]</a><a class="l2" href="#wireless-charger">[wireless_charger]</a><a class="l2" href="#power-cell">[power_cell]</a><a class="l2" href="#cells">[cells]</a><a class="l2" href="#energy-comparator">[energy_comparator]</a><a class="l2" href="#sample">Default file</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/voltworks/index.html">Voltworks</a> / Config reference</div>
+<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#cables-tin">[cables.tin]</a><a class="l2" href="#cables-copper">[cables.copper]</a><a class="l2" href="#cables-aluminum">[cables.aluminum]</a><a class="l2" href="#cables-gold">[cables.gold]</a><a class="l2" href="#cables-insulated-copper">[cables.insulated_copper]</a><a class="l2" href="#cables-titanium">[cables.titanium]</a><a class="l2" href="#cables-superconductor">[cables.superconductor]</a><a class="l2" href="#cables-silver">[cables.silver]</a><a class="l2" href="#generators">[generators]</a><a class="l2" href="#batteries">[batteries]</a><a class="l2" href="#network">[network]</a><a class="l2" href="#overload">[overload]</a><a class="l2" href="#transformers">[transformers]</a><a class="l2" href="#redstone">[redstone]</a><a class="l2" href="#wireless-charger">[wireless_charger]</a><a class="l2" href="#power-cell">[power_cell]</a><a class="l2" href="#cells">[cells]</a><a class="l2" href="#drill">[drill]</a><a class="l2" href="#energy-comparator">[energy_comparator]</a><a class="l2" href="#sample">Default file</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/voltworks/index.html">Voltworks</a> / Config reference</div>
 <h1>Voltworks - config reference</h1>
 <p>Common config: <code>config/voltworks-common.toml</code> (created on first launch; edit with the game closed, or reload with the config screen). Values come from the mod's <code>ModConfigSpec</code>; the defaults and ranges below are read from the source.</p>
 <h2 id="cables-tin">[cables.tin]</h2>
@@ -630,6 +630,13 @@
 <tr><td><code>core_capacity</code></td><td><code>20000000</code></td><td>1000 .. 200000000</td><td></td></tr>
 <tr><td><code>core_io</code></td><td><code>20000</code></td><td>1 .. 100000000</td><td></td></tr>
 <tr><td><code>harness_rate</code></td><td><code>500</code></td><td>1 .. 100000</td><td>FE/t a Cell Harness gives to your items</td></tr>
+</tbody></table></div>
+<h2 id="drill">[drill]</h2><p>Electric Drill (0.7.0).</p>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>capacity</code></td><td><code>200000</code></td><td>1000 .. 100000000</td><td>FE it holds</td></tr>
+<tr><td><code>charge_rate</code></td><td><code>2000</code></td><td>1 .. 100000000</td><td>FE/t a charger can put in</td></tr>
+<tr><td><code>fe_per_block</code></td><td><code>100</code></td><td>0 .. 1000000</td><td>FE per block dug</td></tr>
+<tr><td><code>mining_speed</code></td><td><code>10.0</code></td><td>2.0 .. 100.0</td><td>Mining speed while charged (iron 6, diamond 8, netherite 9)</td></tr>
 </tbody></table></div>
 <h2 id="energy-comparator">[energy_comparator]</h2><p>Energy comparator.</p>
 <div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
@@ -831,6 +838,16 @@
 	core_io = 20000
 	#FE/t a Cell Harness gives to your items
 	harness_rate = 500
+
+[drill]
+	#FE it holds
+	capacity = 200000
+	#FE/t a charger can put in
+	charge_rate = 2000
+	#FE per block dug
+	fe_per_block = 100
+	#Mining speed while charged (iron 6, diamond 8, netherite 9)
+	mining_speed = 10.0
 
 [energy_comparator]
 	#Ticks between two readings
