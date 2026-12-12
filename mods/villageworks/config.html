@@ -472,8 +472,314 @@
 <a href="../../bannerlord/giant-weapons.html" class="" style="padding-left:12px">Giant Weapons</a>
 <a href="../../bannerlord/bannerlord-install.html" class="" style="padding-left:12px">Install, FAQ &amp; builds</a>
 <a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
-<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/villageworks/index.html">Villageworks</a> / Config reference</div>
+<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#ai">[ai]</a><a class="l2" href="#village">[village]</a><a class="l2" href="#jobs">[jobs]</a><a class="l2" href="#defence">[defence]</a><a class="l2" href="#relations">[relations]</a><a class="l2" href="#quests">[quests]</a><a class="l2" href="#expeditions">[expeditions]</a><a class="l2" href="#sample">Default file</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/villageworks/index.html">Villageworks</a> / Config reference</div>
 <h1>Villageworks - config reference</h1>
-<p><b>Villageworks has no config file.</b> Everything is tuned with datapack recipes and the numbers are fixed in the code (see the machine pages). To change what the machines accept or produce, add or override recipes:</p>
-<p>Place your own JSON in <code>data/&lt;yournamespace&gt;/recipe/</code> of a datapack (or a KubeJS/CraftTweaker-like tool that can add custom recipe types). A crushing recipe may add <code>"byproduct"</code> and <code>"byproduct_chance"</code>.</p>
+<p>See the mod README for its config file. Values come from the mod's <code>ModConfigSpec</code>; the defaults and ranges below are read from the source.</p>
+<h2 id="ai">[ai]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>ai_budget_micros</code></td><td><code>2000</code></td><td>200 .. 20000</td><td>Time all villages may use per server tick (microseconds)</td></tr>
+<tr><td><code>settler_think_ticks</code></td><td><code>10</code></td><td>1 .. 200</td><td>Ticks between a settler's decisions</td></tr>
+<tr><td><code>max_path_requests_per_tick</code></td><td><code>8</code></td><td>1 .. 64</td><td>New path computations per tick, server-wide</td></tr>
+<tr><td><code>max_block_changes_per_tick</code></td><td><code>64</code></td><td>1 .. 1024</td><td>Blocks all settlers together place or remove per tick</td></tr>
+<tr><td><code>village_upkeep_ticks</code></td><td><code>100</code></td><td>10 .. 6000</td><td>Ticks between a village's census and order checks</td></tr>
+</tbody></table></div>
+<h2 id="village">[village]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>village_spacing</code></td><td><code>64</code></td><td>32 .. 512</td><td>A new Town Charter must be this far from other town halls</td></tr>
+<tr><td><code>max_villages_per_mayor</code></td><td><code>8</code></td><td>1 .. 100</td><td>Villages one player can found</td></tr>
+<tr><td><code>max_population_per_village</code></td><td><code>60</code></td><td>4 .. 200</td><td>Settler cap per village</td></tr>
+<tr><td><code>max_settlers_per_server</code></td><td><code>300</code></td><td>10 .. 5000</td><td>Settler cap for the whole server</td></tr>
+<tr><td><code>founding_settlers</code></td><td><code>2</code></td><td>0 .. 16</td><td>Settlers a village may hire before it has beds and food</td></tr>
+<tr><td><code>food_points_per_settler_per_day</code></td><td><code>4</code></td><td>0 .. 40</td><td>Food (nutrition) a settler eats per day; 0 = no food need</td></tr>
+<tr><td><code>territory_radius_level1</code></td><td><code>48</code></td><td>16 .. 256</td><td>Village territory radius at Town Hall level 1</td></tr>
+<tr><td><code>territory_radius_per_level</code></td><td><code>16</code></td><td>0 .. 64</td><td>Extra radius per further Town Hall level</td></tr>
+<tr><td><code>population_cap_town_hall1</code></td><td><code>8</code></td><td>1 .. 200</td><td>Population cap of a level 1 Town Hall</td></tr>
+<tr><td><code>population_cap_town_hall2</code></td><td><code>16</code></td><td>1 .. 200</td><td>Population cap of a level 2 Town Hall</td></tr>
+<tr><td><code>population_cap_town_hall3</code></td><td><code>28</code></td><td>1 .. 200</td><td>Population cap of a level 3 Town Hall</td></tr>
+<tr><td><code>town_hall3_required_population</code></td><td><code>12</code></td><td>0 .. 200</td><td>Settlers needed before the Town Hall can be upgraded to level 3</td></tr>
+<tr><td><code>planner_interval_ticks</code></td><td><code>600</code></td><td>100 .. 6000</td><td>Ticks between a village's planning passes</td></tr>
+<tr><td><code>planner_auto_upgrade</code></td><td><code>true</code></td><td>true / false</td><td>The village orders upgrades itself when the stores hold every material</td></tr>
+<tr><td><code>catch_up_max_days</code></td><td><code>3</code></td><td>0 .. 30</td><td>In-game days of work and meals a village makes up after being unloaded</td></tr>
+<tr><td><code>town_hall2_required_population</code></td><td><code>6</code></td><td>0 .. 200</td><td>Settlers needed before the Town Hall can be upgraded to level 2</td></tr>
+<tr><td><code>max_open_build_orders</code></td><td><code>2</code></td><td>1 .. 16</td><td>Build orders a village works on at once</td></tr>
+<tr><td><code>auto_hire</code></td><td><code>true</code></td><td>true / false</td><td>Hire unemployed villagers inside the territory when there is room (the Settler Contract always works)</td></tr>
+</tbody></table></div>
+<h2 id="jobs">[jobs]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>builder_ticks_per_block_skill0</code></td><td><code>20</code></td><td>1 .. 200</td><td>Ticks per block for a new builder</td></tr>
+<tr><td><code>builder_ticks_per_block_skill100</code></td><td><code>8</code></td><td>1 .. 200</td><td>Ticks per block for a master builder</td></tr>
+<tr><td><code>builder_carry_stacks</code></td><td><code>4</code></td><td>1 .. 8</td><td>Kinds of material a builder carries per trip, times the Builder Yard level</td></tr>
+<tr><td><code>courier_carry_stacks</code></td><td><code>1</code></td><td>1 .. 8</td><td>Stacks a courier carries per trip, times the Warehouse level</td></tr>
+<tr><td><code>farmer_ticks_per_action</code></td><td><code>20</code></td><td>2 .. 400</td><td>Ticks per field action (till, plant, harvest) of a new farmer; a master takes half</td></tr>
+<tr><td><code>woodcutter_ticks_per_log</code></td><td><code>30</code></td><td>1 .. 400</td><td>Ticks a new woodcutter needs per log of a tree; a master takes 40%</td></tr>
+<tr><td><code>woodcutter_radius_level1</code></td><td><code>16</code></td><td>4 .. 32</td><td>Forest radius of a level 1 Woodcutter Camp; +8 per level, at most 32</td></tr>
+<tr><td><code>miner_ticks_per_block</code></td><td><code>40</code></td><td>1 .. 400</td><td>Ticks per block for a new miner; a master takes 40%</td></tr>
+<tr><td><code>hunter_ticks_between_kills</code></td><td><code>2400</code></td><td>20 .. 24000</td><td>Ticks a hunter waits after a kill</td></tr>
+<tr><td><code>hunter_herd_minimum</code></td><td><code>2</code></td><td>2 .. 64</td><td>Animals of a kind the hunter always leaves alive</td></tr>
+<tr><td><code>smith_ticks_per_craft</code></td><td><code>200</code></td><td>2 .. 2400</td><td>Ticks per piece of work of a new smith; a master takes 40%</td></tr>
+<tr><td><code>miller_ticks_per_item</code></td><td><code>80</code></td><td>2 .. 2400</td><td>Ticks per loaf or flour of a new miller; a master takes 40%</td></tr>
+<tr><td><code>cook_ticks_per_meal</code></td><td><code>100</code></td><td>2 .. 2400</td><td>Ticks per meal of a new cook; a master takes 40%</td></tr>
+<tr><td><code>bare_hands_speed_percent</code></td><td><code>60</code></td><td>10 .. 100</td><td>Gatherers without a tool work at this speed</td></tr>
+<tr><td><code>tool_wear_per_action</code></td><td><code>1</code></td><td>0 .. 10</td><td>Durability a tool loses per piece of work; 0 = tools never wear</td></tr>
+<tr><td><code>happiness</code></td><td><code>true</code></td><td>true / false</td><td>Village happiness: work speed 80-120%; below 20 settlers leave</td></tr>
+</tbody></table></div>
+<h2 id="defence">[defence]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>guard_range</code></td><td><code>20</code></td><td>4 .. 64</td><td>A patrolling guard notices monsters this far away</td></tr>
+<tr><td><code>watchtower_range</code></td><td><code>40</code></td><td>4 .. 96</td><td>A watchtower guard notices monsters this far away</td></tr>
+<tr><td><code>guard_attack_ticks</code></td><td><code>20</code></td><td>5 .. 100</td><td>Ticks between a guard's sword blows</td></tr>
+<tr><td><code>guard_bow_ticks</code></td><td><code>40</code></td><td>10 .. 200</td><td>Ticks between an archer guard's arrows</td></tr>
+<tr><td><code>alarm_seconds</code></td><td><code>60</code></td><td>5 .. 600</td><td>How long a bell or an attack keeps the village on alarm</td></tr>
+<tr><td><code>alarm_civilians_shelter</code></td><td><code>true</code></td><td>true / false</td><td>Settlers who are not guards go home while the alarm sounds</td></tr>
+<tr><td><code>escort_max_guards</code></td><td><code>4</code></td><td>0 .. 16</td><td>Guards that can escort one player</td></tr>
+<tr><td><code>escort_max_distance</code></td><td><code>512</code></td><td>32 .. 4096</td><td>An escort turns back this far from its village centre</td></tr>
+</tbody></table></div>
+<h2 id="relations">[relations]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>shareRelationsWithTeam</code></td><td><code>true</code></td><td>true / false</td><td>An FTB Teams party shares one score per settlement</td></tr>
+<tr><td><code>price_wary_percent</code></td><td><code>20</code></td><td>0 .. 200</td><td>How much dearer trades are when a settlement is wary of you</td></tr>
+<tr><td><code>price_friendly_percent</code></td><td><code>10</code></td><td>0 .. 50</td><td>Trade discount of a Friendly player</td></tr>
+<tr><td><code>price_honoured_percent</code></td><td><code>20</code></td><td>0 .. 50</td><td>Trade discount of an Honoured player</td></tr>
+<tr><td><code>price_revered_percent</code></td><td><code>30</code></td><td>0 .. 50</td><td>Trade discount of a Revered player</td></tr>
+<tr><td><code>price_discount_cap_percent</code></td><td><code>50</code></td><td>0 .. 90</td><td>Our discount and vanilla's together never go below this much off</td></tr>
+<tr><td><code>trade_gain_daily_cap</code></td><td><code>4</code></td><td>0 .. 100</td><td>Points trading (+0.2 each) can win per settlement per day</td></tr>
+<tr><td><code>presents_daily_cap</code></td><td><code>3</code></td><td>0 .. 100</td><td>Presents (+1 each) a settlement counts per day</td></tr>
+<tr><td><code>gift_chance_friendly_percent</code></td><td><code>5</code></td><td>0 .. 100</td><td>Chance per day of a present when Friendly</td></tr>
+<tr><td><code>gift_chance_honoured_percent</code></td><td><code>15</code></td><td>0 .. 100</td><td>Chance per day of a present when Honoured</td></tr>
+<tr><td><code>gift_chance_revered_percent</code></td><td><code>30</code></td><td>0 .. 100</td><td>Chance per day of a present when Revered</td></tr>
+<tr><td><code>gain_raid_defended</code></td><td><code>10</code></td><td>0 .. 100</td><td>Points for winning a raid at a settlement</td></tr>
+<tr><td><code>gain_zombie_cured</code></td><td><code>8</code></td><td>0 .. 100</td><td>Points for curing a zombie villager</td></tr>
+<tr><td><code>loss_villager_hit</code></td><td><code>5</code></td><td>0 .. 200</td><td>Points lost for hitting a villager or settler</td></tr>
+<tr><td><code>loss_villager_killed</code></td><td><code>40</code></td><td>0 .. 200</td><td>Points lost for killing a villager or settler</td></tr>
+<tr><td><code>loss_golem_killed</code></td><td><code>15</code></td><td>0 .. 200</td><td>Points lost for killing an iron golem of the settlement</td></tr>
+<tr><td><code>broken_blocks_per_point</code></td><td><code>10</code></td><td>1 .. 1000</td><td>Village building blocks a stranger breaks per point lost</td></tr>
+<tr><td><code>golems_attack_below_minus</code></td><td><code>80</code></td><td>50 .. 101</td><td>Golems attack at or below minus this score (101 = never)</td></tr>
+</tbody></table></div>
+<h2 id="quests">[quests]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>maxActiveQuests</code></td><td><code>5</code></td><td>1 .. 20</td><td>Quests a player can have at once</td></tr>
+<tr><td><code>max_offers_per_settlement</code></td><td><code>8</code></td><td>1 .. 20</td><td>Offers per settlement (2 + population/10, at most this)</td></tr>
+<tr><td><code>offer_refresh_days</code></td><td><code>2</code></td><td>1 .. 30</td><td>In-game days between new offers</td></tr>
+<tr><td><code>hunt_radius</code></td><td><code>128</code></td><td>32 .. 512</td><td>Kills this close to the settlement centre count for hunt quests</td></tr>
+</tbody></table></div>
+<h2 id="expeditions">[expeditions]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>expeditionsEnabled</code></td><td><code>true</code></td><td>true / false</td><td>Explorer Lodges can send virtual expeditions</td></tr>
+<tr><td><code>expedition_auto</code></td><td><code>true</code></td><td>true / false</td><td>A village waiting for materials sends a short expedition by itself</td></tr>
+<tr><td><code>short_radius</code></td><td><code>500</code></td><td>64 .. 20000</td><td>How far a short expedition goes (blocks)</td></tr>
+<tr><td><code>medium_radius</code></td><td><code>1500</code></td><td>64 .. 20000</td><td>How far a medium expedition goes (blocks)</td></tr>
+<tr><td><code>long_radius</code></td><td><code>4000</code></td><td>64 .. 20000</td><td>How far a long expedition goes (blocks)</td></tr>
+<tr><td><code>short_days</code></td><td><code>1</code></td><td>1 .. 30</td><td>In-game days of a short expedition</td></tr>
+<tr><td><code>medium_days</code></td><td><code>3</code></td><td>1 .. 30</td><td>In-game days of a medium expedition</td></tr>
+<tr><td><code>long_days</code></td><td><code>7</code></td><td>1 .. 30</td><td>In-game days of a long expedition</td></tr>
+<tr><td><code>expedition_death_short_percent</code></td><td><code>2</code></td><td>0 .. 100</td><td>Base death chance per member per day, short</td></tr>
+<tr><td><code>expedition_death_medium_percent</code></td><td><code>4</code></td><td>0 .. 100</td><td>Base death chance per member per day, medium</td></tr>
+<tr><td><code>expedition_death_long_percent</code></td><td><code>6</code></td><td>0 .. 100</td><td>Base death chance per member per day, long</td></tr>
+<tr><td><code>permanentDeath</code></td><td><code>true</code></td><td>true / false</td><td>Explorers who die on the road are gone (false: they come home without their gear)</td></tr>
+<tr><td><code>expedition_day_ticks</code></td><td><code>24000</code></td><td>20 .. 240000</td><td>Ticks one day of travel takes</td></tr>
+<tr><td><code>expedition_walk_ticks</code></td><td><code>1200</code></td><td>20 .. 12000</td><td>Longest walk to the territory edge before the party is taken as gone</td></tr>
+<tr><td><code>expedition_food_per_member_day</code></td><td><code>4</code></td><td>0 .. 40</td><td>Food points taken from the stores per member per day</td></tr>
+<tr><td><code>expedition_torches_per_member_day</code></td><td><code>2</code></td><td>0 .. 64</td><td>Torches taken from the stores per member per day</td></tr>
+<tr><td><code>expedition_loot_rolls_per_explorer_day</code></td><td><code>3</code></td><td>0 .. 20</td><td>Finds per explorer per day of travel</td></tr>
+<tr><td><code>expedition_needed_percent</code></td><td><code>25</code></td><td>0 .. 100</td><td>Chance that a find is something the open build orders miss</td></tr>
+<tr><td><code>expedition_escort_max</code></td><td><code>2</code></td><td>0 .. 8</td><td>Guards that go with a party (one always stays at home)</td></tr>
+<tr><td><code>expedition_lost_camp_percent</code></td><td><code>25</code></td><td>0 .. 100</td><td>Chance that a lost party leaves a camp whose gear the next party brings home</td></tr>
+<tr><td><code>expeditionLocateUngenerated</code></td><td><code>false</code></td><td>true / false</td><td>Let discoveries look past generated chunks (costs worldgen time)</td></tr>
+</tbody></table></div>
+<h2 id="sample">Default file</h2><pre class="code"><code># None
+
+[ai]
+	#Time all villages may use per server tick (microseconds)
+	ai_budget_micros = 2000
+	#Ticks between a settler's decisions
+	settler_think_ticks = 10
+	#New path computations per tick, server-wide
+	max_path_requests_per_tick = 8
+	#Blocks all settlers together place or remove per tick
+	max_block_changes_per_tick = 64
+	#Ticks between a village's census and order checks
+	village_upkeep_ticks = 100
+
+[village]
+	#A new Town Charter must be this far from other town halls
+	village_spacing = 64
+	#Villages one player can found
+	max_villages_per_mayor = 8
+	#Settler cap per village
+	max_population_per_village = 60
+	#Settler cap for the whole server
+	max_settlers_per_server = 300
+	#Settlers a village may hire before it has beds and food
+	founding_settlers = 2
+	#Food (nutrition) a settler eats per day; 0 = no food need
+	food_points_per_settler_per_day = 4
+	#Village territory radius at Town Hall level 1
+	territory_radius_level1 = 48
+	#Extra radius per further Town Hall level
+	territory_radius_per_level = 16
+	#Population cap of a level 1 Town Hall
+	population_cap_town_hall1 = 8
+	#Population cap of a level 2 Town Hall
+	population_cap_town_hall2 = 16
+	#Population cap of a level 3 Town Hall
+	population_cap_town_hall3 = 28
+	#Settlers needed before the Town Hall can be upgraded to level 3
+	town_hall3_required_population = 12
+	#Ticks between a village's planning passes
+	planner_interval_ticks = 600
+	#The village orders upgrades itself when the stores hold every material
+	planner_auto_upgrade = true
+	#In-game days of work and meals a village makes up after being unloaded
+	catch_up_max_days = 3
+	#Settlers needed before the Town Hall can be upgraded to level 2
+	town_hall2_required_population = 6
+	#Build orders a village works on at once
+	max_open_build_orders = 2
+	#Hire unemployed villagers inside the territory when there is room (the Settler Contract always works)
+	auto_hire = true
+
+[jobs]
+	#Ticks per block for a new builder
+	builder_ticks_per_block_skill0 = 20
+	#Ticks per block for a master builder
+	builder_ticks_per_block_skill100 = 8
+	#Kinds of material a builder carries per trip, times the Builder Yard level
+	builder_carry_stacks = 4
+	#Stacks a courier carries per trip, times the Warehouse level
+	courier_carry_stacks = 1
+	#Ticks per field action (till, plant, harvest) of a new farmer; a master takes half
+	farmer_ticks_per_action = 20
+	#Ticks a new woodcutter needs per log of a tree; a master takes 40%
+	woodcutter_ticks_per_log = 30
+	#Forest radius of a level 1 Woodcutter Camp; +8 per level, at most 32
+	woodcutter_radius_level1 = 16
+	#Ticks per block for a new miner; a master takes 40%
+	miner_ticks_per_block = 40
+	#Ticks a hunter waits after a kill
+	hunter_ticks_between_kills = 2400
+	#Animals of a kind the hunter always leaves alive
+	hunter_herd_minimum = 2
+	#Ticks per piece of work of a new smith; a master takes 40%
+	smith_ticks_per_craft = 200
+	#Ticks per loaf or flour of a new miller; a master takes 40%
+	miller_ticks_per_item = 80
+	#Ticks per meal of a new cook; a master takes 40%
+	cook_ticks_per_meal = 100
+	#Gatherers without a tool work at this speed
+	bare_hands_speed_percent = 60
+	#Durability a tool loses per piece of work; 0 = tools never wear
+	tool_wear_per_action = 1
+	#Village happiness: work speed 80-120%; below 20 settlers leave
+	happiness = true
+
+[defence]
+	#A patrolling guard notices monsters this far away
+	guard_range = 20
+	#A watchtower guard notices monsters this far away
+	watchtower_range = 40
+	#Ticks between a guard's sword blows
+	guard_attack_ticks = 20
+	#Ticks between an archer guard's arrows
+	guard_bow_ticks = 40
+	#How long a bell or an attack keeps the village on alarm
+	alarm_seconds = 60
+	#Settlers who are not guards go home while the alarm sounds
+	alarm_civilians_shelter = true
+	#Guards that can escort one player
+	escort_max_guards = 4
+	#An escort turns back this far from its village centre
+	escort_max_distance = 512
+
+[relations]
+	#An FTB Teams party shares one score per settlement
+	shareRelationsWithTeam = true
+	#How much dearer trades are when a settlement is wary of you
+	price_wary_percent = 20
+	#Trade discount of a Friendly player
+	price_friendly_percent = 10
+	#Trade discount of an Honoured player
+	price_honoured_percent = 20
+	#Trade discount of a Revered player
+	price_revered_percent = 30
+	#Our discount and vanilla's together never go below this much off
+	price_discount_cap_percent = 50
+	#Points trading (+0.2 each) can win per settlement per day
+	trade_gain_daily_cap = 4
+	#Presents (+1 each) a settlement counts per day
+	presents_daily_cap = 3
+	#Chance per day of a present when Friendly
+	gift_chance_friendly_percent = 5
+	#Chance per day of a present when Honoured
+	gift_chance_honoured_percent = 15
+	#Chance per day of a present when Revered
+	gift_chance_revered_percent = 30
+	#Points for winning a raid at a settlement
+	gain_raid_defended = 10
+	#Points for curing a zombie villager
+	gain_zombie_cured = 8
+	#Points lost for hitting a villager or settler
+	loss_villager_hit = 5
+	#Points lost for killing a villager or settler
+	loss_villager_killed = 40
+	#Points lost for killing an iron golem of the settlement
+	loss_golem_killed = 15
+	#Village building blocks a stranger breaks per point lost
+	broken_blocks_per_point = 10
+	#Golems attack at or below minus this score (101 = never)
+	golems_attack_below_minus = 80
+
+[quests]
+	#Quests a player can have at once
+	maxActiveQuests = 5
+	#Offers per settlement (2 + population/10, at most this)
+	max_offers_per_settlement = 8
+	#In-game days between new offers
+	offer_refresh_days = 2
+	#Kills this close to the settlement centre count for hunt quests
+	hunt_radius = 128
+
+[expeditions]
+	#Explorer Lodges can send virtual expeditions
+	expeditionsEnabled = true
+	#A village waiting for materials sends a short expedition by itself
+	expedition_auto = true
+	#How far a short expedition goes (blocks)
+	short_radius = 500
+	#How far a medium expedition goes (blocks)
+	medium_radius = 1500
+	#How far a long expedition goes (blocks)
+	long_radius = 4000
+	#In-game days of a short expedition
+	short_days = 1
+	#In-game days of a medium expedition
+	medium_days = 3
+	#In-game days of a long expedition
+	long_days = 7
+	#Base death chance per member per day, short
+	expedition_death_short_percent = 2
+	#Base death chance per member per day, medium
+	expedition_death_medium_percent = 4
+	#Base death chance per member per day, long
+	expedition_death_long_percent = 6
+	#Explorers who die on the road are gone (false: they come home without their gear)
+	permanentDeath = true
+	#Ticks one day of travel takes
+	expedition_day_ticks = 24000
+	#Longest walk to the territory edge before the party is taken as gone
+	expedition_walk_ticks = 1200
+	#Food points taken from the stores per member per day
+	expedition_food_per_member_day = 4
+	#Torches taken from the stores per member per day
+	expedition_torches_per_member_day = 2
+	#Finds per explorer per day of travel
+	expedition_loot_rolls_per_explorer_day = 3
+	#Chance that a find is something the open build orders miss
+	expedition_needed_percent = 25
+	#Guards that go with a party (one always stays at home)
+	expedition_escort_max = 2
+	#Chance that a lost party leaves a camp whose gear the next party brings home
+	expedition_lost_camp_percent = 25
+	#Let discoveries look past generated chunks (costs worldgen time)
+	expeditionLocateUngenerated = false</code></pre>
+
 <footer>Hive Mods Wiki &middot; generated from the mod sources (Minecraft 26.1.2, NeoForge 26.1.2.130) &middot; numbers come from the code and config defaults &middot; <a href="../../about.html">about</a></footer></main></div></body></html>
