@@ -472,7 +472,7 @@
 <a href="../../bannerlord/giant-weapons.html" class="" style="padding-left:12px">Giant Weapons</a>
 <a href="../../bannerlord/bannerlord-install.html" class="" style="padding-left:12px">Install, FAQ &amp; builds</a>
 <a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
-<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#ai">[ai]</a><a class="l2" href="#village">[village]</a><a class="l2" href="#jobs">[jobs]</a><a class="l2" href="#defence">[defence]</a><a class="l2" href="#relations">[relations]</a><a class="l2" href="#quests">[quests]</a><a class="l2" href="#expeditions">[expeditions]</a><a class="l2" href="#sample">Default file</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/villageworks/index.html">Villageworks</a> / Config reference</div>
+<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#ai">[ai]</a><a class="l2" href="#village">[village]</a><a class="l2" href="#jobs">[jobs]</a><a class="l2" href="#defence">[defence]</a><a class="l2" href="#relations">[relations]</a><a class="l2" href="#quests">[quests]</a><a class="l2" href="#expeditions">[expeditions]</a><a class="l2" href="#commerce">[commerce]</a><a class="l2" href="#sample">Default file</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/villageworks/index.html">Villageworks</a> / Config reference</div>
 <h1>Villageworks - config reference</h1>
 <p>See the mod README for its config file. Values come from the mod's <code>ModConfigSpec</code>; the defaults and ranges below are read from the source.</p>
 <h2 id="ai">[ai]</h2>
@@ -585,6 +585,21 @@
 <tr><td><code>expedition_escort_max</code></td><td><code>2</code></td><td>0 .. 8</td><td>Guards that go with a party (one always stays at home)</td></tr>
 <tr><td><code>expedition_lost_camp_percent</code></td><td><code>25</code></td><td>0 .. 100</td><td>Chance that a lost party leaves a camp whose gear the next party brings home</td></tr>
 <tr><td><code>expeditionLocateUngenerated</code></td><td><code>false</code></td><td>true / false</td><td>Let discoveries look past generated chunks (costs worldgen time)</td></tr>
+</tbody></table></div>
+<h2 id="commerce">[commerce]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>merchant_reserve</code></td><td><code>16</code></td><td>0 .. 1000</td><td>Items of each kind the merchant never sells (on top of what open build orders and two days of food need)</td></tr>
+<tr><td><code>market_start_emeralds</code></td><td><code>16</code></td><td>0 .. 1000</td><td>Emeralds the village puts in its stores when its first Market is finished</td></tr>
+<tr><td><code>merchant_sell_percent</code></td><td><code>100</code></td><td>10 .. 500</td><td>Price the village asks, in percent of an item's value (before surplus and standing)</td></tr>
+<tr><td><code>merchant_buy_percent</code></td><td><code>100</code></td><td>10 .. 500</td><td>Price the village pays for needed goods, in percent of an item's value (before need)</td></tr>
+<tr><td><code>board_pay_percent</code></td><td><code>120</code></td><td>10 .. 500</td><td>What a village need on the Request Board pays, in percent of the items' value</td></tr>
+<tr><td><code>player_request_price_percent</code></td><td><code>110</code></td><td>10 .. 500</td><td>What a player request offers (and holds back) in percent of the items' value</td></tr>
+<tr><td><code>max_requests_per_player</code></td><td><code>5</code></td><td>1 .. 50</td><td>Open requests one player can have on a village's board</td></tr>
+<tr><td><code>max_requests_per_board</code></td><td><code>24</code></td><td>4 .. 200</td><td>Open requests (village needs and players') on one board</td></tr>
+<tr><td><code>board_reputation_daily_cap</code></td><td><code>10</code></td><td>0 .. 100</td><td>Points filling the village's needs can win per player and settlement per day</td></tr>
+<tr><td><code>veto_window_ticks</code></td><td><code>1000</code></td><td>0 .. 48000</td><td>Ticks between the village planning an upgrade and the builders starting it (the mayor's veto; 0 = no window)</td></tr>
+<tr><td><code>veto_block_days</code></td><td><code>3</code></td><td>0 .. 60</td><td>In-game days the planner leaves a cancelled goal alone</td></tr>
+<tr><td><code>slider_step_percent</code></td><td><code>25</code></td><td>5 .. 100</td><td>A click on a priority slider moves it by this much (0-200 %)</td></tr>
 </tbody></table></div>
 <h2 id="sample">Default file</h2><pre class="code"><code># None
 
@@ -780,6 +795,32 @@
 	#Chance that a lost party leaves a camp whose gear the next party brings home
 	expedition_lost_camp_percent = 25
 	#Let discoveries look past generated chunks (costs worldgen time)
-	expeditionLocateUngenerated = false</code></pre>
+	expeditionLocateUngenerated = false
+
+[commerce]
+	#Items of each kind the merchant never sells (on top of what open build orders and two days of food need)
+	merchant_reserve = 16
+	#Emeralds the village puts in its stores when its first Market is finished
+	market_start_emeralds = 16
+	#Price the village asks, in percent of an item's value (before surplus and standing)
+	merchant_sell_percent = 100
+	#Price the village pays for needed goods, in percent of an item's value (before need)
+	merchant_buy_percent = 100
+	#What a village need on the Request Board pays, in percent of the items' value
+	board_pay_percent = 120
+	#What a player request offers (and holds back) in percent of the items' value
+	player_request_price_percent = 110
+	#Open requests one player can have on a village's board
+	max_requests_per_player = 5
+	#Open requests (village needs and players') on one board
+	max_requests_per_board = 24
+	#Points filling the village's needs can win per player and settlement per day
+	board_reputation_daily_cap = 10
+	#Ticks between the village planning an upgrade and the builders starting it (the mayor's veto; 0 = no window)
+	veto_window_ticks = 1000
+	#In-game days the planner leaves a cancelled goal alone
+	veto_block_days = 3
+	#A click on a priority slider moves it by this much (0-200 %)
+	slider_step_percent = 25</code></pre>
 
 <footer>Hive Mods Wiki &middot; generated from the mod sources (Minecraft 26.1.2, NeoForge 26.1.2.130) &middot; numbers come from the code and config defaults &middot; <a href="../../about.html">about</a></footer></main></div></body></html>
