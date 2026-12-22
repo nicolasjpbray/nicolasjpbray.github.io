@@ -622,6 +622,21 @@
 <a href="../../mods/circuitworks/roadmap.html" class="">Roadmap</a>
 <a href="../../mods/circuitworks/changelog.html" class="">Changelog</a>
 </details>
+<details><summary><i style="background:#5b7f3a"></i>Terraworks</summary>
+<a href="../../mods/terraworks/index.html" class="">Overview</a>
+<a href="../../mods/terraworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/terraworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/terraworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/terraworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/terraworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/terraworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/terraworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/terraworks/config.html" class="">Config reference</a>
+<a href="../../mods/terraworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/terraworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/terraworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/terraworks/changelog.html" class="">Changelog</a>
+</details>
 <h4>Cross-mod guides</h4>
 <a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
 <a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
@@ -641,6 +656,18 @@
 <a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
 <h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/perilworks/index.html">Perilworks</a> / Config reference</div>
 <h1>Perilworks - config reference</h1>
-<p><b>Perilworks has no config file.</b> Everything is tuned with datapack recipes and the numbers are fixed in the code (see the machine pages). To change what the machines accept or produce, add or override recipes:</p>
-<p>Place your own JSON in <code>data/&lt;yournamespace&gt;/recipe/</code> of a datapack (or a KubeJS/CraftTweaker-like tool that can add custom recipe types). A crushing recipe may add <code>"byproduct"</code> and <code>"byproduct_chance"</code>.</p>
+<p>Server config: <code>config/perilworks-server.toml</code> (serverconfig in a singleplayer world). HUD: <code>config/perilworks-client.toml</code>. Values come from the mod's <code>ModConfigSpec</code>; the defaults and ranges below are read from the source.</p>
+<h2 id="perf">[perf]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>max_ms_per_tick</code></td><td><code>1.0</code></td><td>0.05 .. 20.0</td><td>Time budget of all tactical goals and the squad service together, in milliseconds per 50 ms server tick. When a tick has  spent it, the remaining tactical goals skip that tick and their mobs steer like vanilla.</td></tr>
+<tr><td><code>panic_mspt</code></td><td><code>45.0</code></td><td>20.0 .. 200.0</td><td>If the server's average tick time stays above this many ms for 10 seconds, Perilworks drops to Lite (no  retreat, light, creeper and spider tactics) until the average is 10 ms lower. Logged once per episode.</td></tr>
+</tbody></table></div>
+<h2 id="sample">Default file</h2><pre class="code"><code># perilworks-server.toml
+
+[perf]
+	#Time budget of all tactical goals and the squad service together, in milliseconds per 50 ms server tick. When a tick has  spent it, the remaining tactical goals skip that tick and their mobs steer like vanilla.
+	max_ms_per_tick = 1.0
+	#If the server's average tick time stays above this many ms for 10 seconds, Perilworks drops to Lite (no  retreat, light, creeper and spider tactics) until the average is 10 ms lower. Logged once per episode.
+	panic_mspt = 45.0</code></pre>
+
 <footer>Hive Mods Wiki &middot; generated from the mod sources (Minecraft 26.1.2, NeoForge 26.1.2.130) &middot; numbers come from the code and config defaults &middot; <a href="../../about.html">about</a></footer></main></div></body></html>

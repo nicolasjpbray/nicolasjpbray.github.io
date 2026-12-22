@@ -622,6 +622,21 @@
 <a href="../../mods/circuitworks/roadmap.html" class="">Roadmap</a>
 <a href="../../mods/circuitworks/changelog.html" class="">Changelog</a>
 </details>
+<details><summary><i style="background:#5b7f3a"></i>Terraworks</summary>
+<a href="../../mods/terraworks/index.html" class="">Overview</a>
+<a href="../../mods/terraworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/terraworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/terraworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/terraworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/terraworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/terraworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/terraworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/terraworks/config.html" class="">Config reference</a>
+<a href="../../mods/terraworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/terraworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/terraworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/terraworks/changelog.html" class="">Changelog</a>
+</details>
 <h4>Cross-mod guides</h4>
 <a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
 <a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
@@ -639,7 +654,7 @@
 <a href="../../bannerlord/giant-weapons.html" class="" style="padding-left:12px">Giant Weapons</a>
 <a href="../../bannerlord/bannerlord-install.html" class="" style="padding-left:12px">Install, FAQ &amp; builds</a>
 <a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
-<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#spawning">[spawning]</a><a class="l2" href="#feeders">[feeders]</a><a class="l2" href="#seasons">[seasons]</a><a class="l2" href="#nesting">[nesting]</a><a class="l2" href="#crops">[crops]</a><a class="l2" href="#water">[water]</a><a class="l2" href="#night">[night]</a><a class="l2" href="#crows">[crows]</a><a class="l2" href="#pets">[pets]</a><a class="l2" href="#falconry">[falconry]</a><a class="l2" href="#rewards">[rewards]</a><a class="l2" href="#autofeeder">[autoFeeder]</a><a class="l2" href="#species">[species]</a><a class="l2" href="#client-sound">[client: sound]</a><a class="l2" href="#sample">Default file</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/birdsong/index.html">Birdsong</a> / Config reference</div>
+<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#spawning">[spawning]</a><a class="l2" href="#feeders">[feeders]</a><a class="l2" href="#seasons">[seasons]</a><a class="l2" href="#nesting">[nesting]</a><a class="l2" href="#crops">[crops]</a><a class="l2" href="#water">[water]</a><a class="l2" href="#night">[night]</a><a class="l2" href="#crows">[crows]</a><a class="l2" href="#pets">[pets]</a><a class="l2" href="#falconry">[falconry]</a><a class="l2" href="#rewards">[rewards]</a><a class="l2" href="#autofeeder">[autoFeeder]</a><a class="l2" href="#prey">[prey]</a><a class="l2" href="#flightless">[flightless]</a><a class="l2" href="#species">[species]</a><a class="l2" href="#client-sound">[client: sound]</a><a class="l2" href="#sample">Default file</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/birdsong/index.html">Birdsong</a> / Config reference</div>
 <h1>Birdsong - config reference</h1>
 <p>Server config: <code>config/birdsong-server.toml</code> (serverconfig in a singleplayer world). Values come from the mod's <code>ModConfigSpec</code>; the defaults and ranges below are read from the source.</p>
 <h2 id="spawning">[spawning]</h2>
@@ -710,6 +725,18 @@
 <h2 id="autofeeder">[autoFeeder]</h2>
 <div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
 <tr><td><code>radius</code></td><td><code>5</code></td><td>1 .. 12</td><td>Blocks around the auto feeder in which feeders are refilled.</td></tr>
+</tbody></table></div>
+<h2 id="prey">[prey]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>owlsAndHawksHuntSmallPrey</code></td><td><code>1</code></td><td>0 .. 1</td><td>1 = hungry owls, red-tailed hawks and kestrels take animals of the tag birdsong:small_prey (field mice and the like from other mods).</td></tr>
+<tr><td><code>scavengersVisitCarcasses</code></td><td><code>1</code></td><td>0 .. 1</td><td>1 = crows, ravens, magpies and gulls come to carcasses (tag birdsong:carcass) and carrion on the ground.</td></tr>
+<tr><td><code>songbirdsFallSilent</code></td><td><code>1</code></td><td>0 .. 1</td><td>1 = songbirds stop singing near a predator of the tag birdsong:silencing_predators.</td></tr>
+<tr><td><code>silenceRadius</code></td><td><code>24</code></td><td>4 .. 64</td><td>Blocks around a silencing predator in which songbirds say nothing.</td></tr>
+</tbody></table></div>
+<h2 id="flightless">[flightless]</h2>
+<div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>cassowaryAttack</code></td><td><code>2</code></td><td>0 .. 2</td><td>0 = harmless, 1 = fights back only when hit, 2 = also kicks players who come within 6 blocks (calm while you hold fruit).</td></tr>
+<tr><td><code>cassowaryKickDamage</code></td><td><code>6</code></td><td>1 .. 40</td><td>Half hearts of one cassowary kick.</td></tr>
 </tbody></table></div>
 <h2 id="species">[species]</h2><p>Spawn weight per species (0 = never).</p>
 <div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
@@ -784,6 +811,10 @@
 <tr><td><code>resplendent_quetzal_weight</code></td><td><code>2</code></td><td>0 .. 1000</td><td>Spawn weight of resplendent quetzal (0 = never)</td></tr>
 <tr><td><code>ring_necked_pheasant_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of ring necked pheasant (0 = never)</td></tr>
 <tr><td><code>california_quail_weight</code></td><td><code>7</code></td><td>0 .. 1000</td><td>Spawn weight of california quail (0 = never)</td></tr>
+<tr><td><code>emperor_penguin_weight</code></td><td><code>6</code></td><td>0 .. 1000</td><td>Spawn weight of emperor penguin (0 = never)</td></tr>
+<tr><td><code>common_ostrich_weight</code></td><td><code>4</code></td><td>0 .. 1000</td><td>Spawn weight of common ostrich (0 = never)</td></tr>
+<tr><td><code>emu_weight</code></td><td><code>5</code></td><td>0 .. 1000</td><td>Spawn weight of emu (0 = never)</td></tr>
+<tr><td><code>southern_cassowary_weight</code></td><td><code>3</code></td><td>0 .. 1000</td><td>Spawn weight of southern cassowary (0 = never)</td></tr>
 </tbody></table></div>
 <h2 id="client-sound">[client: sound]</h2>
 <div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
@@ -881,6 +912,22 @@
 [autoFeeder]
 	#Blocks around the auto feeder in which feeders are refilled.
 	radius = 5
+
+[prey]
+	#1 = hungry owls, red-tailed hawks and kestrels take animals of the tag birdsong:small_prey (field mice and the like from other mods).
+	owlsAndHawksHuntSmallPrey = 1
+	#1 = crows, ravens, magpies and gulls come to carcasses (tag birdsong:carcass) and carrion on the ground.
+	scavengersVisitCarcasses = 1
+	#1 = songbirds stop singing near a predator of the tag birdsong:silencing_predators.
+	songbirdsFallSilent = 1
+	#Blocks around a silencing predator in which songbirds say nothing.
+	silenceRadius = 24
+
+[flightless]
+	#0 = harmless, 1 = fights back only when hit, 2 = also kicks players who come within 6 blocks (calm while you hold fruit).
+	cassowaryAttack = 2
+	#Half hearts of one cassowary kick.
+	cassowaryKickDamage = 6
 
 [species]
 	#Spawn weight of american robin (0 = never)
@@ -1025,6 +1072,14 @@
 	ring_necked_pheasant_weight = 6
 	#Spawn weight of california quail (0 = never)
 	california_quail_weight = 7
+	#Spawn weight of emperor penguin (0 = never)
+	emperor_penguin_weight = 6
+	#Spawn weight of common ostrich (0 = never)
+	common_ostrich_weight = 4
+	#Spawn weight of emu (0 = never)
+	emu_weight = 5
+	#Spawn weight of southern cassowary (0 = never)
+	southern_cassowary_weight = 3
 
 [client: sound]
 	#birdsong-client.toml, section [sound]: volume of wild bird songs and calls. 0 = silent.

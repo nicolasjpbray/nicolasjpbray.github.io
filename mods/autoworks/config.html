@@ -622,6 +622,21 @@
 <a href="../../mods/circuitworks/roadmap.html" class="">Roadmap</a>
 <a href="../../mods/circuitworks/changelog.html" class="">Changelog</a>
 </details>
+<details><summary><i style="background:#5b7f3a"></i>Terraworks</summary>
+<a href="../../mods/terraworks/index.html" class="">Overview</a>
+<a href="../../mods/terraworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/terraworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/terraworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/terraworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/terraworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/terraworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/terraworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/terraworks/config.html" class="">Config reference</a>
+<a href="../../mods/terraworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/terraworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/terraworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/terraworks/changelog.html" class="">Changelog</a>
+</details>
 <h4>Cross-mod guides</h4>
 <a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
 <a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
@@ -669,6 +684,7 @@
 <tr><td><code>efficiencyEnergyFactor</code></td><td><code>0.7</code></td><td>0.0 .. 10.0</td><td>Efficiency card: energy factor on every block</td></tr>
 <tr><td><code>efficiencySpeedFactor</code></td><td><code>0.8</code></td><td>0.05 .. 1.0</td><td>Efficiency card: speed factor (a power-saving machine digs slower)</td></tr>
 <tr><td><code>solidFuelFePerTick</code></td><td><code>20</code></td><td>1 .. 100000</td><td>Solid-fuel card: FE made per burn tick of the fuel (a coal burns 1,600 ticks)</td></tr>
+<tr><td><code>crushFe</code></td><td><code>150</code></td><td>0 .. 1000000</td><td>Crush card (needs Ore Crusher): extra FE for every mined item that is crushed to dust on the way out</td></tr>
 <tr><td><code>torchSpacing</code></td><td><code>10</code></td><td>3 .. 32</td><td>Torch card: blocks between two torches in the pit (light 1 or more everywhere, so nothing spawns)</td></tr>
 <tr><td><code>lampSpacing</code></td><td><code>24</code></td><td>3 .. 64</td><td>Torch card: the same when the lamp block below exists (a spawn ward covers more)</td></tr>
 <tr><td><code>torchFe</code></td><td><code>20</code></td><td>0 .. 100000</td><td>Torch card: FE per torch or lamp placed</td></tr>
@@ -748,6 +764,8 @@
 	efficiencySpeedFactor = 0.8
 	#Solid-fuel card: FE made per burn tick of the fuel (a coal burns 1,600 ticks)
 	solidFuelFePerTick = 20
+	#Crush card (needs Ore Crusher): extra FE for every mined item that is crushed to dust on the way out
+	crushFe = 150
 	#Torch card: blocks between two torches in the pit (light 1 or more everywhere, so nothing spawns)
 	torchSpacing = 10
 	#Torch card: the same when the lamp block below exists (a spawn ward covers more)

@@ -622,6 +622,21 @@
 <a href="../../mods/circuitworks/roadmap.html" class="">Roadmap</a>
 <a href="../../mods/circuitworks/changelog.html" class="">Changelog</a>
 </details>
+<details><summary><i style="background:#5b7f3a"></i>Terraworks</summary>
+<a href="../../mods/terraworks/index.html" class="">Overview</a>
+<a href="../../mods/terraworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/terraworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/terraworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/terraworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/terraworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/terraworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/terraworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/terraworks/config.html" class="">Config reference</a>
+<a href="../../mods/terraworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/terraworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/terraworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/terraworks/changelog.html" class="">Changelog</a>
+</details>
 <h4>Cross-mod guides</h4>
 <a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
 <a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
@@ -655,7 +670,29 @@
 <tr><td><code>perf.maxTerrifying</code></td><td><code>24</code></td><td>0 .. 200</td><td>Server-wide ceiling of terrifying animals.</td></tr>
 <tr><td><code>caps.herd</code></td><td><code>24</code></td><td>0 .. 200</td><td>Herd animals near one player (128 blocks).</td></tr>
 <tr><td><code>caps.predator</code></td><td><code>6</code></td><td>0 .. 100</td><td>Predators near one player (128 blocks).</td></tr>
-<tr><td><code>ecosystem.preyPerPack</code></td><td><code>10</code></td><td>0 .. 200</td><td>Carrying capacity: a wolf pack only spawns where at least this many red deer live within 128 blocks.</td></tr>
+<tr><td><code>caps.small</code></td><td><code>20</code></td><td>0 .. 400</td><td>Small animals (badger, squirrel, hedgehog, beaver, otter, raccoon) near one player (128 blocks).</td></tr>
+<tr><td><code>caps.bigPerChunk</code></td><td><code>6</code></td><td>0 .. 100</td><td>Cow-sized or bigger animals in one chunk (PLAN 4.3: 6).</td></tr>
+<tr><td><code>caps.bigPer3x3</code></td><td><code>12</code></td><td>0 .. 300</td><td>Cow-sized or bigger animals in 3x3 chunks (PLAN 4.3: 12).</td></tr>
+<tr><td><code>caps.terrorSpacing</code></td><td><code>64</code></td><td>0 .. 512</td><td>A new terrifying group cannot spawn within this many blocks of another one (PLAN 4.3: 1 per 8x8 chunks = 64).</td></tr>
+<tr><td><code>spawn.groupsPerDay</code></td><td><code>6</code></td><td>0 .. 200</td><td>New natural groups per player per game day (PLAN 4.3 says 2; 6 here because Wildworks has no world-generation spawns yet and the world would stay empty).</td></tr>
+<tr><td><code>ecosystem.preyPerPack</code></td><td><code>10</code></td><td>0 .. 200</td><td>Carrying capacity: a wolf pack only spawns where at least this many red deer / boar live within 128 blocks.</td></tr>
+<tr><td><code>ecosystem.preyPerBobcat</code></td><td><code>4</code></td><td>0 .. 200</td><td>A bobcat only spawns where at least this many small prey (squirrels, rabbits) live within 128 blocks.</td></tr>
+<tr><td><code>ecosystem.regionCeiling</code></td><td><code>60</code></td><td>1 .. 2000</td><td>Region capacity: prey points one 128x128 region holds at best habitat quality (one point = one animal that may still spawn).</td></tr>
+<tr><td><code>ecosystem.regrowPercent</code></td><td><code>2</code></td><td>0 .. 100</td><td>Percent of the ceiling a region regrows per game day (PLAN 4.1: 2).</td></tr>
+<tr><td><code>ecosystem.huntPenalty</code></td><td><code>1</code></td><td>0 .. 20</td><td>Extra points a region loses when a PLAYER kills one of its natural animals (over-hunting empties the land).</td></tr>
+<tr><td><code>ecosystem.predatorFloorPercent</code></td><td><code>25</code></td><td>0 .. 100</td><td>Percent of the ceiling a region's prey stock must keep for predators to spawn there.</td></tr>
+<tr><td><code>tracks.enabled</code></td><td><code>true</code></td><td>true / false</td><td>Walking animals leave footprints (the track block) on soft ground.</td></tr>
+<tr><td><code>tracks.lifetimeTicks</code></td><td><code>6000</code></td><td>200 .. 72000</td><td>Ticks until a footprint has faded away (6000 = 5 minutes).</td></tr>
+<tr><td><code>tracks.perTick</code></td><td><code>3</code></td><td>0 .. 50</td><td>At most this many footprints are placed per server tick for all animals.</td></tr>
+<tr><td><code>deer.antlerShedDays</code></td><td><code>6</code></td><td>0 .. 100</td><td>A stag sheds one antler item every this many game days (0 = never).</td></tr>
+<tr><td><code>beaver.gnawLogs</code></td><td><code>true</code></td><td>true / false</td><td>Beavers gnaw one natural log (a log with leaves above it) near water per night.</td></tr>
+<tr><td><code>raccoon.raidChests</code></td><td><code>false</code></td><td>true / false</td><td>Raccoons take one item per night from an unprotected chest or barrel (never inside a village or home zone).</td></tr>
+<tr><td><code>squirrel.plantSaplings</code></td><td><code>true</code></td><td>true / false</td><td>Squirrels forget buried nuts: now and then a sapling grows where one foraged (never in villages or homes).</td></tr>
+<tr><td><code>bobcat.restTicks</code></td><td><code>3600</code></td><td>0 .. 72000</td><td>Bobcat rest after a kill, in ticks (3600 = 3 minutes).</td></tr>
+<tr><td><code>taming.trust</code></td><td><code>true</code></td><td>true / false</td><td>Squirrel, hedgehog, otter and raccoon can be trusted with their favourite food (a sneaking player, 20% per try).</td></tr>
+<tr><td><code>overlay.fox</code></td><td><code>true</code></td><td>true / false</td><td>Vanilla foxes keep away from wolves, bears and bobcats.</td></tr>
+<tr><td><code>overlay.rabbit</code></td><td><code>true</code></td><td>true / false</td><td>Vanilla rabbits flee zig-zag from Wildworks predators and warn each other.</td></tr>
+<tr><td><code>hazards.flee</code></td><td><code>true</code></td><td>true / false</td><td>Animals flee from Hive Core hazard alerts (eruptions, gunshots, machines) when Hive Core is installed.</td></tr>
 <tr><td><code>safezone.villageRadius</code></td><td><code>128</code></td><td>0 .. 512</td><td>Safe zone 1: terrifying beasts never spawn or enter within this many blocks of a village bell.</td></tr>
 <tr><td><code>safezone.homeRadius</code></td><td><code>48</code></td><td>0 .. 256</td><td>Safe zone 4: radius around beds (player homes).</td></tr>
 <tr><td><code>danger.fireRadius</code></td><td><code>8</code></td><td>0 .. 32</td><td>Wolves avoid a lit campfire within this many blocks.</td></tr>
@@ -691,8 +728,52 @@
 	caps.herd = 24
 	#Predators near one player (128 blocks).
 	caps.predator = 6
-	#Carrying capacity: a wolf pack only spawns where at least this many red deer live within 128 blocks.
+	#Small animals (badger, squirrel, hedgehog, beaver, otter, raccoon) near one player (128 blocks).
+	caps.small = 20
+	#Cow-sized or bigger animals in one chunk (PLAN 4.3: 6).
+	caps.bigPerChunk = 6
+	#Cow-sized or bigger animals in 3x3 chunks (PLAN 4.3: 12).
+	caps.bigPer3x3 = 12
+	#A new terrifying group cannot spawn within this many blocks of another one (PLAN 4.3: 1 per 8x8 chunks = 64).
+	caps.terrorSpacing = 64
+	#New natural groups per player per game day (PLAN 4.3 says 2; 6 here because Wildworks has no world-generation spawns yet and the world would stay empty).
+	spawn.groupsPerDay = 6
+	#Carrying capacity: a wolf pack only spawns where at least this many red deer / boar live within 128 blocks.
 	ecosystem.preyPerPack = 10
+	#A bobcat only spawns where at least this many small prey (squirrels, rabbits) live within 128 blocks.
+	ecosystem.preyPerBobcat = 4
+	#Region capacity: prey points one 128x128 region holds at best habitat quality (one point = one animal that may still spawn).
+	ecosystem.regionCeiling = 60
+	#Percent of the ceiling a region regrows per game day (PLAN 4.1: 2).
+	ecosystem.regrowPercent = 2
+	#Extra points a region loses when a PLAYER kills one of its natural animals (over-hunting empties the land).
+	ecosystem.huntPenalty = 1
+	#Percent of the ceiling a region's prey stock must keep for predators to spawn there.
+	ecosystem.predatorFloorPercent = 25
+	#Walking animals leave footprints (the track block) on soft ground.
+	tracks.enabled = true
+	#Ticks until a footprint has faded away (6000 = 5 minutes).
+	tracks.lifetimeTicks = 6000
+	#At most this many footprints are placed per server tick for all animals.
+	tracks.perTick = 3
+	#A stag sheds one antler item every this many game days (0 = never).
+	deer.antlerShedDays = 6
+	#Beavers gnaw one natural log (a log with leaves above it) near water per night.
+	beaver.gnawLogs = true
+	#Raccoons take one item per night from an unprotected chest or barrel (never inside a village or home zone).
+	raccoon.raidChests = false
+	#Squirrels forget buried nuts: now and then a sapling grows where one foraged (never in villages or homes).
+	squirrel.plantSaplings = true
+	#Bobcat rest after a kill, in ticks (3600 = 3 minutes).
+	bobcat.restTicks = 3600
+	#Squirrel, hedgehog, otter and raccoon can be trusted with their favourite food (a sneaking player, 20% per try).
+	taming.trust = true
+	#Vanilla foxes keep away from wolves, bears and bobcats.
+	overlay.fox = true
+	#Vanilla rabbits flee zig-zag from Wildworks predators and warn each other.
+	overlay.rabbit = true
+	#Animals flee from Hive Core hazard alerts (eruptions, gunshots, machines) when Hive Core is installed.
+	hazards.flee = true
 	#Safe zone 1: terrifying beasts never spawn or enter within this many blocks of a village bell.
 	safezone.villageRadius = 128
 	#Safe zone 4: radius around beds (player homes).

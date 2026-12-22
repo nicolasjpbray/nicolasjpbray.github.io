@@ -622,6 +622,21 @@
 <a href="../../mods/circuitworks/roadmap.html" class="">Roadmap</a>
 <a href="../../mods/circuitworks/changelog.html" class="">Changelog</a>
 </details>
+<details><summary><i style="background:#5b7f3a"></i>Terraworks</summary>
+<a href="../../mods/terraworks/index.html" class="">Overview</a>
+<a href="../../mods/terraworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/terraworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/terraworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/terraworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/terraworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/terraworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/terraworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/terraworks/config.html" class="">Config reference</a>
+<a href="../../mods/terraworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/terraworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/terraworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/terraworks/changelog.html" class="">Changelog</a>
+</details>
 <h4>Cross-mod guides</h4>
 <a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
 <a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
@@ -639,9 +654,9 @@
 <a href="../../bannerlord/giant-weapons.html" class="" style="padding-left:12px">Giant Weapons</a>
 <a href="../../bannerlord/bannerlord-install.html" class="" style="padding-left:12px">Install, FAQ &amp; builds</a>
 <a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
-<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/skyworks/index.html">Skyworks</a> / Machines &amp; blocks explained</div>
+<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#wing-charging-pad">Wing Charging Pad</a><a class="l2" href="#rigging-screen">Rigging screen</a><a class="l2" href="#aircraft-fuel-port-1-2">Aircraft Fuel Port (1.2)</a><a class="l2" href="#aircraft-are-not-machines">Aircraft are not machines</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/skyworks/index.html">Skyworks</a> / Machines &amp; blocks explained</div>
 <h1>Skyworks - machines &amp; blocks explained</h1>
-<p>This reference covers the only block Skyworks adds, the <strong>Wing Charging Pad</strong> (<code>skyworks:charging_pad</code>), and the <strong>Rigging screen</strong> where you fit thrusters, modules and fittings to a wing or jetpack. It documents <strong>Skyworks 0.6.5 "Hoverpack"</strong>. All numbers come from the server config (<code>skyworks-server.toml</code>, class <code>SkyConfig</code>) and the recipe files.</p>
+<p>This reference covers the two blocks Skyworks adds, the <strong>Wing Charging Pad</strong> and (1.2) the <strong>Aircraft Fuel Port</strong> (<code>skyworks:charging_pad</code>), and the <strong>Rigging screen</strong> where you fit thrusters, modules and fittings to a wing or jetpack. It documents <strong>Skyworks 1.1 "Aircraft core"</strong> (the aircraft of 1.1 add items and entities, no blocks: see the overview). The pad and every electric wing, jetpack or Hoverpack work as before. All numbers come from the server config (<code>skyworks-server.toml</code>, class <code>SkyConfig</code>) and the recipe files.</p>
 <h2 id="wing-charging-pad">Wing Charging Pad<a class="anchor" href="#wing-charging-pad" aria-label="link">#</a></h2>
 <p>The pad puts FE into any electric wing, jetpack or Hoverpack that is standing on it or laid on it.</p>
 <p><strong>Recipe</strong> (with Voltworks loaded): <code>CPC / IBI</code></p>
@@ -660,4 +675,8 @@
 <p>The fuel multipliers are set by the Petroworks fuel data map, so the burn time of each fuel is not listed here. Hover uses twice the fuel or FE of the thrust (see tips.md).</p>
 <p><strong>Upgrading a wing</strong> keeps the installed parts, fuel, dye, trim, enchantments and name, so you can move up a tier without refitting.</p>
 <p>(source: <code>src/main/java/com/hive/skyworks/config/SkyConfig.java</code>, <code>src/main/resources/data/skyworks/recipe/charging_pad.json</code>, <code>charging_pad_basic.json</code>, README, getting-started, faq)</p>
+<h2 id="aircraft-fuel-port-1-2">Aircraft Fuel Port (1.2)<a class="anchor" href="#aircraft-fuel-port-1-2" aria-label="link">#</a></h2>
+<p><code>skyworks:fuel_port</code>: a 4,000 mB tank that only accepts fuels some aircraft burn (gasoline grades, ethanol, diesel, biodiesel...). Pipes (Tubeworks), pumps and buckets fill it from any side; <strong>nothing can drain it</strong> except the aircraft. Every 4 ticks it moves up to 100 mB into the nearest aircraft within 6 blocks whose engine burns that fuel (a gasoline port never feeds the Duster; a full craft takes nothing). Jade shows its contents. Recipe: bucket + hopper + 5 steel ingots (<code>_B_ / SHS / SSS</code>). The <strong>Wing Charging Pad</strong> also charges a parked Voltwing within 2 blocks; the Petroworks Fuel Station fills any plane directly.</p>
+<h2 id="aircraft-are-not-machines">Aircraft are not machines<a class="anchor" href="#aircraft-are-not-machines" aria-label="link">#</a></h2>
+<p>The four light aircraft (1.1) are entities. Fuel goes in with a bucket or any fluid item, a Petroworks fuel station or a pipe (they see the craft's tank like any fluid tank); the electric Voltwing (1.2) charges on the Wing Charging Pad or from any energy cable or charger. Sneak + use on a craft opens its cargo screen.</p>
 <footer>Hive Mods Wiki &middot; generated from the mod sources (Minecraft 26.1.2, NeoForge 26.1.2.130) &middot; numbers come from the code and config defaults &middot; <a href="../../about.html">about</a></footer></main></div></body></html>

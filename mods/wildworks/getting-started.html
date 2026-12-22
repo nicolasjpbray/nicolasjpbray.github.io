@@ -622,6 +622,21 @@
 <a href="../../mods/circuitworks/roadmap.html" class="">Roadmap</a>
 <a href="../../mods/circuitworks/changelog.html" class="">Changelog</a>
 </details>
+<details><summary><i style="background:#5b7f3a"></i>Terraworks</summary>
+<a href="../../mods/terraworks/index.html" class="">Overview</a>
+<a href="../../mods/terraworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/terraworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/terraworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/terraworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/terraworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/terraworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/terraworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/terraworks/config.html" class="">Config reference</a>
+<a href="../../mods/terraworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/terraworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/terraworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/terraworks/changelog.html" class="">Changelog</a>
+</details>
 <h4>Cross-mod guides</h4>
 <a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
 <a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
@@ -639,12 +654,16 @@
 <a href="../../bannerlord/giant-weapons.html" class="" style="padding-left:12px">Giant Weapons</a>
 <a href="../../bannerlord/bannerlord-install.html" class="" style="padding-left:12px">Install, FAQ &amp; builds</a>
 <a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
-<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#spawn-eggs">Spawn eggs</a><a class="l2" href="#commands-operator">Commands (operator)</a><a class="l2" href="#config">Config</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/wildworks/index.html">Wildworks</a> / Getting started</div><h1>Wildworks - Getting started</h1><p>0.0.1 is a test build. Use the spawn eggs or the commands to place animals.</p>
+<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#spawn-eggs">Spawn eggs</a><a class="l2" href="#commands-operator">Commands (operator)</a><a class="l2" href="#config">Config</a><a class="l2" href="#jade">Jade</a><a class="l2" href="#reading-tracks">Reading tracks</a></div><div class="crumbs"><a href="../../index.html">Home</a> / <a href="../../mods/wildworks/index.html">Wildworks</a> / Getting started</div><h1>Wildworks - Getting started</h1><p>0.1.0 is the engine and the woods. Use the spawn eggs or the commands to place animals; the natural spawner does the rest in the woods.</p>
 <h2 id="spawn-eggs">Spawn eggs<a class="anchor" href="#spawn-eggs" aria-label="link">#</a></h2>
-<ul><li><strong>Red Deer Spawn Egg</strong>, <strong>Timber Wolf Spawn Egg</strong> and <strong>Black Bear Spawn Egg</strong>, one per species.</li><li>Hover for the tooltip. Hold <strong>Shift</strong> for the numbers, which are read from the live config.</li><li>With <strong>Jade</strong> installed, the animal's tooltip also shows what it is doing, its herd or pack and role, hunger, rest time and warning stage.</li></ul>
+<ul><li>A spawn egg for each of the eleven species.</li><li>Hover for the tooltip. Hold <strong>Shift</strong> for the numbers, which are read from the live config.</li><li>Every item has a tooltip too (what it is, for food: "Raw: 30% chance of Hunger").</li></ul>
 <h2 id="commands-operator">Commands (operator)<a class="anchor" href="#commands-operator" aria-label="link">#</a></h2>
-<ul><li><code>/wildworks spawn &lt;species&gt; [count [ahead side]]</code>: spawn animals (species <code>red_deer</code>, <code>timber_wolf</code>, <code>black_bear</code>); the optional numbers place them ahead of you and to one side.</li><li><code>/wildworks demo</code></li><li><code>/wildworks stats</code>: counts, activities and the AI budget.</li><li><code>/wildworks reset</code></li><li><code>/wildworks clear</code></li><li><code>/wildworks zone</code></li></ul>
-<p>The README does not describe <code>demo</code>, <code>reset</code>, <code>clear</code> or <code>zone</code> in more detail; try them on a test world before you rely on them.</p>
+<ul><li><code>/wildworks spawn &lt;species&gt; [count [ahead side]]</code>: spawn animals. The optional numbers place them ahead of you and to one side. The 0.0.1 ids are <code>red_deer</code>, <code>timber_wolf</code> and <code>black_bear</code>; the ids of the new species are not listed in the sources, so check them with tab completion.</li><li><code>/wildworks region [stock]</code>: shows the prey stock of the region you are in, or sets it.</li><li><code>/wildworks stats</code>: counts, activities and the AI budget.</li><li><code>/wildworks demo</code>, <code>/wildworks reset</code>, <code>/wildworks clear</code>, <code>/wildworks zone</code>: the README does not describe these in more detail; try them on a test world before you rely on them.</li></ul>
 <h2 id="config">Config<a class="anchor" href="#config" aria-label="link">#</a></h2>
-<p><code>config/wildworks-server.toml</code> (every key is commented): <code>groups.beasts</code>, <code>groups.terrifying</code>, <code>spawn.*</code>, <code>perf.*</code>, <code>caps.*</code>, <code>ecosystem.preyPerPack</code>, <code>safezone.*</code>, <code>danger.fireRadius</code>, <code>wolf.*</code>, <code>bear.territoryRadius</code> and <code>debug</code>.</p>
+<p><code>config/wildworks-server.toml</code>. Every key is commented in the file. The key groups:</p>
+<ul><li><code>groups.*</code>: switches for the beasts and the terrifying beasts.</li><li><code>spawn.*</code>: spawn rules, including <code>spawn.groupsPerDay</code> (6 groups per player per day).</li><li><code>perf.*</code>: the AI tick budget.</li><li><code>caps.*</code>: <code>herd</code>, <code>small</code>, <code>predator</code>, <code>bigPerChunk</code>, <code>bigPer3x3</code>, <code>terrorSpacing</code>.</li><li><code>ecosystem.*</code>: <code>preyPerPack</code>, <code>preyPerBobcat</code>, <code>regionCeiling</code>, <code>regrowPercent</code>, <code>huntPenalty</code>, <code>predatorFloorPercent</code>.</li><li><code>tracks.*</code>: track placement.</li><li>Per species: <code>deer.antlerShedDays</code>, <code>beaver.gnawLogs</code>, <code>raccoon.raidChests</code> (off by default), <code>squirrel.plantSaplings</code>, <code>bobcat.restTicks</code>, <code>wolf.*</code>, <code>bear.*</code>.</li><li><code>taming.trust</code>: the taming chance and the trust rules.</li><li><code>overlay.*</code>: the vanilla overlay for rabbits and foxes.</li><li><code>hazards.flee</code>: the Hive Core hazard reaction.</li><li><code>safezone.*</code> and <code>danger.*</code>: safe zones and the danger radius (for example <code>danger.fireRadius</code>).</li><li><code>debug</code>.</li></ul>
+<h2 id="jade">Jade<a class="anchor" href="#jade" aria-label="link">#</a></h2>
+<p>With <strong>Jade</strong> installed, an animal's tooltip shows what it is doing (or <strong>Asleep</strong>), its herd or pack or family and role, hunger (predators), <strong>thirst</strong>, <strong>who it trusts</strong>, and its warning stage. A track block shows its print shape and its age.</p>
+<h2 id="reading-tracks">Reading tracks<a class="anchor" href="#reading-tracks" aria-label="link">#</a></h2>
+<p>Look at the footprint's shape: hoof (deer, boar), paw (wolf, bear), cat (bobcat), small (the small animals). Jade shows the shape and the age. A fresh track means the animal passed recently; tracks are gone after 5 minutes.</p>
 <footer>Hive Mods Wiki &middot; generated from the mod sources (Minecraft 26.1.2, NeoForge 26.1.2.130) &middot; numbers come from the code and config defaults &middot; <a href="../../about.html">about</a></footer></main></div></body></html>

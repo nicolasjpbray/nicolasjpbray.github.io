@@ -622,6 +622,21 @@
 <a href="../../mods/circuitworks/roadmap.html" class="">Roadmap</a>
 <a href="../../mods/circuitworks/changelog.html" class="">Changelog</a>
 </details>
+<details><summary><i style="background:#5b7f3a"></i>Terraworks</summary>
+<a href="../../mods/terraworks/index.html" class="">Overview</a>
+<a href="../../mods/terraworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/terraworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/terraworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/terraworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/terraworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/terraworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/terraworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/terraworks/config.html" class="">Config reference</a>
+<a href="../../mods/terraworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/terraworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/terraworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/terraworks/changelog.html" class="">Changelog</a>
+</details>
 <h4>Cross-mod guides</h4>
 <a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
 <a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
@@ -644,12 +659,15 @@
 <p>Config: <code>config/magmaworks-common.toml</code>. Values come from the mod's <code>ModConfigSpec</code>; the defaults and ranges below are read from the source.</p>
 <h2 id="eruptions">[eruptions]</h2>
 <div class="tablewrap"><table><thead><tr><th>Key</th><th>Default</th><th>Range</th><th>What it does</th></tr></thead><tbody>
-<tr><td><code>mode</code></td><td><code>ambient</code></td><td>burn / cap / explode</td><td>Preset. off = volcanoes are scenery, nothing happens. ambient = smoke, glow, tremors, quiet-volcano bursts, the whole warning and eruption cycle as a show: no lava, no bombs hitting, no block change (recommended while the owner tests worldgen). safe / wild are reserved for Magmaworks 0.2+ (lava, protection rules); in 0.1 they behave like ambient.</td></tr>
+<tr><td><code>mode</code></td><td><code>safe</code></td><td>burn / cap / explode</td><td>Preset. off = volcanoes are scenery, nothing happens. ambient = smoke, glow, tremors, quiet-volcano bursts, the whole warning and eruption cycle as a show: no lava, no bombs hitting, no block change (recommended while the owner tests worldgen). safe = lava flows (slow crusted fronts), lava bombs and the seven protection rules; wild = safe with protection rules 2, 3, 5 and 6 off, caps and frequency x2 (the owner's literal version; never on a shared server).</td></tr>
+<tr><td><code>explosive</code></td><td><code>visual</code></td><td>burn / cap / explode</td><td>Explosive eruptions (the rare E5). visual (default): column, bombs and a pyroclastic cloud that only hurts creatures, no block removed. natural: the summit may lose up to natural_max_blocks of its own volcanic rock (blocks of #magmaworks:volcanic_rock inside the crater radius + 20, never anything else; wild mode turns visual into natural). off: an explosive eruption behaves like an ash plume.</td></tr>
 </tbody></table></div>
 <h2 id="sample">Default file</h2><pre class="code"><code># magmaworks-common.toml
 
 [eruptions]
-	#Preset. off = volcanoes are scenery, nothing happens. ambient = smoke, glow, tremors, quiet-volcano bursts, the whole warning and eruption cycle as a show: no lava, no bombs hitting, no block change (recommended while the owner tests worldgen). safe / wild are reserved for Magmaworks 0.2+ (lava, protection rules); in 0.1 they behave like ambient.
-	mode = &quot;ambient&quot;</code></pre>
+	#Preset. off = volcanoes are scenery, nothing happens. ambient = smoke, glow, tremors, quiet-volcano bursts, the whole warning and eruption cycle as a show: no lava, no bombs hitting, no block change (recommended while the owner tests worldgen). safe = lava flows (slow crusted fronts), lava bombs and the seven protection rules; wild = safe with protection rules 2, 3, 5 and 6 off, caps and frequency x2 (the owner's literal version; never on a shared server).
+	mode = &quot;safe&quot;
+	#Explosive eruptions (the rare E5). visual (default): column, bombs and a pyroclastic cloud that only hurts creatures, no block removed. natural: the summit may lose up to natural_max_blocks of its own volcanic rock (blocks of #magmaworks:volcanic_rock inside the crater radius + 20, never anything else; wild mode turns visual into natural). off: an explosive eruption behaves like an ash plume.
+	explosive = &quot;visual&quot;</code></pre>
 
 <footer>Hive Mods Wiki &middot; generated from the mod sources (Minecraft 26.1.2, NeoForge 26.1.2.130) &middot; numbers come from the code and config defaults &middot; <a href="../../about.html">about</a></footer></main></div></body></html>

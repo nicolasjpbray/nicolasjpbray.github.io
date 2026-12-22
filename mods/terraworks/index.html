@@ -1,0 +1,742 @@
+<!doctype html>
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Terraworks - Hive Mods Wiki</title><meta name="description" content="Realistic terrain: mountains to Y 850, connected rivers and lakes, climate biomes, volcanoes and deep rock.">
+<link rel="icon" href="../../img/favicon.png"><link rel="stylesheet" href="../../css/style.css"><script src="../../js/app.js"></script><script src="../../search-index.js" defer></script></head>
+<body data-root="../../"><header class="top"><button id="menu-btn" aria-label="Menu">&#9776;</button>
+<a class="logo" href="../../index.html"><img class="pix" src="../../img/favicon.png" alt=""><span>Hive Mods Wiki</span></a>
+<div class="search"><input id="q" type="search" placeholder="Search items, machines, recipes, guides...  ( / )" autocomplete="off"><div id="results"></div></div>
+<button id="theme-btn">Dark</button></header>
+<div class="layout"><nav class="side"><a href="../../index.html" class="">Home</a>
+<details><summary><i style="background:#c97b3a"></i>Cogworks</summary>
+<a href="../../mods/cogworks/index.html" class="">Overview</a>
+<a href="../../mods/cogworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/cogworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/cogworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/cogworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/cogworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/cogworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/cogworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/cogworks/config.html" class="">Config reference</a>
+<a href="../../mods/cogworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/cogworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/cogworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/cogworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#6fae5a"></i>Villageworks</summary>
+<a href="../../mods/villageworks/index.html" class="">Overview</a>
+<a href="../../mods/villageworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/villageworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/villageworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/villageworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/villageworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/villageworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/villageworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/villageworks/config.html" class="">Config reference</a>
+<a href="../../mods/villageworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/villageworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/villageworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/villageworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#d98c3a"></i>Ore Crusher</summary>
+<a href="../../mods/orecrusher/index.html" class="">Overview</a>
+<a href="../../mods/orecrusher/getting-started.html" class="">Getting started</a>
+<a href="../../mods/orecrusher/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/orecrusher/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/orecrusher/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/orecrusher/recipes.html" class="">All recipes</a>
+<a href="../../mods/orecrusher/setups.html" class="">Recommended setups</a>
+<a href="../../mods/orecrusher/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/orecrusher/config.html" class="">Config reference</a>
+<a href="../../mods/orecrusher/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/orecrusher/tips.html" class="">Pro tips</a>
+<a href="../../mods/orecrusher/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/orecrusher/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#46a3e6"></i>Voltworks</summary>
+<a href="../../mods/voltworks/index.html" class="">Overview</a>
+<a href="../../mods/voltworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/voltworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/voltworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/voltworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/voltworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/voltworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/voltworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/voltworks/config.html" class="">Config reference</a>
+<a href="../../mods/voltworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/voltworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/voltworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/voltworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8fb339"></i>Rubber Trees</summary>
+<a href="../../mods/rubbertrees/index.html" class="">Overview</a>
+<a href="../../mods/rubbertrees/getting-started.html" class="">Getting started</a>
+<a href="../../mods/rubbertrees/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/rubbertrees/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/rubbertrees/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/rubbertrees/recipes.html" class="">All recipes</a>
+<a href="../../mods/rubbertrees/setups.html" class="">Recommended setups</a>
+<a href="../../mods/rubbertrees/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/rubbertrees/config.html" class="">Config reference</a>
+<a href="../../mods/rubbertrees/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/rubbertrees/tips.html" class="">Pro tips</a>
+<a href="../../mods/rubbertrees/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/rubbertrees/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b86adf"></i>Tubeworks</summary>
+<a href="../../mods/tubeworks/index.html" class="">Overview</a>
+<a href="../../mods/tubeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tubeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tubeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tubeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tubeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tubeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tubeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tubeworks/config.html" class="">Config reference</a>
+<a href="../../mods/tubeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tubeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tubeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tubeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#35b8c8"></i>Hullworks</summary>
+<a href="../../mods/hullworks/index.html" class="">Overview</a>
+<a href="../../mods/hullworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/hullworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/hullworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/hullworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/hullworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/hullworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/hullworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/hullworks/config.html" class="">Config reference</a>
+<a href="../../mods/hullworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/hullworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/hullworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/hullworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#e8c020"></i>Autoworks</summary>
+<a href="../../mods/autoworks/index.html" class="">Overview</a>
+<a href="../../mods/autoworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/autoworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/autoworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/autoworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/autoworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/autoworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/autoworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/autoworks/config.html" class="">Config reference</a>
+<a href="../../mods/autoworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/autoworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/autoworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/autoworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7fc8e8"></i>Buildworks</summary>
+<a href="../../mods/buildworks/index.html" class="">Overview</a>
+<a href="../../mods/buildworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/buildworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/buildworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/buildworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/buildworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/buildworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/buildworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/buildworks/config.html" class="">Config reference</a>
+<a href="../../mods/buildworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/buildworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/buildworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/buildworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c9a05a"></i>Stowage</summary>
+<a href="../../mods/stowage/index.html" class="">Overview</a>
+<a href="../../mods/stowage/getting-started.html" class="">Getting started</a>
+<a href="../../mods/stowage/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/stowage/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/stowage/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/stowage/recipes.html" class="">All recipes</a>
+<a href="../../mods/stowage/setups.html" class="">Recommended setups</a>
+<a href="../../mods/stowage/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/stowage/config.html" class="">Config reference</a>
+<a href="../../mods/stowage/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/stowage/tips.html" class="">Pro tips</a>
+<a href="../../mods/stowage/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/stowage/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#2fd6c4"></i>Gateworks</summary>
+<a href="../../mods/gateworks/index.html" class="">Overview</a>
+<a href="../../mods/gateworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/gateworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/gateworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/gateworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/gateworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/gateworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/gateworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/gateworks/config.html" class="">Config reference</a>
+<a href="../../mods/gateworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/gateworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/gateworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/gateworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#9a6cf0"></i>Reachworks</summary>
+<a href="../../mods/reachworks/index.html" class="">Overview</a>
+<a href="../../mods/reachworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/reachworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/reachworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/reachworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/reachworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/reachworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/reachworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/reachworks/config.html" class="">Config reference</a>
+<a href="../../mods/reachworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/reachworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/reachworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/reachworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b07a3c"></i>Engineworks</summary>
+<a href="../../mods/engineworks/index.html" class="">Overview</a>
+<a href="../../mods/engineworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/engineworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/engineworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/engineworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/engineworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/engineworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/engineworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/engineworks/config.html" class="">Config reference</a>
+<a href="../../mods/engineworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/engineworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/engineworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/engineworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3a"></i>Petroworks</summary>
+<a href="../../mods/petroworks/index.html" class="">Overview</a>
+<a href="../../mods/petroworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/petroworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/petroworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/petroworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/petroworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/petroworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/petroworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/petroworks/config.html" class="">Config reference</a>
+<a href="../../mods/petroworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/petroworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/petroworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/petroworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#ffd966"></i>Lightworks</summary>
+<a href="../../mods/lightworks/index.html" class="">Overview</a>
+<a href="../../mods/lightworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/lightworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/lightworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/lightworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/lightworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/lightworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/lightworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/lightworks/config.html" class="">Config reference</a>
+<a href="../../mods/lightworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/lightworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/lightworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/lightworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c0503a"></i>Railworks</summary>
+<a href="../../mods/railworks/index.html" class="">Overview</a>
+<a href="../../mods/railworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/railworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/railworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/railworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/railworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/railworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/railworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/railworks/config.html" class="">Config reference</a>
+<a href="../../mods/railworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/railworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/railworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/railworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f7a3a"></i>Timberworks</summary>
+<a href="../../mods/timberworks/index.html" class="">Overview</a>
+<a href="../../mods/timberworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/timberworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/timberworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/timberworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/timberworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/timberworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/timberworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/timberworks/config.html" class="">Config reference</a>
+<a href="../../mods/timberworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/timberworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/timberworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/timberworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6b3b"></i>Mapworks</summary>
+<a href="../../mods/mapworks/index.html" class="">Overview</a>
+<a href="../../mods/mapworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/mapworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/mapworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/mapworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/mapworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/mapworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/mapworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/mapworks/config.html" class="">Config reference</a>
+<a href="../../mods/mapworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/mapworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/mapworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/mapworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8713d"></i>Furnishworks</summary>
+<a href="../../mods/furnishworks/index.html" class="">Overview</a>
+<a href="../../mods/furnishworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/furnishworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/furnishworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/furnishworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/furnishworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/furnishworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/furnishworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/furnishworks/config.html" class="">Config reference</a>
+<a href="../../mods/furnishworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/furnishworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/furnishworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/furnishworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c8553d"></i>Birdsong</summary>
+<a href="../../mods/birdsong/index.html" class="">Overview</a>
+<a href="../../mods/birdsong/getting-started.html" class="">Getting started</a>
+<a href="../../mods/birdsong/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/birdsong/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/birdsong/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/birdsong/recipes.html" class="">All recipes</a>
+<a href="../../mods/birdsong/setups.html" class="">Recommended setups</a>
+<a href="../../mods/birdsong/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/birdsong/config.html" class="">Config reference</a>
+<a href="../../mods/birdsong/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/birdsong/tips.html" class="">Pro tips</a>
+<a href="../../mods/birdsong/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/birdsong/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b0741f"></i>Cellarworks</summary>
+<a href="../../mods/cellarworks/index.html" class="">Overview</a>
+<a href="../../mods/cellarworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/cellarworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/cellarworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/cellarworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/cellarworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/cellarworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/cellarworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/cellarworks/config.html" class="">Config reference</a>
+<a href="../../mods/cellarworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/cellarworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/cellarworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/cellarworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c0632b"></i>Harvestworks</summary>
+<a href="../../mods/harvestworks/index.html" class="">Overview</a>
+<a href="../../mods/harvestworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/harvestworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/harvestworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/harvestworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/harvestworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/harvestworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/harvestworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/harvestworks/config.html" class="">Config reference</a>
+<a href="../../mods/harvestworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/harvestworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/harvestworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/harvestworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8742f"></i>Bakeworks</summary>
+<a href="../../mods/bakeworks/index.html" class="">Overview</a>
+<a href="../../mods/bakeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/bakeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/bakeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/bakeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/bakeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/bakeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/bakeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/bakeworks/config.html" class="">Config reference</a>
+<a href="../../mods/bakeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/bakeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/bakeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/bakeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7a5c8e"></i>Dungeonworks</summary>
+<a href="../../mods/dungeonworks/index.html" class="">Overview</a>
+<a href="../../mods/dungeonworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/dungeonworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/dungeonworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/dungeonworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/dungeonworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/dungeonworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/dungeonworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/dungeonworks/config.html" class="">Config reference</a>
+<a href="../../mods/dungeonworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/dungeonworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/dungeonworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/dungeonworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a8f96"></i>Fenceworks</summary>
+<a href="../../mods/fenceworks/index.html" class="">Overview</a>
+<a href="../../mods/fenceworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/fenceworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/fenceworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/fenceworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/fenceworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/fenceworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/fenceworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/fenceworks/config.html" class="">Config reference</a>
+<a href="../../mods/fenceworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/fenceworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/fenceworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/fenceworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8a6a3b"></i>Ranchworks</summary>
+<a href="../../mods/ranchworks/index.html" class="">Overview</a>
+<a href="../../mods/ranchworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/ranchworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/ranchworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/ranchworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/ranchworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/ranchworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/ranchworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/ranchworks/config.html" class="">Config reference</a>
+<a href="../../mods/ranchworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/ranchworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/ranchworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/ranchworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#5aa9d6"></i>Skyworks</summary>
+<a href="../../mods/skyworks/index.html" class="">Overview</a>
+<a href="../../mods/skyworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/skyworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/skyworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/skyworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/skyworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/skyworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/skyworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/skyworks/config.html" class="">Config reference</a>
+<a href="../../mods/skyworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/skyworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/skyworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/skyworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#1f7a8c"></i>Tideworks</summary>
+<a href="../../mods/tideworks/index.html" class="">Overview</a>
+<a href="../../mods/tideworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tideworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tideworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tideworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tideworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tideworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tideworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tideworks/config.html" class="">Config reference</a>
+<a href="../../mods/tideworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tideworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tideworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tideworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4f8a3c"></i>Groveworks</summary>
+<a href="../../mods/groveworks/index.html" class="">Overview</a>
+<a href="../../mods/groveworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/groveworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/groveworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/groveworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/groveworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/groveworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/groveworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/groveworks/config.html" class="">Config reference</a>
+<a href="../../mods/groveworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/groveworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/groveworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/groveworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#4a76b8"></i>Weatherworks</summary>
+<a href="../../mods/weatherworks/index.html" class="">Overview</a>
+<a href="../../mods/weatherworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/weatherworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/weatherworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/weatherworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/weatherworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/weatherworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/weatherworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/weatherworks/config.html" class="">Config reference</a>
+<a href="../../mods/weatherworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/weatherworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/weatherworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/weatherworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#2f6f5e"></i>Nightchorus</summary>
+<a href="../../mods/nightchorus/index.html" class="">Overview</a>
+<a href="../../mods/nightchorus/getting-started.html" class="">Getting started</a>
+<a href="../../mods/nightchorus/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/nightchorus/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/nightchorus/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/nightchorus/recipes.html" class="">All recipes</a>
+<a href="../../mods/nightchorus/setups.html" class="">Recommended setups</a>
+<a href="../../mods/nightchorus/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/nightchorus/config.html" class="">Config reference</a>
+<a href="../../mods/nightchorus/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/nightchorus/tips.html" class="">Pro tips</a>
+<a href="../../mods/nightchorus/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/nightchorus/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b86b3a"></i>Chemworks</summary>
+<a href="../../mods/chemworks/index.html" class="">Overview</a>
+<a href="../../mods/chemworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/chemworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/chemworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/chemworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/chemworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/chemworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/chemworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/chemworks/config.html" class="">Config reference</a>
+<a href="../../mods/chemworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/chemworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/chemworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/chemworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#7cb342"></i>Atomworks</summary>
+<a href="../../mods/atomworks/index.html" class="">Overview</a>
+<a href="../../mods/atomworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/atomworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/atomworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/atomworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/atomworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/atomworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/atomworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/atomworks/config.html" class="">Config reference</a>
+<a href="../../mods/atomworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/atomworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/atomworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/atomworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#26a69a"></i>Codeworks</summary>
+<a href="../../mods/codeworks/index.html" class="">Overview</a>
+<a href="../../mods/codeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/codeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/codeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/codeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/codeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/codeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/codeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/codeworks/config.html" class="">Config reference</a>
+<a href="../../mods/codeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/codeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/codeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/codeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#8c6a4f"></i>Cityworks</summary>
+<a href="../../mods/cityworks/index.html" class="">Overview</a>
+<a href="../../mods/cityworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/cityworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/cityworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/cityworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/cityworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/cityworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/cityworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/cityworks/config.html" class="">Config reference</a>
+<a href="../../mods/cityworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/cityworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/cityworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/cityworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a3328f"></i>Perilworks</summary>
+<a href="../../mods/perilworks/index.html" class="">Overview</a>
+<a href="../../mods/perilworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/perilworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/perilworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/perilworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/perilworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/perilworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/perilworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/perilworks/config.html" class="">Config reference</a>
+<a href="../../mods/perilworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/perilworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/perilworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/perilworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#c9892b"></i>Transmuteworks</summary>
+<a href="../../mods/transmuteworks/index.html" class="">Overview</a>
+<a href="../../mods/transmuteworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/transmuteworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/transmuteworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/transmuteworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/transmuteworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/transmuteworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/transmuteworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/transmuteworks/config.html" class="">Config reference</a>
+<a href="../../mods/transmuteworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/transmuteworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/transmuteworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/transmuteworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#b08d2e"></i>Tradeworks</summary>
+<a href="../../mods/tradeworks/index.html" class="">Overview</a>
+<a href="../../mods/tradeworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/tradeworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/tradeworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/tradeworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/tradeworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/tradeworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/tradeworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/tradeworks/config.html" class="">Config reference</a>
+<a href="../../mods/tradeworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/tradeworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/tradeworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/tradeworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#6b7d3a"></i>Wildworks</summary>
+<a href="../../mods/wildworks/index.html" class="">Overview</a>
+<a href="../../mods/wildworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/wildworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/wildworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/wildworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/wildworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/wildworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/wildworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/wildworks/config.html" class="">Config reference</a>
+<a href="../../mods/wildworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/wildworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/wildworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/wildworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#a8431f"></i>Magmaworks</summary>
+<a href="../../mods/magmaworks/index.html" class="">Overview</a>
+<a href="../../mods/magmaworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/magmaworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/magmaworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/magmaworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/magmaworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/magmaworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/magmaworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/magmaworks/config.html" class="">Config reference</a>
+<a href="../../mods/magmaworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/magmaworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/magmaworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/magmaworks/changelog.html" class="">Changelog</a>
+</details>
+<details><summary><i style="background:#3fb97a"></i>Circuitworks</summary>
+<a href="../../mods/circuitworks/index.html" class="">Overview</a>
+<a href="../../mods/circuitworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/circuitworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/circuitworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/circuitworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/circuitworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/circuitworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/circuitworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/circuitworks/config.html" class="">Config reference</a>
+<a href="../../mods/circuitworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/circuitworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/circuitworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/circuitworks/changelog.html" class="">Changelog</a>
+</details>
+<details open><summary><i style="background:#5b7f3a"></i>Terraworks</summary>
+<a href="../../mods/terraworks/index.html" class="cur">Overview</a>
+<a href="../../mods/terraworks/getting-started.html" class="">Getting started</a>
+<a href="../../mods/terraworks/progression.html" class="">Progression walkthrough</a>
+<a href="../../mods/terraworks/machines.html" class="">Machines &amp; blocks explained</a>
+<a href="../../mods/terraworks/items.html" class="">All items &amp; blocks</a>
+<a href="../../mods/terraworks/recipes.html" class="">All recipes</a>
+<a href="../../mods/terraworks/setups.html" class="">Recommended setups</a>
+<a href="../../mods/terraworks/calculators.html" class="">Numbers &amp; calculators</a>
+<a href="../../mods/terraworks/config.html" class="">Config reference</a>
+<a href="../../mods/terraworks/faq.html" class="">Troubleshooting / FAQ</a>
+<a href="../../mods/terraworks/tips.html" class="">Pro tips</a>
+<a href="../../mods/terraworks/roadmap.html" class="">Roadmap</a>
+<a href="../../mods/terraworks/changelog.html" class="">Changelog</a>
+</details>
+<h4>Cross-mod guides</h4>
+<a href="../../guides/how-the-mods-fit-together.html" class="" style="padding-left:12px">How the mods fit together</a>
+<a href="../../guides/ore-processing-chart.html" class="" style="padding-left:12px">Ore processing chart</a>
+<a href="../../guides/power-planning.html" class="" style="padding-left:12px">Power planning cheat sheet</a>
+<a href="../../guides/the-pack.html" class="" style="padding-left:12px">The Pack</a>
+<a href="../../guides/hive-guide.html" class="" style="padding-left:12px">The Hive Guide</a>
+<a href="../../guides/skill-trees.html" class="" style="padding-left:12px">Skill trees</a>
+<a href="../../guides/area-engine.html" class="" style="padding-left:12px">Area machines</a>
+<h4>Bannerlord</h4>
+<a href="../../bannerlord/index.html" class="" style="padding-left:12px">Bannerlord overview</a>
+<a href="../../bannerlord/soma-overview.html" class="" style="padding-left:12px">Soma overview</a>
+<a href="../../bannerlord/soma-races.html" class="" style="padding-left:12px">Soma: Races</a>
+<a href="../../bannerlord/soma-giants.html" class="" style="padding-left:12px">Soma: Giants</a>
+<a href="../../bannerlord/soma-physics.html" class="" style="padding-left:12px">Soma: Physics</a>
+<a href="../../bannerlord/giant-weapons.html" class="" style="padding-left:12px">Giant Weapons</a>
+<a href="../../bannerlord/bannerlord-install.html" class="" style="padding-left:12px">Install, FAQ &amp; builds</a>
+<a href="../../bannerlord/roadmap.html" class="" style="padding-left:12px">Roadmap</a>
+<h4>About</h4><a href="../../about.html" class="" style="padding-left:12px">About this wiki</a></nav><main class=""><div class="toc"><b>On this page</b><a class="l2" href="#0-1-1-rivers-preview-engine-and-preview-only">0.1.1 &quot;Rivers preview&quot; (engine and preview only)</a><a class="l2" href="#0-2-heights">0.2 &quot;Heights&quot;</a><a class="l2" href="#0-3-water">0.3 &quot;Water&quot;</a><a class="l2" href="#0-4-climate-and-biomes">0.4 &quot;Climate and biomes&quot;</a><a class="l2" href="#0-5-detail-and-depth">0.5 &quot;Detail and depth&quot;</a><a class="l2" href="#0-5-1-client-effects">0.5.1 &quot;Client effects&quot;</a><a class="l2" href="#0-5-1-client-effects-and-polish">0.5.1 client effects and polish</a><a class="l2" href="#0-6-speed-and-compat">0.6 &quot;Speed and compat&quot;</a><a class="l2" href="#0-6-5-settlement-sites">0.6.5 &quot;Settlement sites&quot;</a><a class="l2" href="#0-7-explorer-tools">0.7 &quot;Explorer tools&quot;</a><a class="l2" href="#0-7-5-volcano-field-preview-engine-and-preview-only">0.7.5 &quot;Volcano field preview&quot; (engine and preview only)</a><a class="l2" href="#0-7-6-volcanic-land">0.7.6 &quot;Volcanic land&quot;</a><a class="l2" href="#0-8-underground">0.8 &quot;Underground&quot;</a><a class="l2" href="#0-8-1-seafloor-fire">0.8.1 &quot;Seafloor fire&quot;</a><a class="l2" href="#0-9-structures-and-compat">0.9 &quot;Structures and compat&quot;</a><a class="l2" href="#1-0-release">1.0 &quot;Release&quot;</a><a class="l3" href="#blocks-and-items">Blocks and items</a></div><div class="crumbs"><a href="../../index.html">Home</a> / Terraworks</div>
+<div class="hero"><img class="bg pix" src="../../img/hero/terraworks.png" alt=""><div class="txt"><h1>Terraworks</h1><p>Realistic terrain: mountains to Y 850, connected rivers and lakes, climate biomes, volcanoes and deep rock.</p></div></div>
+<div class="kv"><div>Version documented</div><div>v1.0.0</div><div>Minecraft / loader</div><div>Minecraft 26.1.2, NeoForge 26.1.2.130</div><div>Side</div><div>client + server (install on both)</div><div>Items &amp; blocks</div><div>40</div><div>Recipes</div><div>48</div><div>Config file</div><div>see the mod README</div></div>
+<div class="chips"><a href="getting-started.html">Getting started</a><a href="progression.html">Progression walkthrough</a><a href="machines.html">Machines &amp; blocks explained</a><a href="items.html">All items &amp; blocks</a><a href="recipes.html">All recipes</a><a href="setups.html">Recommended setups</a><a href="calculators.html">Numbers &amp; calculators</a><a href="config.html">Config reference</a><a href="faq.html">Troubleshooting / FAQ</a><a href="tips.html">Pro tips</a><a href="roadmap.html">Roadmap</a><a href="changelog.html">Changelog</a></div>
+<p>Realistic terrain and a world over 3,000 blocks tall for Minecraft 26.1.2 (NeoForge): mountain ranges up to Y 850, connected rivers and lakes, deserts with dunes, and climate that follows latitude and rain shadows.</p>
+<p><strong>Playable since 0.2</strong> as the Realistic world type (private build, 26.1.2 NeoForge). Version 0.1 was a preview tool that draws what a world seed will look like. The mod itself starts with 0.2.</p>
+<p>To look at five sample worlds, open <code>K:\AIHive\projects\minecraft\terraworks\previews\five\index.html</code>.</p>
+<h2 id="0-1-1-rivers-preview-engine-and-preview-only">0.1.1 "Rivers preview" (engine and preview only)<a class="anchor" href="#0-1-1-rivers-preview-engine-and-preview-only" aria-label="link">#</a></h2>
+<p>Still not playable. This preview adds bigger, deeper rivers (brook to great river; the widest about 100 blocks, 8-12 deep), smooth widening with no "beads", graded valley terraces, rare waterfalls (about 60 per 32,000-block region) with rapids in between, deltas or estuaries chosen by the coast, and oxbow lakes. Lakes now have an origin (glacial, rift, karst, landslide, kettle and more), at least one feed (river, glacier, runoff, spring, rain), a water balance (hot lakes shrink the river below them), depth shaped by shelves, deeps and sills, plus mountain tarns and kettle ponds. Open the preview page and press the "lakes" button to see them: colour = origin, darker = deeper, arrows = feeds.</p>
+<h2 id="0-2-heights">0.2 "Heights"<a class="anchor" href="#0-2-heights" aria-label="link">#</a></h2>
+<p>The first playable version. When you create a world, choose the Realistic world type. It has four presets: Grand (the default), Classic+, Tall and Full.</p>
+<p>The land rises into real mountains, with peaks up to about Y 849. The sea sits at sea level (Y 63), and you spawn on land.</p>
+<p>There is no water yet. Rivers and lakes are dry channels, so you can walk along their beds.</p>
+<h2 id="0-3-water">0.3 "Water"<a class="anchor" href="#0-3-water" aria-label="link">#</a></h2>
+<p>Rivers, lakes, deltas, estuaries and waterfalls now hold water.</p>
+<ul><li>Rivers flow. The current pushes you and boats downstream, and faster stretches show riffles and rapids with boulders.</li><li>Where a river drops, you get a waterfall.</li><li>Lakes fill their basins, with shelves and deeper holes, and each lake has an outlet where its water flows on.</li><li>Banks rise where the land beside the water is lower, so the water stays in its bed.</li><li>Jade (an optional info mod) tells you what a river or lake is. For a river: its class, width, depth, direction and current. For a lake: its name, how it formed, its depth and where it flows out.</li></ul>
+<p>Worlds made with 0.2 stay dry, because the water only comes in new worlds.</p>
+<h2 id="0-4-climate-and-biomes">0.4 "Climate and biomes"<a class="anchor" href="#0-4-climate-and-biomes" aria-label="link">#</a></h2>
+<p>The world gets 16 biomes of its own. Where each one stands depends on the climate (how far from the equator, how high) and on the land around it.</p>
+<ul><li>High and cold: glacier, alpine meadow and alpine tundra, with snow and packed ice.</li><li>Wet lowlands: swamps and mangroves, and floodplain forests beside the rivers.</li><li>Where rivers meet the sea: river deltas. Dry basins can become salt flats.</li><li>Karst forests.</li><li>Dry, warm land: thin strips of forest, called gallery forests, run along the rivers, and some are found in deserts.</li><li>Lakes come in six kinds, by temperature and how they formed (glacial, alpine, temperate, warm, bog and salt). Lilies, reeds and seagrass grow in them.</li></ul>
+<p>The new biomes count as their vanilla cousins for villages, structures and mobs. Chunks that were already made keep their old biomes.</p>
+<h2 id="0-5-detail-and-depth">0.5 "Detail and depth"<a class="anchor" href="#0-5-detail-and-depth" aria-label="link">#</a></h2>
+<p>The terrain gets more detail, mostly underground and on the slopes.</p>
+<ul><li>Hard-rock mountains and some coasts have stepped ledges: flat shelves with short, steep drops, instead of one smooth slope.</li><li>The faces of cliffs show bands of andesite, granite and diorite in the stone.</li><li>Below Y -64 the rock changes into layers of tuff, basalt, smooth basalt and blackstone, going down to Y -640 and beyond.</li><li>Deep ores are common far underground: iron, copper, gold, redstone, lapis and diamond, from about Y -900 up to Y -70.</li><li>River banks and stream beds get boulders.</li><li>Some lakes have spring vents on their floors: a patch of soul sand with bubbles rising to the surface.</li><li>Cold mountain valleys beside rivers get glacier ground, down the valley floor and flanks.</li></ul>
+<p>Worlds made before 0.5 keep their terrain, deep rock and ores. New chunks in those worlds look like the rest of the old world.</p>
+<h2 id="0-5-1-client-effects">0.5.1 "Client effects"<a class="anchor" href="#0-5-1-client-effects" aria-label="link">#</a></h2>
+<p>The world is the same as 0.5. What changes is what you see and hear, and a few bits of stone and slope. The effects run on your own computer, not on the server.</p>
+<p>Details are in the next section.</p>
+<h2 id="0-5-1-client-effects-and-polish">0.5.1 client effects and polish<a class="anchor" href="#0-5-1-client-effects-and-polish" aria-label="link">#</a></h2>
+<p><strong>Effects you see and hear</strong></p>
+<ul><li>Waterfall mist: white mist and splashes at the foot of a waterfall. Tall falls make more.</li><li>Rapids foam: foam and bubbles on the surface of fast water, moving downstream.</li><li>Drifting debris: sticks, leaves and dead bushes carried down the current. They sink after a second or so, because the game's particles fall.</li><li>Lake mist by season: a thin mist over lakes. It is thickest in autumn and winter, light in spring, almost gone in summer, and strongest around dawn. Rain thins it. Serene Seasons (an optional mod) gives the real season; without it the mist sits at a middling amount.</li><li>Vent silt: dark silt rises above the lake spring vents, next to the bubbles.</li><li>Sounds: a water sound near a waterfall (within 26 blocks) or rapids (within 14 blocks), at most about once a second. Tall falls get a heavier, rain-like sound too.</li></ul>
+<p><strong>New stone</strong></p>
+<ul><li>Abyssal stone: a blue-violet stone that replaces basalt in the deep rock below Y -256.</li><li>Mantle stone: a dark red stone with ember specks that replaces blackstone near the lava sea, below Y -640.</li><li>Each family has stone, polished stone, bricks, slabs and stairs: seven blocks each, 14 in all. You can craft them, and stonecut them like ordinary stone. Abyssal needs a stone tool to mine; Mantle needs an iron tool.</li><li>Jade shows "Abyssal rock" or "Mantle rock", and the items have tooltips.</li></ul>
+<p><strong>Surface polish</strong></p>
+<ul><li>Scree: loose gravel, cobblestone and andesite at the foot of steep cliffs.</li><li>Erosion filter: on steep slopes the grass and soil wear away to bare stone, coarse dirt or gravel. Flat ground is left alone.</li><li>Karst polish: bare stone in karst forests shows calcite (a pale stone) in some spots.</li><li>Slab smoothing: a one-block step gets a half-block slab on top, so it reads as a ramp.</li><li>The shape of the land does not change in this version.</li></ul>
+<p><strong>Ore Crusher deep ores</strong></p>
+<p>If Ore Crusher is installed, six more ores appear deep underground: titanium, nickel, chromium, molybdenum, zircon and pitchblende. Without Ore Crusher nothing changes.</p>
+<p><strong>Old worlds</strong></p>
+<p>A world made before 0.5.1 keeps its basalt and blackstone, and new chunks in it get none of the stone or surface changes above. Chunks that already exist are never changed.</p>
+<p><strong>Settings</strong> (in <code>config/terraworks.properties</code>, client side)</p>
+<ul><li><code>effects.enabled</code>: turns all the effects on or off.</li><li><code>effects.density</code> (0 to 4): how many particles there are.</li><li><code>effects.sounds</code>: turns the water sounds on or off.</li><li><code>effects.lakeMist</code>: turns the lake mist on or off.</li></ul>
+<p><strong>Not yet seen in a game</strong></p>
+<p>The effects have not been seen in a game client yet. The checks so far ran without a game client, and nobody has judged them by eye. The amounts (how many particles, how far the sounds reach, how loud they are) are first guesses. They may be too much or too little. Once the client check is done, the results will be written up in <code>K:\AIHive\projects\minecraft\terraworks-game051\docs\CLIENT-TEST-0.5.1.md</code>.</p>
+<h2 id="0-6-speed-and-compat">0.6 "Speed and compat"<a class="anchor" href="#0-6-speed-and-compat" aria-label="link">#</a></h2>
+<p>This version is about how fast the world generates, and how Terraworks sits beside other mods.</p>
+<ul><li><strong>Profiling.</strong> <code>/terraworks profile</code> prints how long each generator stage takes per chunk (biomes, terrain fill, the water pass, vanilla surface rules, deep fill, cliffs, water finish, polish). <code>/terraworks profile current</code> measures the cost of the river current for swimmers and boats. The measured numbers are in the mod's <code>docs\PROFILE-0.6.md</code>.</li><li><strong>Pre-generation.</strong> <code>/terraworks pregen start &lt;radius&gt; [chunkX chunkZ]</code> makes a square of chunks around a point without a player, ring by ring from the middle. It waits when the server gets slow (config <code>pregen.maxMspt</code>), so players keep their ticks. <code>status</code> shows chunks per second and the time left, <code>stop</code> ends it. Chunky works too.</li><li><strong>Voltworks.</strong> A water turbine standing in a Terraworks river makes more power: x(1 + 0.25 per river class), and x1.5 on rapids and waterfalls (at most x3.75). Jade shows "Water turbines here: x1.75 power". Switch it off with <code>compat.turbine.bonus=false</code>.</li><li><strong>Terraworks API.</strong> Other mods can ask what river is at a block (<code>TerraworksApi.riverAt</code>): class, current speed and direction. See <code>docs\API.md</code>.</li><li><strong>Compatibility list</strong> (Distant Horizons, Chunky, Flowing Fluids, Streams Reflowing, Create, Sodium, Lithium, Serene Seasons, Jade): <code>docs\COMPAT.md</code>.</li><li><code>/terraworks info</code> now prints the real mod version (it said 0.4.0 before).</li><li><strong>Waterfall mist fixed.</strong> Since 0.5.1 the mist and splash at the foot of a waterfall never appeared, because the mod looked for the foot from the pool surface downwards while the curtain hangs above it. It now finds the foot (<code>/terraworks profile falls</code> lists the feet in loaded chunks; <code>/terraworks profile spots find 8000</code> prints a waterfall to fly to).</li><li>A Terraworks river is all source blocks, so a Voltworks turbine beside river water now counts that face as flowing water (before, it made nothing there).</li><li>Lake mist is a little denser.</li></ul>
+<h2 id="0-6-5-settlement-sites">0.6.5 "Settlement sites"<a class="anchor" href="#0-6-5-settlement-sites" aria-label="link">#</a></h2>
+<p>Villages now stand where it makes sense, not at random. The land is read first: a village wants water at hand (a river, a lake or the coast), farmland, a place that is not too steep, and, further up the ladder, a crossing of natural routes. Towns, cities and capitals want the same, only more so and further apart.</p>
+<ul><li><strong>Site score.</strong> Seven things are weighed at any spot: water, fertile ground, a defensible hill, a sheltered valley in the mountains, how many natural routes pass by, a resource nearby, and climate. Steep ground, water and the snow line are never used.</li><li><strong>Ten resource marks</strong> (salt flat, oasis, ore ridge, clay and sand, dense forest, grain land, fishery, pasture, cold forest and tundra, volcanic ground). In a desert or other extreme place a settlement only appears at such a mark, so a desert town sits at its salt or its oasis, never in the middle of the dunes. These marks are not ore: the mining stays vanilla.</li><li><strong>Natural corridors.</strong> Between neighbouring trade hubs the mod finds the easiest way over the land (around lakes and mountains, over shallow river crossings). Settlements are denser along these corridors.</li><li><strong>A settlement ladder.</strong> Outpost, hamlet, village, town, city, capital, each with its own spacing: about one capital for every four or five cities, every 16-19 towns and 35-45 villages in good country. One capital is kept 1,500 to 3,000 blocks from the world origin.</li><li><strong>Villages (<code>minecraft:villages</code>)</strong> are placed on this lattice, at spots where a vanilla village can generate (the real biome rules are used). <code>/locate structure #minecraft:village</code> still works. <code>sites.enabled=false</code> in <code>config\terraworks.properties</code> brings back exactly vanilla's placement. Only chunks that are not generated yet change; villages that already exist stay.</li><li><strong>Commands (ops):</strong> <code>/terraworks sites info</code> (what the land here scores for every kind and why not), <code>sites list &lt;kind&gt; [radius]</code>, <code>sites preview [kind] [radius] [blocks per pixel]</code> (a PNG of the sites over the terrain, in <code>&lt;server&gt;\terraworks\</code>), <code>sites prewarm [radius]</code>. A low-priority background job computes the area around the origin when a world starts.</li><li><strong>For other mods:</strong> <code>SitesApi</code> answers site, score, resource marks, corridors and a reading of the land around a point (used by Cityworks 0.3 later). See the mod's <code>docs\SITES.md</code> and <code>docs\API.md</code>.</li></ul>
+<p>Preview images: <code>K:\AIHive\projects\minecraft\terraworks\previews\sites-065\</code> (24 km squares of two seeds). Numbers are first guesses: the weights and spacing are data files (<code>data\terraworks\settlement_kind\*.json</code>).</p>
+<h2 id="0-7-explorer-tools">0.7 "Explorer tools"<a class="anchor" href="#0-7-explorer-tools" aria-label="link">#</a></h2>
+<p>Three new items for finding your way in a Terraworks world, and a Customize screen when you create one.</p>
+<ul><li><strong>Landform Compass.</strong> Right-click: it searches up to 6,000 blocks (config <code>explorer.compass.radius</code>) for the nearest salt flat, peak, waterfall or river delta and points its needle at it. The search reads the terrain plan, so it finds places nobody has visited. Sneak + right-click changes what it seeks (salt flat, peak, waterfall, delta). While you hold it, the action bar shows the target and the distance; at 24 blocks it says you have arrived. Only works in a Terraworks world.</li><li><strong>Altimeter.</strong> Hold it: the action bar shows your Y, the height above sea level and above the ground. Right-click: the full reading in chat, with the freezing level (the height where the air is 0 degrees C), so you know where the snow starts.</li><li><strong>Climate Gauge.</strong> Hold it: temperature at your height, how warm and how wet the place is. Right-click: the full reading (temperature, rainfall class and number). In a world that is not Terraworks it estimates from the biome and says so.</li><li><strong>Create World: Customize.</strong> For the Terraworks world types, the Create World screen's "Customize" button opens three safe sliders: <strong>Mountain height</strong> (50-100 %), <strong>Land share</strong> (design, or 32-47 %) and <strong>Continent size</strong> (80-140 %), with a <strong>preview of the seed</strong> you typed on the World tab (a world map drawn in half a second; each pixel is 1,024 blocks; north is up). Every slider is limited to values that were measured to give a valid world (land everywhere near spawn, rivers that run downhill, nothing above the build limit). Leave the sliders alone and the world is exactly the same as before 0.7. If you left the seed empty, the preview shows a sample seed.</li><li>Recipes: Landform Compass = compass in the middle, copper ingots left, right and top, an emerald below. Altimeter = copper ingots, redstone, a glass pane. Climate Gauge = copper ingots, a clock, redstone, a glass pane (shapes in the recipe files).</li><li>Config (<code>config\terraworks.properties</code>): <code>explorer.compass.radius</code>, <code>explorer.compass.stride</code>, <code>explorer.compass.cooldown</code>, <code>explorer.hud</code>.</li></ul>
+<h2 id="0-7-5-volcano-field-preview-engine-and-preview-only">0.7.5 "Volcano field preview" (engine and preview only)<a class="anchor" href="#0-7-5-volcano-field-preview-engine-and-preview-only" aria-label="link">#</a></h2>
+<p>Like 0.1, this version is a <strong>map, not a world change</strong>: nothing in a Terraworks world looks different yet, and nothing erupts. It decides, for every seed, <strong>where the volcanoes will be</strong>, so you can judge the numbers before the world gets them (0.7.6 "Volcanic land" builds the mountains, rocks and biomes; the eruptions come with the separate Magmaworks mod).</p>
+<ul><li><strong>Eight kinds.</strong> Stratovolcano (steep cone), shield volcano (wide and gentle), cinder cone field, caldera (a collapsed giant with a lake bowl), fissure (a line of vents on a lava plateau), maar (a round crater lake), submarine seamount, and the volcanic island chain (the island arcs and hotspot chains the engine already makes: every bead is a volcano, older and smaller along the line).</li><li><strong>Extinct, dormant or active.</strong> Chosen once per volcano from the seed, by the tables of the plan: a stratovolcano is 30 % extinct, 35 % dormant, 35 % active; the first islands of a hotspot chain are mostly active, the oldest are extinct and sink to seamounts. Of the active ones, <strong>60 % are "eruptive" and 40 % stay quiet forever</strong> (smoke and a lava lake, never an eruption).</li><li><strong>Flow corridors.</strong> Each cone has 3-9 lava lobes that follow the downhill line from a notch in the rim, 300-1,200 blocks (shields 800-2,500), and stop at the sea, at rivers and where they get stuck. Later versions use the same lines for the cooled old flows and for live eruptions.</li><li><strong>Safe by design.</strong> No volcano within 3,000 blocks of spawn; no two big cones closer than 1,500; no summit higher than Y 850 (the existing height cap).</li><li><strong>Density.</strong> About one volcano per 12,000 x 12,000 blocks of land (a settable multiplier from 0 = none to 3; see docs\VOLCANOES.md for why this is not the plan's literal 6,000 x 6,000).</li></ul>
+<p>To look: open <code>K:\AIHive\projects\minecraft\terraworks\previews\volcanoes-075\pages\index.html</code> and press the <strong>volcanoes</strong> button (or key 9). Grey = extinct, amber = dormant, red = active, a white dot = eruptive, a white ring = quiet, yellow lines = flow corridors. Hover shows the coordinates. For one close-up: <code>VolcanoPreview &lt;seed&gt; &lt;x&gt; &lt;z&gt; &lt;radius&gt; &lt;blocks per pixel&gt; &lt;out.png&gt;</code>; it also writes a text list of every volcano in view with its name, type and state.</p>
+<h2 id="0-7-6-volcanic-land">0.7.6 "Volcanic land"<a class="anchor" href="#0-7-6-volcanic-land" aria-label="link">#</a></h2>
+<p>The volcanoes of 0.7.5 are now in the world. In a <strong>new Realistic world</strong> you find volcanic mountains, lava fields, craters and black beaches. They do not erupt (that comes with the separate Magmaworks mod); an old 0.7.5 world is not changed.</p>
+<ul><li><strong>Shapes.</strong> Steep cones, wide shields, fields of small cinder cones, calderas (collapsed giants), fissure plateaus and round crater lakes (maars); under the sea, dark seamounts. Extinct ones are eroded and quiet, dormant ones steam, active ones have a glowing crater.</li><li><strong>Eight new biomes.</strong> Volcanic Slopes, Lava Field, Volcanic Foothills (dark fertile soil with trees and crops), Caldera Floor, Fumarole Basin (yellow crust, steam, pale water), Black Sand Coast, Crater Lake and Hydrothermal Field (under water).</li><li><strong>Rocks.</strong> Scoria and pumice (stairs, slabs, walls), volcanic ash (does not fall), ash soil (plants grow, a hoe makes farmland), columnar basalt, volcanic glass, sinter and black sand. Sulfur crust gives 2-5 sulfur and grows back beside its fumarole (about one every 20 minutes, at most 3 around a vent).</li><li><strong>Fumaroles and hot springs.</strong> Fumaroles steam and hiss and are a steady heat source (a tag for Voltworks). Hot springs are pools lined with white sinter: stand in one for Regeneration I (8 seconds, once per 2 minutes).</li><li><strong>Crater lava lakes</strong> (at most about 600 blocks of lava, closed by a rim) on active cones, <strong>old lava fields</strong> that follow the flow corridors, <strong>obsidian outcrops</strong> on cone flanks and caldera rims.</li><li><strong>Ore zones.</strong> Copper and gold on the flanks of old cones, a diamond / titanium / zinc neck in each extinct stratovolcano (titanium and zinc only with Ore Crusher), fluorite and zircon in calderas.</li><li><strong>Look for them.</strong> <code>/terraworks volcano</code> (ops) names the volcano under you and the nearest ones with distance and direction. The Landform Compass and the Altimeter work as before.</li><li><strong>Tooltips and Jade</strong> describe every new block; Jade shows a fumarole's heat and the crust around it.</li></ul>
+<p>Numbers and decisions: <code>K:\AIHive\projects\minecraft\terraworks\docs\VOLCANIC-LAND.md</code>.</p>
+<h2 id="0-8-underground">0.8 "Underground"<a class="anchor" href="#0-8-underground" aria-label="link">#</a></h2>
+<p>Under and inside the land of a <strong>new Realistic world</strong> (an older world opens as before and gets none of this):</p>
+<ul><li><strong>Lava tubes.</strong> On volcanic mountains the old lava flows left long tunnels, 6-11 blocks wide, 5-14 blocks under the ground and up to about 1,800 blocks long. Basalt walls, holes in the roof (skylights) every 130 blocks or so, and an open mouth where the flow ended. In the first third of a tube of an <strong>active</strong> volcano a narrow trench of lava runs in the floor, closed in by rock. Dormant and extinct tubes are dry.</li><li><strong>Pit crater lakes.</strong> Beside many dormant or extinct tubes a round collapse pit (8-14 blocks across) holds rain water, with a rock rim around it.</li><li><strong>Underground river reaches.</strong> A small river sometimes runs straight through a low ridge (110-200 blocks): still water, four blocks of air above it for a boat, walkable ledges at the sides, and open gorges at both ends. A boat trip down the river is not broken.</li><li><strong>Aquifers.</strong> Caves near a river or lake (within 32 blocks) are flooded up to the water table of that water, down 40 blocks, but never under the open sky and never right under the riverbed.</li><li><strong>Deep caverns by strata.</strong> Below Y -256 (Grand and Tall worlds) there are big halls: <strong>abyssal</strong> caverns (-256 to -640: black pools, dripstone, glow lichen) and <strong>mantle</strong> caverns (-640 to -960: lava pools, magma). Biomes: Abyssal Caverns, Mantle Caverns. Other mods can ask for them (the Underground API); Dungeonworks' deep dungeons use the same strata.</li><li><strong>Cave pools</strong> under karst lakes: sealed chambers 17-25 blocks under the lake bed with a clay-floored pool (biome Cave Pool: axolotls).</li><li><strong>Find them.</strong> <code>/terraworks underground [radius]</code> (ops) lists the tubes, caverns, pools and river reaches near you.</li><li>No new blocks or items (everything is vanilla blocks), so there are no new tooltips or Jade lines.</li></ul>
+<p>Numbers and decisions: <code>K:\AIHive\projects\minecraft\terraworks\docs\UNDERGROUND.md</code>.</p>
+<h2 id="0-8-1-seafloor-fire">0.8.1 "Seafloor fire"<a class="anchor" href="#0-8-1-seafloor-fire" aria-label="link">#</a></h2>
+<p>The sea floor around the volcanic seamounts is no longer plain. Only in NEW Realistic worlds (a saved world is not changed).</p>
+<ul><li><strong>Hydrothermal vent fields.</strong> Every dormant or active seamount has 1-3 patches of hot vents (60-200 blocks wide, 5-40 vents each), on the sea floor at least 5 blocks under the surface, so boats pass over safely. About one vent in five is bare and only bubbles.</li><li><strong>Hydrothermal Vent</strong> (block): hot rock on the floor. A column of bubbles rises from it and lifts you up (an upward column only, never the drowning kind). It counts as a geothermal heat source for other mods.</li><li><strong>Black smokers.</strong> A <strong>Sulfide Chimney</strong> of 2-8 blocks stands on most vents and smokes at the top. The top block has a growth stage from 1 to 3: it grows one stage about every 30 minutes, and at stage 3 a new top grows (at most 8 blocks). Mine the top with an iron pickaxe to get as many <strong>Sulfide Chunks</strong> as its stage; the next block down becomes the new top at stage 1. A mined vent grows a new chimney by itself.</li><li><strong>Sulfide Chunk</strong> smelts to a copper ingot.</li><li><strong>New islands.</strong> One active seamount in ten reaches above the sea: a small island (radius 70-180 blocks, top at Y 64-72) with a black-sand beach and a bare lava field. Other seamounts stay hidden under the water.</li><li><strong>Find them.</strong> <code>/terraworks seafloor [radius]</code> (ops) lists the vent fields and islands near you.</li><li>Later (Magmaworks 0.4): steam bursts and islands that grow during eruptions.</li></ul>
+<h2 id="0-9-structures-and-compat">0.9 "Structures and compat"<a class="anchor" href="#0-9-structures-and-compat" aria-label="link">#</a></h2>
+<p>Villages, strongholds and trees fit the land better, and Terraworks plays nicely with Serene Seasons, Dungeonworks and Ruinworks. The generator flag <code>structures</code> is on in the four presets (a saved 0.8.1 world is not changed).</p>
+<ul><li><strong>Village slope filter.</strong> A village, hamlet or outpost is only placed where the ground is level enough over its whole footprint (village: at most 16 blocks of height difference, no step steeper than 0.38). Both the Terraworks village lattice and the vanilla placement (when <code>sites.enabled=false</code>, in a Realistic world) use it. Villageworks gets the same answer for its outposts. Settings: <code>sites.slope.*</code> in <code>config/terraworks.properties</code>.</li><li><strong>Stronghold cave mask.</strong> Caves, deep caverns, lava tubes and aquifers keep 6 blocks away from strongholds (and ancient cities and trial chambers), so no water or lava leaks into their rooms. Setting: <code>mask.margin</code> (0 = off).</li><li><strong>Snow under tree canopies.</strong> In cold biomes the ground under a leafy canopy gets a thin layer of snow, like the open ground (vanilla leaves it bare). Settings: <code>canopy.snow.enabled</code>, <code>canopy.snow.layers</code> (1-3).</li><li><strong>Serene Seasons.</strong> Terraworks biomes are listed in Serene Seasons' tags (mangrove, karst forest and salt flats are tropical; river deltas, lakes, caverns and the black sand coast are left out of the seasonal change; swamps change colour a little). Works with and without the mod.</li><li><strong>Structure audit</strong> (ops): <code>/terraworks audit structures &lt;namespace|all&gt; [radius]</code> checks that the structures of a mod (Dungeonworks, Ruinworks, vanilla) are not floating, buried, on a slope or in the lava layer; <code>/terraworks audit mask</code> counts what stands around the nearest stronghold; <code>/terraworks audit canopy [find]</code> counts the snow under canopies.</li><li>No new blocks or items, so no new tooltips or Jade lines.</li></ul>
+<p>Numbers and decisions: <code>K:\AIHive\projects\minecraft\terraworks\docs\STRUCTURES.md</code>.</p>
+<h2 id="1-0-release">1.0 "Release"<a class="anchor" href="#1-0-release" aria-label="link">#</a></h2>
+<p>The finished build of the series. No new world features: this version proves, documents and balances what 0.2 to 0.9 built.</p>
+<ul><li><strong>Every block and item in one place</strong>: the page "Blocks and items" below lists the 3 tools, 14 deep-rock blocks, the volcanic blocks and the seafloor black smoker, with where each one is found. (Terraworks has no machines.)</li><li><strong>Follow a river from its mountain source to the sea</strong>: the test route is in the mod's <code>docs\PLAYTEST-1.0.md</code>. Rivers rise as brooks in the ranges, widen with every tributary, drop over waterfalls, cross valley terraces and end in a delta or an estuary.</li><li><strong>Old worlds</strong>: a save made by 0.2 or later opens in 1.0 and keeps its terrain, rock, biomes and water. Only new Realistic worlds get the newest features.</li><li><code>/terraworks audit canopy find</code> now says it is generating chunks (it looked stuck on slow computers).</li></ul>
+<h3 id="blocks-and-items">Blocks and items<a class="anchor" href="#blocks-and-items" aria-label="link">#</a></h3>
+<p><strong>Tools.</strong> Landform Compass (search up to 6,000 blocks for a salt flat, peak, waterfall or delta; use to search, sneak and use to change the target). Altimeter (height above sea level and above the ground, freezing level). Climate Gauge (air temperature and rainfall where you stand).</p>
+<p><strong>Deep rock.</strong> Abyssal Stone below Y -256 and Mantle Stone below Y -640, each with polished stone, bricks, stairs and slabs (7 blocks each).</p>
+<p><strong>Volcanic land.</strong> Scoria and Pumice (each with stairs, slab and wall), Volcanic Ash Block (crafts to and from 4 Volcanic Ash), Ash Soil and Grassy Ash Soil (fertile, a hoe makes farmland), Columnar Basalt and Polished Columnar Basalt, Volcanic Glass, Sulfur Crust (drops Sulfur, regrows around a fumarole), Fumarole (steam vent, a heat source), Sinter (rim of hot springs) and Black Sand (does not fall).</p>
+<p><strong>Seafloor.</strong> Hydrothermal Vent (light, an upward bubble column), Sulfide Chimney (a black smoker that grows over time; an iron pickaxe on the cap gives Sulfide Chunks) and the Sulfide Chunk item (smelts to copper).</p>
+<p>Every one has a tooltip (Shift for more) and the world blocks have Jade lines. The full table: <code>K:\AIHive\projects\minecraft\terraworks\docs\BLOCKS-AND-ITEMS.md</code>.</p>
+<h2 id="contents">What is in the mod</h2>
+<h3 id="other">Other <span class="legend">(40)</span></h3><div class="grid"><a class="tile" href="../../mods/terraworks/items/abyssal_bricks_slab.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/abyssal_bricks_slab.png" alt="">Abyssal Brick Slab</a><a class="tile" href="../../mods/terraworks/items/abyssal_bricks_stairs.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/abyssal_bricks_stairs.png" alt="">Abyssal Brick Stairs</a><a class="tile" href="../../mods/terraworks/items/abyssal_bricks.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/abyssal_bricks.png" alt="">Abyssal Bricks</a><a class="tile" href="../../mods/terraworks/items/abyssal_stone.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/abyssal_stone.png" alt="">Abyssal Stone</a><a class="tile" href="../../mods/terraworks/items/abyssal_stone_slab.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/abyssal_stone_slab.png" alt="">Abyssal Stone Slab</a><a class="tile" href="../../mods/terraworks/items/abyssal_stone_stairs.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/abyssal_stone_stairs.png" alt="">Abyssal Stone Stairs</a><a class="tile" href="../../mods/terraworks/items/altimeter.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/altimeter.png" alt="">Altimeter</a><a class="tile" href="../../mods/terraworks/items/ash_soil.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/ash_soil.png" alt="">Ash Soil</a><a class="tile" href="../../mods/terraworks/items/black_sand.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/black_sand.png" alt="">Black Sand</a><a class="tile" href="../../mods/terraworks/items/climate_gauge.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/climate_gauge.png" alt="">Climate Gauge</a><a class="tile" href="../../mods/terraworks/items/columnar_basalt.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/columnar_basalt.png" alt="">Columnar Basalt</a><a class="tile" href="../../mods/terraworks/items/fumarole.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/fumarole.png" alt="">Fumarole</a><a class="tile" href="../../mods/terraworks/items/ash_soil_grass.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/ash_soil_grass.png" alt="">Grassy Ash Soil</a><a class="tile" href="../../mods/terraworks/items/hydrothermal_vent.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/hydrothermal_vent.png" alt="">Hydrothermal Vent</a><a class="tile" href="../../mods/terraworks/items/landform_compass.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/landform_compass.png" alt="">Landform Compass</a><a class="tile" href="../../mods/terraworks/items/mantle_bricks_slab.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/mantle_bricks_slab.png" alt="">Mantle Brick Slab</a><a class="tile" href="../../mods/terraworks/items/mantle_bricks_stairs.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/mantle_bricks_stairs.png" alt="">Mantle Brick Stairs</a><a class="tile" href="../../mods/terraworks/items/mantle_bricks.html"><img class="pix" loading="lazy" src="../../img/icons/terraworks/mantle_bricks.png" alt="">Mantle Bricks</a></div>
+<p class="legend">+ 22 more in <a href="items.html#other">All items</a>.</p>
+<h2 id="trees">Where the trees grow</h2><div class="tablewrap"><table><thead><tr><th>Biomes</th><th>Placed feature</th><th>Trees per chunk (average)</th></tr></thead><tbody><tr><td>#minecraft:is_overworld</td><td><code>terraworks:deep_oc_titanium</code></td><td>4</td></tr><tr><td>#minecraft:is_overworld</td><td><code>terraworks:deep_iron</code></td><td>14</td></tr></tbody></table></div>
+<footer>Hive Mods Wiki &middot; generated from the mod sources (Minecraft 26.1.2, NeoForge 26.1.2.130) &middot; numbers come from the code and config defaults &middot; <a href="../../about.html">about</a></footer></main></div></body></html>
