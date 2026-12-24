@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded',function(){
  var cur=document.querySelector('nav.side a.cur');if(cur){var d=cur.closest('details');if(d)d.open=true;cur.scrollIntoView({block:'center'});}
  // search
  var inp=document.getElementById('q'),res=document.getElementById('results'),base=document.body.getAttribute('data-root')||'';
- var idx=window.WIKI_INDEX||[];var sel=-1;
+ var idx=(window.WIKI_INDEX||[]).concat(window.WIKI_PRIVATE||[]);var sel=-1;
  function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
  function run(){
   var q=inp.value.trim().toLowerCase();if(!q){res.style.display='none';return;}
